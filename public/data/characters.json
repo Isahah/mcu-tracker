@@ -41,7 +41,7 @@
       "id": "bruce-banner",
       "name": "Bruce Banner / Hulk",
       "description": "A brilliant scientist whose gamma-radiation accident turns him into a giant green rage monster whenever he loses control.",
-      "titles": ["incredible-hulk", "avengers-1", "iron-man-3", "avengers-2", "thor-3", "avengers-3", "avengers-4", "shang-chi", "she-hulk"],
+      "titles": ["incredible-hulk", "avengers-1", "iron-man-3", "avengers-2", "thor-3", "avengers-3", "avengers-4", "shang-chi", "she-hulk", "spiderman-4"],
       "image": "/img/characters/bruce-banner.jpg",
       "imagePosition": "top",
       "phases": {
@@ -49,7 +49,8 @@
         "phase-2": "Iron Man 3: the post-credits only, dozing through Tony's account of the entire film.\nAvengers: Age of Ultron: he builds Ultron with Tony out of the Mind Stone, loses control in Johannesburg with Wanda in his head, and decides afterwards that the world is safer without him in it. He flies the Quinjet out and does not say where he is going.",
         "phase-3": "Thor: Ragnarok: the Quinjet came down on Sakaar, and by the time Thor finds him in the arena he has been Hulk without a break for two years.\nAvengers: Infinity War: Thanos beats the Hulk in the opening scene, and the Hulk will not come out again for the rest of the film.\nAvengers: Endgame: eighteen months in a gamma lab merged the two of them into one person, and it is that version who puts on the gauntlet and brings everyone back, at the cost of his arm.",
         "phase-4": "Shang-Chi and the Legend of the Ten Rings: the post-credits, back in human form with his arm in a sling, sitting in while Wong examines the Ten Rings.",
-        "phase-5": "She-Hulk: Attorney at Law: a car crash puts his blood into his cousin Jennifer and gives her the same condition, and he spends the opening stretch of the series trying to train her out of it. He leaves for Sakaar partway through and comes back with a son, Skaar."
+        "phase-5": "She-Hulk: Attorney at Law: a car crash puts his blood into his cousin Jennifer and gives her the same condition, and he spends the opening stretch of the series trying to train her out of it. He leaves for Sakaar partway through and comes back with a son, Skaar.",
+        "phase-6": "Spider-Man: Brand New Day: a professor at Empire State University, still wearing the inhibitor that keeps him in human form, who tells Peter Parker the same technology could suppress a mutating gene. Jean Grey takes him over and destroys the device, and the Hulk who comes back is bigger and angrier than before. He is taken into custody once the fight is over."
       }
     },
     {
@@ -149,14 +150,14 @@
       "id": "bucky-barnes",
       "name": "Bucky Barnes",
       "description": "Steve Rogers' childhood best friend and WWII brother-in-arms, whose story doesn't end where the history books say it does.",
-      "titles": ["cap-1", "cap-2", "ant-man-1", "cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "thunderbolts"],
+      "titles": ["cap-1", "cap-2", "ant-man-1", "cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "cap-4", "thunderbolts"],
       "image": "/img/characters/bucky-barnes.jpg",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Steve's protector since they were boys in Brooklyn, a sergeant in the 107th, rescued by Steve from Zola's lab and then lost off a train in the Alps. The history books stop there.",
         "phase-2": "Captain America: The Winter Soldier: HYDRA had him the whole time. Seventy years as their assassin, kept frozen between jobs, memory wiped each time, no record of him anywhere. Sent to kill Steve, something surfaces late enough that he pulls him out of the Potomac and disappears.",
         "phase-3": "Ant-Man: the mid-credits, his metal arm clamped in a vice in a warehouse while Steve and Sam work out who they can safely call.\nCaptain America: Civil War: the film is fought over him. Zemo frames him for the Vienna bombing, uses the trigger words to turn him loose, and then shows Tony the tape of his handlers making him kill the Starks.\nBlack Panther: the post-credits, out of cryo in a Wakandan village, being called White Wolf by the children.\nAvengers: Infinity War: fights at Wakanda and is one of the first to go when the Snap lands.\nAvengers: Endgame: back for the final battle, and entirely unsurprised when Steve chooses to stay in the past.",
         "phase-4": "The Falcon and the Winter Soldier: court-ordered therapy, a list of amends he is working through, and a great deal of arguing with Sam. He makes peace with some of the people the Winter Soldier hurt, and pushes Sam towards the shield.",
-        "phase-6": "Thunderbolts*: a congressman, of all things, until Valentina's schemes pull him back into the field with a team of misfits who end the film rebranded as the New Avengers."
+        "phase-6": "Captain America: Brave New World: one scene, at the hospital, telling Sam that Steve gave people something to believe in and Sam gives them something to aspire to. He is running for Congress by then.\nThunderbolts*: a congressman, of all things, until Valentina's schemes pull him back into the field with a team of misfits who end the film rebranded as the New Avengers."
       }
     },
     {
@@ -241,11 +242,12 @@
       "id": "peter-parker",
       "name": "Peter Parker / Spider-Man",
       "description": "A Queens high-schooler juggling homework and web-slinging, taken under Tony Stark's wing.",
-      "titles": ["cap-3", "spiderman-1", "avengers-3", "avengers-4", "spiderman-2", "spiderman-3"],
+      "titles": ["cap-3", "spiderman-1", "avengers-3", "avengers-4", "spiderman-2", "spiderman-3", "spiderman-4"],
       "image": "/img/characters/peter-parker.avif",
       "phases": {
         "phase-3": "Captain America: Civil War: Stark recruits him out of Queens for the airport fight, and he is still hiding all of it from Aunt May.\nSpider-Man: Homecoming: the Vulture, who turns out to be his homecoming date's father. He turns down a place on the Avengers to stay a neighbourhood hero.\nAvengers: Infinity War: dragged to Titan anyway, where he dusts in Tony's arms.\nAvengers: Endgame: back through the portals, and at the funeral afterwards.",
-        "phase-4": "Spider-Man: Far From Home: Tony's legacy, EDITH, and Quentin Beck's con, which ends with his identity broadcast to the world and a murder pinned on him.\nSpider-Man: No Way Home: a botched memory spell cracks the multiverse and pulls in villains, and two other Peter Parkers, from universes where they already knew who he was. He loses May to the Green Goblin, chooses to cure the villains rather than send them back to die, and ends the film having Strange erase Peter Parker from every mind on Earth. Last seen alone in a bedsit with a homemade suit and a GED study guide."
+        "phase-4": "Spider-Man: Far From Home: Tony's legacy, EDITH, and Quentin Beck's con, which ends with his identity broadcast to the world and a murder pinned on him.\nSpider-Man: No Way Home: a botched memory spell cracks the multiverse and pulls in villains, and two other Peter Parkers, from universes where they already knew who he was. He loses May to the Green Goblin, chooses to cure the villains rather than send them back to die, and ends the film having Strange erase Peter Parker from every mind on Earth. Last seen alone in a bedsit with a homemade suit and a GED study guide.",
+        "phase-6": "Spider-Man: Brand New Day: four years into keeping his identity to himself, with Ned and MJ graduated and back in New York without him. Stress accelerates the mutations in his arachnid DNA, he builds an inhibitor to suppress them, and he takes it off at the end. He is shot saving Jean Grey, and the last thing he does is walk up to Ned and introduce himself as Peter."
       }
     },
     {
@@ -1189,7 +1191,7 @@
       "imagePosition": "top",
       "phases": {
         "phase-4": "Doctor Strange in the Multiverse of Madness: a variant only. The Illuminati's Reed explains exactly how dangerous Wanda is, shortly before she demonstrates it on him.",
-        "phase-6": "The Fantastic Four: First Steps: on Earth-828, four years into being his world's first family, Reed hits the problem he cannot out-think. Galactus wants his newborn son Franklin as the price of sparing Earth. He refuses the trade, turns a planet's worth of panic into a plan, and helps put the Devourer through a teleport portal. The tag moves the family to the main universe."
+        "phase-6": "The Fantastic Four: First Steps: on Earth-828, four years into being his world's first family, Reed hits the problem he cannot out-think. Galactus wants his newborn son Franklin as the price of sparing Earth. He refuses the trade, turns a planet's worth of panic into a plan, and helps put the Devourer through a teleport portal. Four years later a man in a green cloak gets into the Baxter Building and sits down with Franklin."
       }
     },
     {
@@ -1222,6 +1224,15 @@
       "image": "/img/characters/ben-grimm.webp",
       "phases": {
         "phase-6": "The Fantastic Four: First Steps: the pilot who paid for the cosmic rays with his skin, and by now Earth-828's favourite uncle. Yancy Street's own, quietly courting a schoolteacher, and first through every wall when Galactus arrives."
+      }
+    },
+    {
+      "id": "franklin-richards",
+      "name": "Franklin Richards",
+      "description": "The son of Reed Richards and Sue Storm, born during The Fantastic Four: First Steps while his parents' world waits to see whether he has powers of his own.",
+      "titles": ["fantastic-four-1"],
+      "phases": {
+        "phase-6": "The Fantastic Four: First Steps: born on board the Excelsior at the edge of a neutron star, with Galactus forcing the birth early because he wants the baby as his successor. Franklin has the Power Cosmic, his parents refuse to hand him over, and most of the planet decides one baby is a fair price for a world. Reed ends up using him as bait. Galactus snatches him off the Baxter Building, and when the last fight kills Sue, Franklin puts his hands on her and brings her back. Four years later he is sitting on the couch with a man in a green cloak who has taken his mask off."
       }
     },
     {
@@ -1444,7 +1455,7 @@
       "phases": {
         "phase-1": "The Incredible Hulk: a career commando who chases the Hulk's power through Ross's serum and Banner's blood until he becomes the Abomination, and wrecks Harlem before the Hulk chokes him out.",
         "phase-4": "Shang-Chi and the Legend of the Ten Rings: cage-fighting Wong, with whom he appears to have an arrangement.",
-        "phase-5": "She-Hulk: Attorney at Law: Jen's client at his parole hearing, running a wellness retreat with seven soul mates. The reform is largely genuine. The paid Abomination appearances breaking his parole are also real, and he goes back to the Raft."
+        "phase-5": "She-Hulk: Attorney at Law: Jen's client at his parole hearing, running a wellness retreat with seven soul mates. The reform is largely genuine. The paid Abomination appearances breaking his parole are also real, and he goes back to the Damage Control prison, until Wong breaks him out again in the credits scene and takes him to Kamar-Taj."
       }
     },
     {
@@ -1471,6 +1482,16 @@
         "phase-4": "The Falcon and the Winter Soldier: she appears beside a court-martialled John Walker with a card that has not been printed yet, and the title U.S. Agent.",
         "phase-5": "Black Panther: Wakanda Forever: the day job, which is Director of the CIA. She is also Everett Ross's ex-wife, and she arrests him personally.",
         "phase-6": "Thunderbolts*: the containment-room trap was her shredding evidence with the personnel still inside it. When the survivors walk out alive with Bob, she turns a press conference around mid-sentence and introduces the New Avengers."
+      }
+    },
+    {
+      "id": "p-cleary",
+      "name": "P. Cleary",
+      "description": "An agent of the Department of Damage Control, and the man the agency puts in charge whenever somebody with powers turns up.",
+      "titles": ["spiderman-3", "ms-marvel"],
+      "phases": {
+        "phase-4": "Spider-Man: No Way Home: the Damage Control agent who arrests Peter Parker over the London footage, then works through May Parker, Ned Leeds and Michelle Jones in the interrogation rooms. He threatens May with child endangerment for encouraging her nephew, and loses the whole case when Matt Murdock walks in and has the charges dismissed.",
+        "phase-5": "Ms. Marvel: he sees the AvengerCon video, tells Agent Deever to bring the enhanced individual in, and sends her to search every temple, community centre and mosque in Jersey City. He is also the one who reins Deever in at the end, when chasing a teenager outside a high school starts looking like bad press."
       }
     },
     {
@@ -1549,6 +1570,15 @@
       }
     },
     {
+      "id": "frank-castle",
+      "name": "Frank Castle / Punisher",
+      "description": "A Marine veteran whose wife and two children were killed in a mass shooting in Central Park. He kills criminals for a living, and he does not kill innocents.",
+      "titles": ["spiderman-4"],
+      "phases": {
+        "phase-6": "Spider-Man: Brand New Day: already working the same case when Spider-Man crosses his path, and the two of them see it through together. He decides Jean Grey has to die and fires on her from a distance, Peter takes the bullet, and Castle gets him to Metro-General and then wears the suit himself so Peter can leave unnoticed."
+      }
+    },
+    {
       "id": "gravik",
       "name": "Gravik",
       "description": "A young Skrull revolutionary leading a rogue faction that's done waiting for a new homeworld.",
@@ -1610,6 +1640,15 @@
       "phases": {
         "phase-2": "Guardians of the Galaxy: the zealot who breaks his deal with Thanos the moment the orb shows him what is inside it, and points planet-killing power at Xandar. He is undone by a dance-off and a held hand.",
         "phase-3": "Captain Marvel: set in 1995, with a younger Ronan leading an Accuser bombardment of Earth until Carol takes his missiles, and most of his fleet, out of the sky on her own. He leaves saying they will be back for the weapon, meaning her."
+      }
+    },
+    {
+      "id": "dar-benn",
+      "name": "Dar-Benn",
+      "description": "The Kree Supremor, holding together what is left of Hala after a civil war took the planet's air, its water and the light of its sun. She was a Starforce soldier before she took charge.",
+      "titles": ["the-marvels"],
+      "phases": {
+        "phase-5": "The Marvels: the Kree Supremor, who was in the building as a Starforce soldier when Carol Danvers destroyed the Supreme Intelligence, and who calls her the Annihilator. She digs one of the Quantum Bands out of a ruined Kree city on MB-418, forces more power through it with an Accuser's Universal Weapon, and opens jump points that siphon other planets into Hala. Tarnax IV loses its atmosphere and Aladna loses its ocean before she goes for Earth's sun. She dies putting both bands on at once, which is what tears the hole Monica Rambeau has to close."
       }
     },
     {
@@ -1852,11 +1891,12 @@
       "name": "The Department of Damage Control",
       "type": "org",
       "description": "A federal agency set up to clear away what the fighting leaves behind, and steadily more interested in the people doing the fighting.",
-      "titles": ["spiderman-1", "spiderman-3", "ms-marvel"],
+      "titles": ["spiderman-1", "spiderman-3", "she-hulk", "ms-marvel", "spiderman-4"],
       "phases": {
         "phase-3": "Spider-Man: Homecoming: a joint federal and Stark Industries operation formed to clean up after the Battle of New York, and the reason Adrian Toomes loses the salvage contract that was keeping his crew in work. Anne Marie Hoag runs it. Peter Parker also spends thirty-seven minutes locked in one of their storage vaults, which is where he works out what his suit can actually do.",
         "phase-4": "Spider-Man: No Way Home: they arrest Peter, MJ, Ned and May in the first few minutes and hold them for questioning over Mysterio's broadcast, with Agent Cleary running the interviews.",
-        "phase-5": "Ms. Marvel: by this point it hunts enhanced people as a matter of policy rather than cleaning up after them. Agent Deever runs the Jersey City operation against Kamala Khan, using Stark drones and a sonic cannon in an alleyway and later raiding her school. Cleary is the one above her, and he is the same official who handled Peter Parker."
+        "phase-5": "She-Hulk: Attorney at Law: it runs the supermax prison in California where Emil Blonsky is held, and it builds the inhibitors that both he and Jennifer Walters are ordered to wear. Its agents arrest Walters at the Southern California Law Awards after she loses her temper on camera, and she wakes up in the same prison.\nMs. Marvel: by this point it hunts enhanced people as a matter of policy rather than cleaning up after them. Agent Deever runs the Jersey City operation against Kamala Khan, using Stark drones and a sonic cannon in an alleyway and later raiding her school. Cleary is the one above her, and he is the same official who handled Peter Parker.",
+        "phase-6": "Spider-Man: Brand New Day: run by director Bill Metzger, holding prisoners on Roosevelt Island, working with the Hand, and hunting mutants by 2028. The agency took Sara Grey for experiments when she was a girl, and Metzger spends the film trying to copy her sister's telepathy. He disappears at the end, with Yelena Belova helping investigate what he was running."
       }
     },
     {

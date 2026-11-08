@@ -2352,51 +2352,149 @@
           "releaseOrder": 36,
           "type": "series",
           "art": { "tmdbId": 92783, "poster": "/5xz2orV8f0usyrfGNshcoXHmiaV.jpg", "backdrop": "/eljErfkQUcFUgQkI4I1soZcH8MW.jpg" },
-          "summary": "Lawyer Jennifer Walters gains the powers of the Hulk after an accident, and must balance a superhero-law specialty with the messiness of everyday life.",
+          "summary": "Jennifer Walters is a lawyer who gains her cousin Bruce Banner's powers and ends up heading a superhuman law division at a firm that only wants her in court as She-Hulk.",
           "beforeWatch": {
-            "context": "A half-hour legal comedy that is much more sitcom than superhero show, and it knows it. It expects you to know Bruce Banner's history, so The Incredible Hulk and the Avengers films help, as does Shang-Chi for one recurring supporting character. It also breaks the fourth wall constantly, which is the format, not a glitch.",
-            "watchFirst": ["incredible-hulk","avengers-4","shang-chi"]
+            "context": "Bruce Banner flies a Quinjet off Earth at the end of Avengers: Age of Ultron and crashes on Sakaar, where he is stuck as the Hulk for two years until Thor finds him in Thor: Ragnarok. During the five years after the Snap he spends eighteen months in a gamma lab merging his own mind with the Hulk's body, and he stays in that form, Smart Hulk, from then on. The Nano Gauntlet burns his right arm in Avengers: Endgame, so by the Shang-Chi and the Legend of the Ten Rings post-credits scene he is in human form with a device on his wrist and the arm in a sling. That film also has Wong fighting the Abomination in a cage in Macau and then taking him away through a portal. The series itself is a half-hour legal comedy, and Jennifer Walters regularly breaks the fourth wall to talk directly to the audience. Deadpool usually gets the credit for that habit in Marvel, but She-Hulk was given the trait by writer John Byrne in the comics back in 1989, which is two years before Deadpool even existed.",
+            "watchFirst": ["avengers-4","shang-chi"]
           },
           "inUniverseSetting": "2025",
           "deepDive": {
-            "plot": "After a car accident exposes her to her cousin Bruce Banner's blood, lawyer Jennifer Walters unexpectedly gains her own Hulk form, which she can control far more easily than Bruce ever could, to his visible annoyance. Reluctantly stepping into a superhuman law specialty at her firm, Jennifer navigates dating, online harassment, and a conspiracy to steal her blood, culminating in a fourth-wall-breaking finale where Jennifer literally storms the show's own production to demand a more satisfying ending.",
-            "significance": "Brings Daredevil back properly and picks up The Incredible Hulk fourteen years later, both inside a legal sitcom that spends its finale arguing with its own writers about how MCU shows end.",
-            "orderNote": "Placed early in Phase Five, in the same 'present day' period as Ms. Marvel and Love and Thunder."
+            "plot": "A Sakaaran ship drops into the road in front of Jennifer Walters' car and sends it down a hill. Her cousin Bruce Banner is in the passenger seat, the crash breaks the device that has been keeping him human, and his blood gets into the cut on her arm. She turns into a Hulk on the spot. Banner takes her to the island Tony Stark bought him and spends days training her, and she keeps her own mind and her own temper as a Hulk, which took him years. Her blood heals the arm the Nano Gauntlet burned. She goes back to work as a deputy district attorney in Los Angeles and hulks out in open court to stop a woman called Titania charging the room. The other side argues that the stunt swayed the jury, wins a mistrial, and the district attorney fires her. Holden Holliway hires her to head a superhuman law division at his firm instead, on the condition that she works as She-Hulk and never as herself. Her first client is Emil Blonsky, the Abomination, who wants parole from a Damage Control supermax prison, and she wins it on the condition that he never transforms again. Wong sues a stage magician for opening real portals during his act. Titania trademarks the name She-Hulk, and proving she used it first means admitting in court that she used it on a dating app. Underneath all of that, an online forum called Intelligencia is collecting threats against her, and somebody is trying to get hold of her blood. Four men with Asgardian weapons try for a sample in her driveway and cannot break her skin. The man she has been seeing succeeds by taking a sample while she sleeps. At an awards gala the forum hijacks the screens, puts her private life in front of the room, and she wrecks the place on camera. Damage Control arrest her, and the plea deal that gets her out costs her the job and puts an inhibitor on her arm. She and her friends work out who runs the forum, follow him to Blonsky's ranch, and find him about to turn himself into a Hulk with a serum made from her blood. Banner then drops through the roof. Jennifer breaks her inhibitor instead of finishing the fight, climbs out through the Disney+ menu into the writers' room and then a server room, and argues a machine called K.E.V.I.N. into giving her a different ending.",
+            "significance": "We get She-Hulk's origin, and a good deal more about how being a Hulk works. Jennifer keeps her own mind from her first transformation, so the dual personality is actually a unique mental issue for Bruce Banner. Emil Blonsky finally gets a chance to explain his actions from The Incredible Hulk. His account is that he was simply a decorated soldier following orders before the flawed Super Soldier Serum corrupted his mind. Luke Jacobson is introduced, a tailor who dresses the superhero trade, and the suit and billy club he made for Daredevil are what bring Matt Murdock to Los Angeles. Murdock fights in yellow and red in this series, the colours of his first costume in the comics, and he and Jennifer end up together for a night. The Department of Damage Control run the superhuman prison, build the inhibitors and make the arrest. Banner comes back from Sakaar in the last five minutes with a teenage son called Skaar. And there is a blink-and-you-miss-it moment where an online article in the second episode asks why there is a giant statue of a man sticking out of the ocean, which is Tiamut, the Celestial that Sersi turned to stone in the Indian Ocean at the end of Eternals.",
+            "orderNote": "Early in Phase Five and straight after Eternals. The second episode has that article about a stone figure in the ocean, which is the body Sersi leaves behind at the end of that film, so Eternals has to come first."
           },
           "watchFor": [
-            { "name": "It is a sitcom, on purpose" },
-            { "name": "Jennifer Walters", "characterId": "jennifer-walters", "thisFilm": "Gets her powers from Bruce's blood in a car accident and spends the series annoyed that having them is treated as more interesting than being extremely good at her job." },
-            { "name": "Emil Blonsky", "characterId": "emil-blonsky", "thisFilm": "Up for parole, claiming reform, running a wellness retreat for former villains. The seven-limerick apology is real. Whether he's genuine is left deliberately unclear.", "future": "First proper follow-up to The Incredible Hulk in fourteen years." },
-            { "name": "Wong", "thisFilm": "Turns up constantly, breaks Blonsky out of prison for a sorcerers' duel, and is a terrible witness. He's the connective tissue of this whole stretch of the MCU." },
-            { "name": "Matt Murdock", "characterId": "matt-murdock", "thisFilm": "Arrives in the yellow suit, wins his case, and leaves in the morning. Played much lighter here than in his own show, which the series knows.", "future": "Daredevil: Born Again picks him up in a very different register." },
-            { "name": "Titania", "thisFilm": "An influencer who trademarks the She-Hulk name, which is a more accurate depiction of what would happen than most of the MCU manages." },
-            { "name": "The finale", "thisFilm": "Jennifer breaks out of the show, walks across the Disney+ menu, and argues with the writers' room about her own ending. Nothing else in the MCU does this.", "nameIsSpoiler": true },
-            { "name": "Skaar", "thisFilm": "Bruce returns from Sakaar with a teenage son, introduced in the last minute and given nothing to do.", "future": "Unfollowed so far.", "nameIsSpoiler": true }
+            {
+              "name": "Jennifer Walters",
+              "characterId": "jennifer-walters",
+              "thisFilm": "Bruce Banner's cousin, and a deputy district attorney in Los Angeles until the crash. His blood gets into a cut on her arm, giving her the ability to transform into a Hulk. Unlike her cousin, she retains her complete consciousness and control over her temper right from her very first transformation."
+            },
+            {
+              "name": "Bruce Banner",
+              "characterId": "bruce-banner",
+              "thisFilm": "He trains Jennifer on the private island Tony Stark bought him, and he is openly jealous that she is better at this than he was. His right arm has been in a sling since the Nano Gauntlet, and a sample of Jennifer's blood heals the injury overnight. The crash destroyed the device that was keeping him human, so he is Smart Hulk for the rest of the series. He leaves Earth on a Sakaaran ship in the second episode and is gone until the finale."
+            },
+            {
+              "name": "The DODC",
+              "characterId": "damage-control",
+              "thisFilm": "The Department of Damage Control hold Blonsky in a supermax prison in California, and they build the inhibitors that both he and Jennifer are ordered to wear. Their agents are the ones who arrest her at the awards gala, and she wakes up in the same prison Blonsky was in.",
+              "future": "Ms. Marvel has them hunting Kamala Khan through New Jersey with Stark drones, and raiding her school. By Wonder Man they have a prison of their own, and by Spider-Man: Brand New Day they are experimenting on the people they take.",
+              "spoils": "Ms. Marvel/Spider-Man: Brand New Day"
+            },
+            {
+              "name": "Emil Blonsky",
+              "characterId": "emil-blonsky",
+              "nameIsSpoiler": true,
+              "thisFilm": "The Abomination from The Incredible Hulk, in a glass cell, and Jennifer's first client. He says he has dealt with the rage and can switch it off at will, and he wins parole on the condition that he never becomes the Abomination again. He then takes the inhibitor off so he can keep taking paid appearances as the Abomination, which is what puts him back in prison. Wong takes him out of his cell again in the credits scene of the finale."
+            },
+            {
+              "name": "Wong",
+              "characterId": "wong",
+              "nameIsSpoiler": true,
+              "thisFilm": "The Sorcerer Supreme, and one of the firm's clients. He tells the parole board that he broke Blonsky out of prison once, as a personal training test. He also hires Jennifer to stop a stage magician who keeps opening real portals, and he spends most of the series at Kamar-Taj getting through television with Madisynn King, the volunteer that magician sent to a hell dimension."
+            },
+            {
+              "name": "Matt Murdock",
+              "characterId": "matt-murdock",
+              "nameIsSpoiler": true,
+              "thisFilm": "Daredevil, in Los Angeles, as opposing counsel. He represents Luke Jacobson, beats Jennifer in court, and then works with her to get Jacobson back from the client who kidnapped him. Jacobson called in a favour to get him, because Murdock owes him for the suit and the billy club. He fights in yellow and red, the colours of his first costume in the comics. He and Jennifer sleep together afterwards, which puts her on a long list of his girlfriends.",
+              "future": "He goes back to New York and to the red suit. His own series is Daredevil: Born Again, where Wilson Fisk runs for mayor."
+            },
+            {
+              "name": "Skaar",
+              "nameIsSpoiler": true,
+              "thisFilm": "Banner comes back for the family barbecue in the finale and introduces a teenage son he had on Sakaar."
+            }
           ],
           "seasons": [
             {
               "seasonNumber": 1,
               "episodes": [
-                { "id": "she-hulk-e1", "episodeNumber": 1, "title": "A Normal Amount of Rage", "summary": "A car accident transfers some of Bruce Banner's blood into his cousin Jennifer Walters, unexpectedly turning her into a Hulk." },
-                { "id": "she-hulk-e2", "episodeNumber": 2, "title": "Superhuman Law", "summary": "Jennifer takes a job at a firm's new superhuman law division, complicating her attempt to keep a normal life." },
-                { "id": "she-hulk-e3", "episodeNumber": 3, "title": "The People vs. Emil Blonsky", "summary": "Jennifer represents Emil Blonsky in his bid for parole, drawing unwanted attention from a secretive government agency." },
-                { "id": "she-hulk-e4", "episodeNumber": 4, "title": "Is This Not Real Magic?", "summary": "A run-in with a washed-up sorcerer and a dating app disaster test Jennifer's patience in and out of the courtroom." },
-                { "id": "she-hulk-e5", "episodeNumber": 5, "title": "Mean, Green, and Straight Poured into These Jeans", "summary": "Jennifer deals with online harassment after a video of her as She-Hulk goes viral." },
-                { "id": "she-hulk-e6", "episodeNumber": 6, "title": "Just Jen", "summary": "Jennifer tries dating without turning into She-Hulk, with predictably messy results." },
-                { "id": "she-hulk-e7", "episodeNumber": 7, "title": "The Retreat", "summary": "A trip to Emil Blonsky's villain-wellness retreat reveals a scheme targeting Jennifer's blood." },
-                { "id": "she-hulk-e8", "episodeNumber": 8, "title": "Ribbit and Rip It", "summary": "Jennifer teams up with Daredevil to track down whoever's been stealing her blood." },
+                {
+                  "id": "she-hulk-e1",
+                  "episodeNumber": 1,
+                  "title": "A Normal Amount of Rage",
+                  "summary": "Jennifer Walters is driving her cousin Bruce Banner down the coast when something drops into the road in front of them.",
+                  "deepDive": {
+                    "plot": "Jennifer Walters is driving down the coast with her cousin Bruce Banner, who is explaining the device that keeps him in human form, when a Sakaaran courier craft lands in the road. The car goes down a hill and rolls. The crash breaks the device, his blood gets into the cut on her arm, and she turns into a Hulk and runs. She comes round in the woods, cleans herself up in a bar bathroom, and transforms again outside when a group of men will not leave her alone. Banner tackles her and takes her to a private island Tony Stark bought him, where he has a laboratory and a bar. He explains that the gamma in his blood is what changed her, and that her blood has healed the arm the Nano Gauntlet burned. He also finds out that she stays conscious as a Hulk, which took him years, and he does not take it well. Banner puts her through strength tests, teaches her how to turn back, and tries to get her to accept that she is a superhero now. She tells him she already holds her anger and her fear down every day of her life, then packs her car. He tries to stop her leaving, they fight across the island, he flattens her with a thunderclap and she works out how to do one back, and they wreck his bar. He lets her go. In the present she is a deputy district attorney about to make a closing argument when Titania comes through the courtroom wall, so Jennifer hulks out, puts her through another wall, changes back and finishes the argument."
+                  }
+                },
+                {
+                  "id": "she-hulk-e2",
+                  "episodeNumber": 2,
+                  "title": "Superhuman Law",
+                  "summary": "Being a Hulk in open court costs Jennifer her job, and the firm that hires her has one condition.",
+                  "deepDive": {
+                    "plot": "The courtroom fight makes Jennifer famous and the name She-Hulk sticks to her, which she hates. The other side argues that saving the jury swayed them, the judge calls a mistrial, and the district attorney lets her go. She cannot get hired anywhere else either. At a family barbecue her cousin Ched announces the firing to the table, and her father takes her out to the garage to talk her down. In a bar afterwards Holden Holliway offers her a new superhuman law division at Goodman, Lieber, Kurtzberg & Holliway, and she accepts on the condition that she picks her own paralegal, which gets her Nikki Ramos. On her first day Holliway tells her he wants her working as She-Hulk full time. Augustus Pugliese, who everyone calls Pug, barges in with a welcome basket. Her first case is Emil Blonsky's parole, which she refuses on the grounds that the man tried to kill her cousin, until Holliway threatens to fire her. She visits Blonsky in his cell at the Damage Control supermax prison. He says he can control the transformation now, that the British government loaned him to the Americans to bring in the Hulk, and that they filled him with Super Soldier Serum afterwards. He has written a haiku of apology for every one of his victims. Banner tells her over the phone that one of those haikus reached him and he accepted the apology, then hangs up and leaves Earth on a Sakaaran ship. She calls Holliway to take the case, and he tells her to turn on the television, where footage has appeared of the Abomination fighting in an underground ring."
+                  }
+                },
+                {
+                  "id": "she-hulk-e3",
+                  "episodeNumber": 3,
+                  "title": "The People vs. Emil Blonsky",
+                  "summary": "Jennifer takes Blonsky's parole hearing to the board, with a witness she would rather not call.",
+                  "deepDive": {
+                    "plot": "Jennifer confronts Blonsky about the leaked cage-fight footage. He tells her a Master of the Mystic Arts called Wong took him out of his cell against his will. She then assures the audience that this is not a cameo-every-week show, about two minutes before Wong walks through a portal into her office. Wong confirms the story, more or less, saying he needed a worthy opponent for the tests he had set himself on the way to becoming Sorcerer Supreme. In the next office Pug takes on a case for Dennis Bukowski, who was conned out of his money by Runa, an Asgardian shapeshifter who had been impersonating Megan Thee Stallion. At the hearing Blonsky stays in his cell while the board sits outside. He says he feels remorse, members of his support group speak for him, and to prove he has control he becomes the Abomination in front of everyone, sets off every alarm in the building and changes straight back. Wong testifies, admits in open court that he was the one who broke Blonsky out, and leaves through a portal before anybody can act on it. Runa impersonates the judge in Pug's case and gets sixty days for it, and the real Megan Thee Stallion appears to object. The board grants Blonsky parole on the condition that he never becomes the Abomination again. That night four men with Asgardian-made weapons jump Jennifer in her own driveway, fail to break her skin, and drive off worried about what their boss is going to say."
+                  }
+                },
+                {
+                  "id": "she-hulk-e4",
+                  "episodeNumber": 4,
+                  "title": "Is This Not Real Magic?",
+                  "summary": "Wong wants a stage magician stopped. Jennifer tries internet dating.",
+                  "deepDive": {
+                    "plot": "A failing stage magician called Donny Blaze keeps an audience awake by opening a real portal and sending a volunteer through it. The volunteer, Madisynn King, comes back out in Wong's living room at Kamar-Taj holding a demon's heart and spoils the television he is watching, so Wong hires Jennifer to shut Blaze down. She points out that there is no law against stage magic and no contract to enforce, then serves a cease and desist anyway. In court Madisynn is no use as a witness, Blaze's lawyer argues that nobody can copyright magic, and the judge lets him keep performing. Meanwhile Jennifer makes a dating profile as herself and gets nothing at all. She makes one as She-Hulk and gets more attention than she can sort through, most of it from men who want to know how much she can lift or who call her a specimen. One date goes well. Arthur is a children's cancer doctor and seems to be interested in the woman and not the Hulk. Blaze then conjures a bird that hatches a demon, more of them come through behind it, and Wong opens a portal into Jennifer's evening, so she fights them in a cocktail dress while complaining about the timing. She makes Blaze sign the cease and desist before she finishes the job. She gets back to Arthur, and in the morning he works out that the woman beside him is the same person and leaves. A man arrives at her door with papers. Titania has trademarked the name She-Hulk and is suing her for using it."
+                  }
+                },
+                {
+                  "id": "she-hulk-e5",
+                  "episodeNumber": 5,
+                  "title": "Mean, Green, and Straight Poured into These Jeans",
+                  "summary": "Somebody else owns the name She-Hulk, and proving otherwise means putting Jennifer's dating history on the record.",
+                  "deepDive": {
+                    "plot": "Titania has put the name She-Hulk on a perfume, a smoothie and a billboard, and she is suing Jennifer for using it. Holliway hands the case to Mallory Book, who tells Jennifer the only way through is to prove she used the name first. Book shows the court that the press named her, Titania's lawyer plays a clip of Jennifer telling reporters she will never be She-Hulk, and the hearing stalls. Nikki takes her to Luke Jacobson, a tailor who makes clothes for superheroes, who has no interest in the job until he hears that the suit has to fit a woman who changes size. Pug drags Nikki to a man selling superhero streetwear out of the back of a boba shop, and they both buy fakes. At the office Jennifer works out where she did use the name first. Her dating profile. Book puts the profile in front of the judge and calls her previous matches as witnesses, including Arthur, who explains that he would not have gone out with her if she had not been She-Hulk. Another of them is a wealthy client of Book's called Todd Phelps. The court rules that the name belongs to Jennifer. Titania tells her this is not over. Book takes her for a drink and admits she is impressed that anyone would humiliate themselves that thoroughly for a case, and Jennifer embarrasses herself again by saying out loud that they are friends now. At Jacobson's workshop she collects her suits, and Jacobson tells off an employee for leaving a client's helmet out where she could see it. The helmet is yellow, with horns."
+                  }
+                },
+                {
+                  "id": "she-hulk-e6",
+                  "episodeNumber": 6,
+                  "title": "Just Jen",
+                  "summary": "A friend's wedding, a divorce case with several wives in it, and a website Nikki finds by accident.",
+                  "deepDive": {
+                    "plot": "Jennifer is a bridesmaid at the wedding of an old friend, Lulu, who asks for Jen and not She-Hulk and then treats her badly enough that the rest of the wedding party walk out. Jacobson's dress is the only thing going right. At the office Mallory Book takes on Craig Hollis, who calls himself Mister Immortal and wants out of a marriage. His plan is to fake his death by walking into traffic, which he demonstrates by going out of the window, and Book and Nikki find him alive on a flattened car below. It then turns out he has done this to several spouses already, all of whom are now in the same room, and that the video proving it was posted to a site called Intelligencia. Nikki looks the site up and finds it is largely a pile of threats against She-Hulk. Book tells her Jennifer does not need that in her head. At the wedding Titania arrives as the bride's friend, punches Jennifer in the face while she is being sick outside, and keeps going until Jennifer transforms, which she is drunk enough to find difficult. Titania loses the fight and most of her teeth and leaves on her own. Lulu is too drunk to mind a brawl at her own wedding. Jennifer spends the rest of the night eating chips with Josh Miller, a friend of the groom who is interested in her and not in She-Hulk, and ignores Nikki's calls about the website. In a laboratory somewhere, the people watching the two of them on a screen are loading needles into a metal case."
+                  }
+                },
+                {
+                  "id": "she-hulk-e7",
+                  "episodeNumber": 7,
+                  "title": "The Retreat",
+                  "summary": "Blonsky's parole monitor goes off, and the only way off his ranch is through group therapy.",
+                  "deepDive": {
+                    "plot": "Jennifer and Josh Miller spend a week together, she sleeps with him, and then he stops answering her messages. On the Sunday Blonsky's parole officer calls. The inhibitor that stops Blonsky becoming the Abomination has thrown an alert, and the officer wants She-Hulk there in case. The cause is a shock from an electric fence, so he recalibrates the device and leaves, and two of Blonsky's guests wreck Jennifer's car fighting each other on their way past. She is stuck at the ranch until a tow truck can get out to the wreck. Walking the property for a phone signal, she finds Blonsky running a therapy circle in a barn for Man-Bull, El Águila, Porcupine and Saracen. The Wrecker is in the circle as well, the man who jumped her in her driveway four episodes ago, who has left the Wrecking Crew since. She throws him across the barn before Blonsky calms her down and makes her sit. She ends up telling the group about Miller, including the last message she sent him, which all of them agree was a mistake. The group get her to the point she has been avoiding, which is that she can be everybody's favourite person any time she likes by turning green, and that the one man who wanted the other version of her has gone quiet. They tell her to spend more time as herself, and she sits out the rest of the session as Jennifer. Three days earlier, Miller sat up in her bed, copied everything off her phone, took a sample of her blood and messaged somebody called HulkKing to say he had it."
+                  }
+                },
+                {
+                  "id": "she-hulk-e8",
+                  "episodeNumber": 8,
+                  "title": "Ribbit and Rip It",
+                  "summary": "A client sues the man who made his suit, and the lawyer on the other side has a second job.",
+                  "deepDive": {
+                    "plot": "Eugene Patilio flies badly in a suit Luke Jacobson built him, catches fire and burns his leg, and wants to sue the tailor. Jennifer has to take the case because Patilio's father is a client of the firm, and Jacobson stops speaking to her over it, which also leaves her without a dress for the awards gala. In court Jacobson's lawyer is Matt Murdock, who blocks her witnesses on the grounds of client anonymity, reminds the judge that the Sokovia Accords have been repealed, and then gets Patilio to admit he filled the suit with jet fuel. Jacobson wins. Murdock buys her a drink afterwards, tells her she can do more good as both halves of herself than as either one, and goes. That night Patilio calls to say somebody is attacking him. Jennifer finds Daredevil chasing his car, fights him, pins him and pulls the helmet off, and it is Murdock. Patilio has kidnapped Jacobson to make him build a better suit. The two of them go in together, she ignores his advice about stealth and goes through the wall instead, and Patilio injures himself again trying to escape. Murdock says he is going back to New York and suggests dinner the next time he is in town. Jennifer suggests skipping that part, and he leaves her flat the next morning in the yellow suit. At the Southern California Law Awards, Intelligencia takes over the screens and puts her address, her medical records and a video of her and Josh Miller in front of the room. She loses her temper on camera, and Damage Control arrest her."
+                  }
+                },
                 {
                   "id": "she-hulk-e9",
                   "episodeNumber": 9,
                   "title": "Whose Show Is This?",
-                  "summary": "Jennifer breaks the fourth wall entirely to rewrite her own finale, confronting the show's actual writers' room.",
-                  "watchFor": [
-                    { "name": "Fourth-wall meta finale", "thisFilm": "Jennifer literally walks onto a production set to argue with the writers about her ending.", "future": "A one-of-a-kind, self-aware finale that doesn't so much set up future stories as comment on them." }
-                  ]
+                  "summary": "Jennifer has a plea deal, no job and an inhibitor on her arm, and the finale she has been handed is not the one she wants.",
+                  "deepDive": {
+                    "plot": "Jennifer wakes in the Damage Control supermax prison and gets a plea deal that releases her on condition that she wears an inhibitor. She has been fired, reporters are camped outside her flat, and she moves back in with her parents. Nikki uploads an embarrassing old video of her to Intelligencia to get herself an account, then sends Pug into a members-only meeting. Pug finds the room unbearable and stays anyway, and the man running it reveals himself as HulkKing. He is Todd Phelps, the wealthy client who dated her through the app. Jennifer goes to the ranch looking for Blonsky and finds him at a private event in the barn, turning into the Abomination for a paying crowd and breaking his parole, having left his inhibitor on his chicken. The paying crowd is Intelligencia. Phelps makes a speech about having earned his own power and injects a serum built from her stolen blood, Titania arrives for no reason anybody can explain, and Banner drops through the ceiling assuming Blonsky is the problem. Jennifer stops. She breaks her inhibitor, climbs out through the Disney+ menu, finds her way into the Marvel Studios writers' room and then a server room, and argues with a machine called K.E.V.I.N. about her own finale. She gets the serum plot line cut, Banner's arrival cut, Daredevil put in, and a straight answer that the X-Men are not coming yet. In the version that airs, Phelps is arrested, Blonsky agrees to serve the rest of his sentence, and Banner comes to the family barbecue to introduce his son. Wong then takes Blonsky out of his cell again in the credits scene."
+                  }
                 }
               ]
             }
-          ]
+          ],
+          "optionalViewing": ["incredible-hulk","eternals"]
         },
         {
           "id": "black-panther-2",
@@ -2695,34 +2793,133 @@
           "id": "secret-invasion",
           "title": "Secret Invasion",
           "year": 2023,
-          "narrativeOrder": 9,
+          "narrativeOrder": 10,
           "releaseOrder": 41,
           "type": "series",
           "art": { "tmdbId": 114472, "poster": "/3rINdUPSy9AklJg74jWHOyUXuZd.jpg", "backdrop": "/6mOK9j99OFlxGc3ird2jWUeUha9.jpg" },
-          "summary": "Nick Fury returns to Earth to stop a faction of Skrulls, led by a former ally, from launching a hostile takeover of human society.",
+          "summary": "Nick Fury comes back to Earth to deal with a faction of Skrulls who have given up waiting for the home he promised them.",
           "beforeWatch": {
-            "context": "A slower, colder spy thriller with almost no costumes in it. It's built entirely on the shape-shifting aliens introduced in Captain Marvel and on the promise Fury made them there, so that film is genuinely required rather than merely helpful. Fury has been off-world since Endgame, which the series treats as a character flaw.",
+            "context": "Captain Marvel is the one to have seen. It introduces the Skrulls as shape-shifting refugees running from the Kree, and it ends with Fury and Carol Danvers promising to find them somewhere to live. More than thirty years later that has not happened. The Skrull you know best is Talos, who has worked with Fury since 1995 and stood in for him through most of Spider-Man: Far From Home. Fury has been off Earth since Avengers: Endgame, building an orbital defence platform called S.A.B.E.R. This one is a spy thriller with almost nobody in a costume and no powers on screen until the end, so expect interrogation rooms and safe houses.",
             "watchFirst": ["captain-marvel","avengers-4"]
           },
-          "inUniverseSetting": "2025",
+          "inUniverseSetting": "2026",
           "deepDive": {
-            "plot": "Nick Fury, semi-retired and living off-world, returns to Earth after a bombing reveals that a faction of Skrulls — led by his former ally Gravik, who's lost patience waiting for humanity to give the Skrulls a new home as promised decades ago — has been infiltrating human institutions at the highest levels, planning a full takeover. Fury and a loyal Talos investigate a conspiracy that reaches into the White House itself, and though they narrowly stop Gravik's coup, the show ends with humanity's trust in its own leadership — and in Fury himself — badly shaken.",
-            "significance": "Recontextualizes decades of MCU history by revealing just how deep Skrull infiltration has run, and leaves lingering paranoia and distrust that colors Nick Fury's role in future stories.",
-            "orderNote": "Placed before The Marvels because this one ends with Fury going back to space and that one has him already stationed there, which makes the handoff continuous. Talos dies in this one and does not appear in The Marvels, which settles an order that sources had genuinely disagreed on."
+            "plot": "In Moscow an agent tries to warn Everett Ross that a Skrull faction has been infiltrating Earth for years, and Ross kills him. Maria Hill finds Ross dead at the foot of a building and shifting back into a Skrull, with Talos standing over him, so she calls Fury down from the S.A.B.E.R. station. Talos tells him he has lost his seat on the Skrull Council to a younger Skrull called Gravik, who has a million refugees behind him and no patience left. Gravik means to start a war between the United States and Russia. At New Skrullos, a disused nuclear plant, his people take human faces and human memories and keep the originals alive in pods. Talos's daughter G'iah works for Gravik and feeds her father what she can. Gravik bombs a square in Moscow, kills Maria Hill while wearing Fury's face, and keeps the footage. Rhodes strips Fury of his authority and the Council makes Gravik their general. Sonya Falsworth of MI6 tortures a name out of a captured Skrull and finds the machine Gravik has built, which splices other species into a Skrull. Fury goes home to his wife Priscilla, who is a Skrull called Varra, and who has been ordered to kill him. She refuses. Fury and Talos stop a Skrull-crewed submarine firing on a United Nations plane, and the whole operation turns out to be a trap to find the leak, so Gravik shoots G'iah. She survives by putting herself through the machine. In London, Gravik ambushes the President's motorcade dressed as a soldier, stabs Talos to death and walks off a full magazine from Fury. What he actually wants is the Harvest, a vial of Avengers blood that Fury had the Skrulls collect after the Battle of Earth. Fury digs it out of a grave store in Finland and agrees to hand it over. G'iah goes in his place wearing his face and hands it over. She is standing in the machine when Gravik turns himself into a Super-Skrull, so she comes out with the same powers and kills him. The real Fury is elsewhere with Falsworth, exposing Rhodes as a Skrull in front of President Ritson in time to call off a nuclear strike.",
+            "significance": "The promise Fury made in Captain Marvel comes due, and the answer is that he never kept it. Talos had moved about a million Skrulls to Earth without telling him, and they have spent thirty years living in other people's faces. Maria Hill is shot by Gravik wearing Fury's face, and Talos is stabbed to death in a London street. The real James Rhodes and the real Everett Ross both come out of stasis pods at the end, and the series never says how long either man had been in a pod. G'iah finishes with the powers of every Avenger whose blood went into the Harvest, working for MI6. President Ritson then tells the world the Skrulls exist and signs a bill letting anyone kill one on sight, and people start dying on suspicion. Fury leaves Earth again with Varra, to open talks with the Kree.",
+            "orderNote": "Set in November 2026, more than a year after Ms. Marvel. This one ends with Fury going back to space and The Marvels has him already stationed there, so the handoff only works in that order. Talos also dies in this series and does not appear in that film. Sources had genuinely disagreed about which of the two came first."
           },
           "watchFor": [
-            { "name": "Skrull infiltration", "thisFilm": "Reveals just how deeply Skrulls have infiltrated human institutions over the years.", "future": "Leaves lingering distrust of Nick Fury and S.H.I.E.L.D. across future stories." }
+            {
+              "name": "Nick Fury",
+              "characterId": "nick-fury",
+              "thisFilm": "Older, slower and off his game, which everyone around him says out loud. He has not worked on Earth since Avengers: Endgame, and the Skrull network he built his reputation on was feeding him most of his intelligence.",
+              "future": "He goes back up to S.A.B.E.R. at the end, and The Marvels has him running the station and back in the director's chair.",
+              "spoils": "The Marvels"
+            },
+            {
+              "name": "Talos",
+              "characterId": "talos",
+              "thisFilm": "The Skrull who has worked with Fury since 1995 and stood in for him in Spider-Man: Far From Home. He has lost his council seat, his wife Soren is dead, and his daughter is working for the Skrull who replaced him. Gravik stabs him to death in London."
+            },
+            {
+              "name": "Gravik",
+              "characterId": "gravik",
+              "thisFilm": "A Skrull who lost his parents in the Kree-Skrull War and grew up on Earth waiting for a home that never came. Fury had him killing people young, and the face he wears belonged to the first man he killed on Fury's orders."
+            },
+            {
+              "name": "G'iah",
+              "thisFilm": "Talos's daughter, inside Gravik's organisation and passing information to her father. She ends the series carrying every power in the Harvest, and MI6 recruits her on the spot."
+            },
+            {
+              "name": "Sonya Falsworth",
+              "thisFilm": "MI6, and an old colleague of Fury's. She gets her results by torturing a prisoner, burning a laboratory and shooting the people who will not talk, and she is the one who takes G'iah on at the end."
+            },
+            {
+              "name": "Maria Hill",
+              "characterId": "maria-hill",
+              "thisFilm": "She is the one who calls Fury down to Earth, and Gravik shoots her in Moscow while wearing Fury's face. She has been in the MCU since the Battle of New York, and the footage of that killing is what Gravik uses to keep Fury quiet.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Priscilla Fury",
+              "thisFilm": "Fury's wife, a Skrull called Varra, and one of Talos's old agents. She took the identity of a dying woman called Priscilla Davis with her consent. Gravik orders her to kill Fury, she refuses, and she leaves Earth with him instead.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Who was in the pods",
+              "thisFilm": "The Rhodes who fires Fury and advises the President is a Skrull called Raava, and the Everett Ross killed in the first scene is one as well. Both of the real men are pulled out of stasis at the end.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "The Skrulls",
+              "characterId": "skrulls",
+              "thisFilm": "About a million of them are on Earth, almost all of them living as somebody else. By the end the President has named them publicly and signed a bill that makes any Skrull legal to kill on sight.",
+              "future": "The Marvels finds the survivors settled on Tarnax IV and negotiating with the Kree over somewhere to live, which is the problem this series leaves open.",
+              "spoils": "The Marvels"
+            },
+            {
+              "name": "The Harvest",
+              "thisFilm": "A vial of blood left on the field after the Battle of Earth in Avengers: Endgame. Fury had the Skrulls collect it and buried it in Finland, and Gravik wants it for a machine that writes other species into a Skrull. Whoever takes it gets the powers of every Avenger in the sample."
+            }
           ],
           "seasons": [
             {
               "seasonNumber": 1,
               "episodes": [
-                { "id": "secret-invasion-e1", "episodeNumber": 1, "title": "Resurrection", "summary": "Nick Fury is pulled back to Earth after a bombing reveals a Skrull faction has turned against humanity." },
-                { "id": "secret-invasion-e2", "episodeNumber": 2, "title": "Promises", "summary": "Fury and Talos dig into who's leading the rogue Skrulls, and how far the conspiracy really goes." },
-                { "id": "secret-invasion-e3", "episodeNumber": 3, "title": "Betrayed", "summary": "A mole within Fury's own inner circle is exposed, upending his plan to stop the invasion quietly." },
-                { "id": "secret-invasion-e4", "episodeNumber": 4, "title": "Beloved", "summary": "The Skrulls' endgame comes into focus as they move against world leaders directly." },
-                { "id": "secret-invasion-e5", "episodeNumber": 5, "title": "Harvest", "summary": "Fury is forced to make an impossible sacrifice to keep the invasion from spiraling into war." },
-                { "id": "secret-invasion-e6", "episodeNumber": 6, "title": "Home", "summary": "The invasion reaches its climax, leaving Fury's relationship with Earth's protectors changed for good." }
+                {
+                  "id": "secret-invasion-e1",
+                  "episodeNumber": 1,
+                  "title": "Resurrection",
+                  "summary": "A dead man's warning about the Skrulls gets Nick Fury called down from orbit for the first time in years.",
+                  "deepDive": {
+                    "plot": "In Moscow, an agent called Prescod tries to convince Everett Ross that a faction of Skrulls has been infiltrating Earth for years and is about to move. Ross asks for evidence, then attacks him the moment he reaches for Fury, and shoots him dead. Ross is chased through the streets, misses a jump between buildings and dies on the pavement, where Maria Hill finds him shifting back into a Skrull. The man who was chasing him is Talos. Hill calls Fury down from the S.A.B.E.R. station on the space elevator. Talos tells him Soren is dead, and that he has lost his place on the Skrull Council to a younger Skrull called Gravik. Gravik is planning a bombing dressed up as the work of an American protest group. In Washington, Rhodes tells President Ritson that Fury has gone absent without leave. MI6 bundle Fury off a Moscow street to see Sonya Falsworth, who tells him he is past it and sends him back to space. He leaves a camera behind in her compound. At a disused nuclear plant called New Skrullos, G'iah welcomes a homeless Skrull in and shows him how the operation works. Humans are abducted and copied, face and memory both, and the originals stay alive in pods while a Skrull takes over their lives. Gravik sends G'iah to buy bombs from an arms dealer, and she gets there ahead of Fury and Talos, who find the dealer has been replaced. Hill chases G'iah into a tunnel and loses the fight. Talos catches her and tells her that her mother is dead. G'iah pushes him off, then breaks down out of sight, and tells him where the attack will be."
+                  }
+                },
+                {
+                  "id": "secret-invasion-e2",
+                  "episodeNumber": 2,
+                  "title": "Promises",
+                  "summary": "The Skrull Council picks a side, and Fury finally has to hear how many Skrulls are actually living on Earth.",
+                  "deepDive": {
+                    "plot": "In London in 1997, Fury and Talos gather Skrull refugees in a church hall. Varra introduces him to a boy called Gravik who lost his parents in the Kree-Skrull War. Fury asks them to work for him and promises that he and Carol Danvers will find them a new home. The ones who agree take human faces as a show of loyalty. In the present, the bomb goes off in the square and Gravik kills Maria Hill in front of Fury while wearing Fury's face. Russian police arrest Fury and Talos gets him out, and on the train Fury asks what happened to Skrullos. Talos admits he brought about a million Skrulls to Earth and never mentioned it, because after the Blip Fury had stopped working on the promise. Fury walks away from him, and goes to Hill's funeral, where her mother tells him not to let it be for nothing. The Skrull Council meets. Its members have worked their way into governments and newsrooms, and all but one of them vote to make Gravik their general. The one who refuses is allowed to leave, and she rings Talos. Rhodes meets Fury in a pub, tells him he has brought the world closer to a war, and fires him. Falsworth takes over the interrogation of the Skrull caught at the bombing and gets him to name a family of scientists Gravik has building a machine to make Skrulls stronger. At New Skrullos, G'iah finds the samples it runs on, taken from a Frost Beast, Groot and Cull Obsidian. Gravik breaks the prisoner out and then has him executed for talking. Fury drives to a country house, puts on a wedding ring and walks in to his wife."
+                  }
+                },
+                {
+                  "id": "secret-invasion-e3",
+                  "episodeNumber": 3,
+                  "title": "Betrayed",
+                  "summary": "A submarine with a Skrull crew has a United Nations plane in its sights. The only person who can stop it is the mole.",
+                  "deepDive": {
+                    "plot": "Gravik tells the Council that his people have infiltrated the Royal Navy and will fire on a United Nations plane from a nuclear submarine. The machine will give him Super-Skrulls to meet whoever answers. In a flashback to 1998, Fury and Varra trade intelligence on Dreykov in a Paris cafe, which is where the romance starts. In the present, Varra asks Fury why he has come back and he says revenge, and neither of them says what they both suspect. Gravik knows he has a leak and asks G'iah how the police found the safe house. The two of them go to London to meet Talos at the National Portrait Gallery, where Gravik needles him until the room turns out to be full of his people. Talos stabs him through the hand and watches Extremis close the wound. G'iah slips Talos a burner phone with the plane's coordinates on it while disguised as an old man. Fury rings Falsworth, who has found his camera, and she gives him the submarine commander's name and address. Fury and Talos break into the house in Portsmouth, work out that the commander is a Skrull and the son is real, and use the boy's name, which is the abort code. Talos takes the commander's face and calls the strike off with seconds to spare. The whole thing was a trap to find the mole. Gravik catches G'iah on her way out of New Skrullos, tells her so, and shoots her. Varra collects a gun from a bank deposit box and takes a call from somebody who sounds like Rhodes."
+                  }
+                },
+                {
+                  "id": "secret-invasion-e4",
+                  "episodeNumber": 4,
+                  "title": "Beloved",
+                  "summary": "Fury's wife has been told to kill him, and the President is flying into London for peace talks.",
+                  "deepDive": {
+                    "plot": "G'iah is alive. She used the machine on herself and gave herself Extremis, so the gunshot closed up. In a flashback to 2012, Fury and Varra sit in Paris after the Battle of New York and recite poetry at each other. In the present, Varra meets Raava, the Skrull wearing Rhodes, in a church, and is told that Fury has to die. She argues that he is no longer worth killing, and Raava tells her to do it or be killed herself. Fury is listening on a wiretap. Talos finds G'iah and blames himself, and she asks him what his plan for a home actually is. Amnesty, he says, earned by stopping Gravik, and she calls him delusional for thinking Skrulls should have to earn a home. Fury comes home and tells Varra that marrying her was the worst mistake of his life. She tells him about Priscilla Davis, the dying woman whose face she asked for and was given on one condition. They draw on each other and both fire wide. Fury then visits Raava in her hotel, offers to stay quiet in exchange for his job back, and gets shown the footage of Gravik killing Hill in his face instead. He leaves a tracker in her drink. When Ritson's motorcade reaches London the Resistance hits it dressed as Russian soldiers. Talos gets shot, loses his human shape and still gets the President out of the car. A soldier helps him up, Fury recognises him as Gravik and shoots, and Gravik puts a knife through Talos's chest. Fury empties his gun into Gravik's head and watches the holes close."
+                  }
+                },
+                {
+                  "id": "secret-invasion-e5",
+                  "episodeNumber": 5,
+                  "title": "Harvest",
+                  "summary": "Gravik will let a nuclear strike land on his own people to make Fury hand over something he buried years ago.",
+                  "deepDive": {
+                    "plot": "Fury gets the unconscious President to a hospital. At New Skrullos, Pagon tells Gravik he should have killed Fury when he had him, and Gravik kills him for saying so, then puts a hit out on Varra. His new plan is leverage. He has Raava tell Ritson that the Skrulls are working with Russia, and hand him the coordinates of New Skrullos. A strike there would kill a thousand of his own people along with the humans in the pods, and Gravik is betting that Fury will not allow it. Fury corners Raava at the hospital and she reminds him about the footage. Falsworth shoots an MI6 colleague who turns out to be a Skrull and makes him give up where the scientists are. At New Skrullos several Skrulls try to kill Gravik, and he beats them and cuts one of their throats in front of the rest. Fury meets G'iah in the same London hall where he made the promise in 1997 and tells her Talos is dead. She tells him the samples Gravik has are a substitute for what he really wants. Falsworth reaches the scientists, burns the laboratory, and kills the one who will not talk. G'iah takes Talos's body to Varra's house for the funeral, and the two of them fight off the assassins Gravik sends. Fury flies to Finland with Falsworth and tells her what the Harvest is, a collection of Avengers blood taken off the ground after the Battle of Earth on his orders. He digs it out of a storage unit behind a gravestone, puts his eyepatch back on, and goes to meet Gravik."
+                  }
+                },
+                {
+                  "id": "secret-invasion-e6",
+                  "episodeNumber": 6,
+                  "title": "Home",
+                  "summary": "Fury walks into New Skrullos carrying the one thing Gravik wants, with a nuclear strike already loaded.",
+                  "deepDive": {
+                    "plot": "Fury shoots his way into New Skrullos, sick and slow, and finds Gravik waiting. Gravik tells him the face he is wearing belonged to the first man he killed on Fury's orders, that Talos was weak, and that he will finish humanity once Fury is dead. Fury agrees that he failed the Skrulls, and says that saving people turned out to be easier than changing their minds. He hands over the Harvest and asks Gravik to take it somewhere else. Gravik loads it into the machine and steps in, and comes out with everything in the vial. He swings at Fury, and Fury catches the punch with a Hulk arm and puts him through a smokestack, because the man in the compound was G'iah the whole time. The real Fury is with Falsworth, tranquillising the President's detail and walking in on Raava. Ritson will not believe either of them until Fury shoots her in the head and the body shifts back. He calls off the strike. G'iah and Gravik fight across the compound as the two strongest beings on Earth, and she kills him with Carol Danvers's powers, then opens the pods. The real James Rhodes and the real Everett Ross are inside. Ritson goes on television, tells the world that the Skrulls exist, and signs a bill making any Skrull legal to kill on sight. Falsworth offers G'iah a job. Fury tells Ritson that his new law is killing humans as well as Skrulls, gets nowhere, and leaves for S.A.B.E.R. with Varra to open talks with the Kree, who are willing to discuss a home."
+                  }
+                }
               ]
             }
           ]
@@ -2731,41 +2928,140 @@
           "id": "ms-marvel",
           "title": "Ms. Marvel",
           "year": 2022,
-          "narrativeOrder": 10,
+          "narrativeOrder": 9,
           "releaseOrder": 34,
           "type": "series",
           "art": { "tmdbId": 92782, "poster": "/3HWWh92kZbD7odwJX7nKmXNZsYo.jpg", "backdrop": "/mfcLUWASJghU8MTNK38eYktfE83.jpg" },
-          "summary": "New Jersey teenager and superhero fangirl Kamala Khan discovers she has real superpowers of her own, tied to a mysterious family heirloom.",
+          "summary": "Kamala Khan, a teenager in Jersey City who writes Avengers fan fiction, puts on an old family bangle and finds out she can build solid light out of nothing.",
           "beforeWatch": {
-            "context": "A teenage coming-of-age story in Jersey City, and a very light lift — it needs no homework beyond knowing that the Avengers are famous in-universe, which the show is largely about. Kamala is a fan of theirs, so the more you've seen the more her enthusiasm lands, but nothing is required.",
-            "watchFirst": []
+            "context": "After Avengers: Endgame the Avengers are famous enough to have their own convention and a merchandise line, and Kamala is as deep in that fan base as a teenager can get. Captain Marvel is her favourite amongst the heroes. The Department of Damage Control has been chasing people with powers since Spider-Man: No Way Home. Agent Cleary arrested Peter Parker in that film and worked through May Parker, Ned Leeds and Michelle Jones in the interrogation rooms, until Matt Murdock got the charges dropped. Kamala is the MCU's first Muslim lead, and the Khans are Pakistani-American. Their house, their mosque and the family's history in Karachi are most of the setting. The series is shot as a teen comedy, with doodles and animation drawn over the top.",
+            "watchFirst": ["avengers-4","spiderman-3"]
           },
-          "inUniverseSetting": "2025",
+          "inUniverseSetting": "Fall of 2025",
           "deepDive": {
-            "plot": "New Jersey teenager and Captain Marvel superfan Kamala Khan discovers her grandmother's old bangle grants her real superpowers, tied to an ancient race called the Clandestines who were stranded on Earth generations ago. As Kamala learns to control her powers and juggle her Muslim-American family life, she uncovers her own family's hidden connection to the bangle through her great-grandmother, who fled during the Partition of India. By the end, Kamala's growing powers briefly cause her to swap places with Carol Danvers herself, catching the cosmic hero's attention for the first time.",
-            "significance": "Introduces Kamala Khan, one of the most beloved modern Marvel characters, and directly sets up her recruitment into a bigger team alongside Carol Danvers and Monica Rambeau.",
-            "orderNote": "Placed directly before The Marvels, because this series ends on the swap that film opens with, in the same broad 2025 period as the rest of Phase Five."
+            "plot": "Kamala Khan lives in Jersey City, draws and writes fan fiction about the Avengers, and cannot pass her driving test. Her parents refuse to let her go to AvengerCon, so she sneaks out in a Captain Marvel costume. She is wearing an old bangle that arrived in a box of her great-grandmother's things from Karachi, and putting it on lets her make solid light. Her friend Bruno helps her work out what she can do. A video of her powers at AvengerCon reaches the Department of Damage Control, and Agent Deever starts hunting her on Cleary's orders, searching mosques and community centres across the city. A new boy at school called Kamran turns out to be the son of Najma, who leads a group called the Clandestines. They are exiles from the Noor Dimension, and on Earth they were taken for Djinn. What they want is Kamala's bangle, to open a rift home. Bruno works out that the rift would tear Earth apart, so Kamala refuses and Najma turns on her. Kamala then learns that her great-grandmother Aisha was one of the Clandestines. Aisha took the bangle off a Kree corpse in a Ten Rings temple, hid it and started a family, and Najma killed her over the bangle. In Karachi, Kamala meets Kareem of the Red Daggers, and the bangle throws her back to the Partition of India in 1947. Her own light turns out to be what guides her grandmother Sana through the crowd to her father. The bangle tears a rift open in Karachi on her way back, and Najma gives herself up to seal it, calling out to Kamran as she goes. The call reaches him in Jersey City and leaves him with Kamala's powers. Damage Control comes for him, and Kamala's family, friends and neighbourhood get him out of the country. Bruno then examines Kamala's genes and tells her that she carries a mutation.",
+            "significance": "Kamala Khan is introduced and gets her origin as Ms. Marvel. In the comics she is a polymorph who stretches and grows parts of her body. The MCU swapped that for hard light she shapes into giant fists and platforms, which is probably a good deal easier to animate. The word embiggen survives from the comics, and she says it in the last episode. The bangle she wears does not hand her the powers, but unlocks what was already there and makes it easier to control. In the last episode Bruno tells her that her genes carry a mutation the rest of her family does not have. The iconic theme from X-Men: The Animated Series plays as he says 'mutation'. Damage Control is back, and this time the agency acts even more as the antagonist. Its agents treat an unidentified enhanced teenager as a threat to be brought in. The Clandestines bring in a new race and the Noor Dimension they were exiled from. In the post-credits scene Kamala swaps places with Carol Danvers.",
+            "orderNote": "The series runs through the fall of 2025, so it comes before both Secret Invasion and The Marvels, whose order against each other is the part people actually dispute. The post-credits scene is the exception, because it is the same moment The Marvels opens on, about a year after the rest of the series."
           },
           "watchFor": [
-            { "name": "Kamala Khan / Ms. Marvel", "characterId": "kamala-khan", "thisFilm": "Discovers her powers come from a bangle passed down through her family.", "future": "Becomes a core member of the young hero team assembled in The Marvels.", "spoils": "The Marvels" }
+            {
+              "name": "Kamala Khan",
+              "characterId": "kamala-khan",
+              "thisFilm": "Her powers are hard light. She makes platforms to run across, shields to hide behind and oversized fists to hit with. She goes with the name Ms. Marvel in the last episode."
+            },
+            {
+              "name": "Bruno",
+              "thisFilm": "Kamala's best friend, the 'genius' of the series, and the first person to know about her powers. He builds her costume and finds out that Kamala is potentially a mutant. He has early admission to Caltech, and the series ends with him leaving Jersey City for California."
+            },
+            {
+              "name": "Kamala's parents",
+              "thisFilm": "Muneeba and Yusuf Khan. Muneeba is the stricter of the two and Yusuf is the softer of the two. Both of them end the series on Kamala's side.",
+              "future": "Yusuf Khan turns up years later in Daredevil: Born Again, working as an assistant manager at a New York bank. He handles Matt Murdock's loan application, and is then taken hostage when the bank is robbed."
+            },
+            {
+              "name": "Kamran",
+              "thisFilm": "The new boy at school, and Najma's son. He is raised to believe the Clandestines can go home, and he turns on his mother once he learns what opening the rift would do to Earth. The energy from the closing rift leaves him with Kamala's powers, so Damage Control comes for him next."
+            },
+            {
+              "name": "P. Cleary",
+              "characterId": "p-cleary",
+              "thisFilm": "The Damage Control agent who arrested Peter Parker in Spider-Man: No Way Home. He hands Agent Deever the Jersey City case and tells her to search every temple, community centre and mosque in the city. When Deever goes after Kamala outside her school, he pulls her back over the bad press."
+            },
+            {
+              "name": "The Department of Damage Control",
+              "characterId": "damage-control",
+              "thisFilm": "The federal agency that cleaned up after the Battle of New York. Its remit now covers apprehending enhanced individuals and seizing alien artefacts. In practice that means Stark drones and a sonic cannon in an alleyway, an attempt to search a mosque without a warrant, and a supermax prison.",
+              "future": "Cleary moves to the agency's Los Angeles office in Wonder Man, under orders to put more people in the supermax prison so its budget can be justified, and he picks Simon Williams. He spends five episodes of that series trying to get Williams into custody."
+            },
+            {
+              "name": "The Clandestines",
+              "thisFilm": "Beings exiled from the Noor Dimension long enough ago that the people who met them in Asia took them for Djinn. Najma is their leader, and the others are Aadam, Saleem and Fariha, with Aisha the one who left. Opening the way back needs a pair of bangles, and they only ever found Aisha's."
+            },
+            {
+              "name": "The bangle",
+              "future": "There are two bangles, and both are far older than the Clandestines. The Kree forged the pair in ancient times to build their jump point network, and Carol Danvers identifies them as the Quantum Bands in The Marvels. The second one turns up on Dar-Benn, which is what starts that film.",
+              "spoils": "The Marvels"
+            },
+            {
+              "name": "Mutants",
+              "characterId": "mutants",
+              "thisFilm": "Bruno runs Kamala's genes against her family's, because she is the only one who can use the bangle, and tells her there is a mutation in hers. Kamala shrugs it off as one more label for people with powers.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Kamala and Carol trade places",
+              "thisFilm": "The post-credits scene has Kamala pulled out of her bedroom while Carol Danvers appears in her place, standing among the Captain Marvel posters and wondering where she is.",
+              "future": "Their light powers are entangled, so the two of them swap places whenever both are using them at once. Monica Rambeau is caught in it as well, because Dar-Benn is wearing the second bangle, and the three spend most of The Marvels teleporting into each other's fights.",
+              "spoils": "The Marvels",
+              "nameIsSpoiler": true
+            }
           ],
           "seasons": [
             {
               "seasonNumber": 1,
               "episodes": [
-                { "id": "ms-marvel-e1", "episodeNumber": 1, "title": "Generation Why", "summary": "Kamala Khan dreams of being a superhero, then unexpectedly gains real powers after putting on her grandmother's bangle." },
-                { "id": "ms-marvel-e2", "episodeNumber": 2, "title": "Crushed", "summary": "Kamala tries to balance her new powers with school, family, and her first crush." },
-                { "id": "ms-marvel-e3", "episodeNumber": 3, "title": "Destined", "summary": "A secret society called the Clandestines reveals the true, otherworldly origin of Kamala's powers." },
-                { "id": "ms-marvel-e4", "episodeNumber": 4, "title": "Seeing Red", "summary": "Kamala's family history and the Partition of India collide with her present-day fight against the Clandestines." },
-                { "id": "ms-marvel-e5", "episodeNumber": 5, "title": "Time and Again", "summary": "A trip into the past reveals how Kamala's grandmother first came into possession of the bangle." },
+                {
+                  "id": "ms-marvel-e1",
+                  "episodeNumber": 1,
+                  "title": "Generation Why",
+                  "summary": "Kamala Khan wants to go to the first AvengerCon and her parents have said no. She sneaks out with an old bangle of her great-grandmother's on her wrist.",
+                  "deepDive": {
+                    "plot": "Kamala Khan posts a video about Captain Marvel to her channel, Sloth Baby Productions, then fails her driving test on the spot. At school her counsellor tells her to think about her future instead of her fantasy land. She wants to go to the first AvengerCon with her friend Bruno Carrelli, and she needs a parent to drive them. A box of her Nani's old things arrives from Karachi, and Kamala pulls a bangle out of it while her mother Muneeba is throwing the rest away. Her parents say no to the convention. Muneeba changes her mind the next morning on the condition that Yusuf comes along dressed as the Hulk, Kamala calls that humiliating, and the offer is withdrawn. On the roof above the Circle Q she tells Bruno that brown girls from Jersey City do not save the world. He tells her the opposite and hands her a pair of photon gloves he has built for her costume. She sneaks out to AvengerCon instead, changes in the toilets, and leaves the gloves behind. On stage in the cosplay contest she puts the bangle on, and hard light comes out of her. She loses control of the light, a giant Mjolnir prop swings towards her classmate Zoe Zimmer, and Kamala catches her out of the air on a platform of light. Bruno gets her home, where Muneeba is waiting and tells her to start thinking about herself. Kamala lies on her bed with her hand still glowing. At the Department of Damage Control, Agents Cleary and Deever watch the footage going round social media and decide to bring a witness in."
+                  }
+                },
+                {
+                  "id": "ms-marvel-e2",
+                  "episodeNumber": 2,
+                  "title": "Crushed",
+                  "summary": "Kamala starts working out what the bangle can do. A new boy at school turns up at exactly the right moment, twice.",
+                  "deepDive": {
+                    "plot": "Kamala walks into school sure of herself, corrects her teacher on the pronunciation of her name, and walks straight into a new boy. Zoe Zimmer has turned the AvengerCon incident into online fame and given the unknown hero a name, Night Light. Backstage in the auditorium Kamala and Bruno test the bangle. She learns to harden the light enough to stand on, and Bruno works out that the power is coming from Kamala and not from the bracelet. Neither of them can read the writing on the bangle, which is either Arabic or Urdu. At the mosque, Nakia Bahadir finds her shoes stolen for the twenty-second time and decides to run for the board. Muneeba lets Kamala go to Zoe's party, where the new boy jumps off a high ledge into the pool and introduces himself as Kamran. The police turn up and he drives Kamala and Bruno out. In class the next day Kamala's nose starts turning purple. Bruno gets called in and told he has early admission to Caltech. At dinner Yusuf tells the story of Sana getting lost at the train station during Partition and finding her way back to her father. The bangle gives Kamala a vision of a woman pointing at her. She calls her grandmother, who says the bangle belonged to her own mother Aisha, who disappeared during Partition. At the Eid festival Kamala saves a boy who falls from a ledge, takes another vision mid-rescue, and only just catches him. Damage Control corners her in an alley with Stark drones, and Kamran pulls up and drives her out. He wants her to meet his mother."
+                  }
+                },
+                {
+                  "id": "ms-marvel-e3",
+                  "episodeNumber": 3,
+                  "title": "Destined",
+                  "summary": "Kamran's family explain where the bangle came from. What they want from Kamala is a good deal more than an introduction.",
+                  "deepDive": {
+                    "plot": "In 1942, in a temple in British India, Najma, Aisha, Fariha and Saleem find a bangle on a Kree corpse. They are from another dimension and need a matching pair of bangles to get home, and this is the only one they have found. British soldiers close in, the group scatters, and Aisha goes into hiding with the bangle. In the present Najma tells Kamala the rest of the story. They come from the Noor Dimension, the names Djinn and Clandestine were given to them by other people, and the bangle is a gift. Kamala agrees to help them get home. Bruno researches it and tells her the opposite, that opening a way through would go badly for Earth. He also tells her about Caltech, and that he will not go if she still needs him. Damage Control arrives at the mosque demanding to search it, and Nakia sends them away for a warrant, then wins her board election. At Aamir's wedding to Tyesha Hillman, Kamala opens a box Bruno left her and finds a domino mask. Kamran arrives mid-reception and tells her to run, because Najma has stopped asking. Kamala pulls the fire alarm, and the Clandestines hunt her through the kitchens while she holds them off with constructs and Saleem catches fire on a stove. Bruno takes a hit meant for her. Najma grabs the bangle and Kamala sees a train. Damage Control arrives and arrests every Clandestine in the room, Kamran included. Nakia sees the powers and cannot look at her. At home Kamala tells her parents she cannot explain, and Sana rings from Karachi to ask whether she saw the train."
+                  }
+                },
+                {
+                  "id": "ms-marvel-e4",
+                  "episodeNumber": 4,
+                  "title": "Seeing Red",
+                  "summary": "Kamala and her mother fly to Karachi. The train station her grandmother keeps talking about is the first place she goes.",
+                  "deepDive": {
+                    "plot": "Kamala and Muneeba fly to Karachi, where Sana Ali and Kamala's cousins meet them at the airport. Sana's house is full of her own paintings. She tells Kamala she sent the bangle because she is a djinn herself, and because it saved her life during Partition. Kamala pays a street photographer for directions and slips away to the train station. A man attacks her there with a knife, toys with her, then recognises the bangle and asks how she took it from Aisha. He is Kareem, and the restaurant kitchen he drags her into hides the Order of the Red Daggers. Their leader Waleed explains that the Noor Dimension sits alongside Earth, and starts teaching her to use the power properly. In New Jersey the Clandestines break out of the Damage Control supermax, and Najma leaves Kamran behind because he has made his choice. Muneeba and Sana finally have the argument they have been avoiding for decades, about the stories Sana told instead of raising her daughter. Then the Clandestines drop through the ceiling of the hideout. Kareem gets Kamala out into a rickshaw and Najma's truck runs them down, until Kamala flips it on its side. Waleed stays behind, throws two daggers into Saleem and kills him, and Najma puts a knife in Waleed's back. The chase ends in a shop, where Kareem kills Aadam. Najma lunges at Kamala, hits the bangle instead, and throws her back to the night of Partition in 1947."
+                  }
+                },
+                {
+                  "id": "ms-marvel-e5",
+                  "episodeNumber": 5,
+                  "title": "Time and Again",
+                  "summary": "Aisha's whole story, from the night she ran from British soldiers to the night at the train yard.",
+                  "deepDive": {
+                    "plot": "In 1942 Aisha runs from British soldiers, turns and kills one with a thrown dagger. She walks into a village where a man called Hasan is trying to raise people against British rule. He offers her shelter and she takes it. Months later she gives him a walking stick for his bad leg, thanks him for making her a home, and she is pregnant. By 1947 their daughter Sana is old enough to play with the bangle. Aisha sees Najma out in the fields one night, and tells Hasan the truth about the bangle and about who has found her. The three of them set out for the trains. Hasan cannot keep up, so Aisha hands Sana to him and turns to meet Najma, who tells her she turned her back on her own people and stabs her. Hasan loses Sana in the crowd. Aisha, bleeding out beside a train, sets a purple flare off with the bangle. Kamala walks through the 1947 train yard and finds her. She tells Aisha she has to save Sana, the way the story goes, and Aisha tells her it is alright because Kamala is here. She hands over a photograph and dies. Kamala finds Sana in the crowd and builds a path of light for her to walk. It breaks when Kamala is shoved, and Sana follows the scattering particles to her father. Kamala realises she was the trail her grandmother followed. Back in the present a rift has torn open, the Veil, and Fariha touches it and comes apart. Kamala holds the rift stable, and Najma gives herself up to close it, calling out to Kamran as she goes. The call reaches Jersey City and leaves a fist of hard light on his arm. Kamala gives Sana the photograph, and Kareem gives Kamala his Red Dagger cloth. Then a Damage Control drone puts a missile into the Circle Q."
+                  }
+                },
                 {
                   "id": "ms-marvel-e6",
                   "episodeNumber": 6,
                   "title": "No Normal",
-                  "summary": "Kamala embraces her identity as Ms. Marvel just as a stranger from space takes an interest in her powers.",
+                  "summary": "Damage Control wants Kamran, and the only people standing between them and him are a handful of teenagers from Jersey City.",
                   "watchFor": [
-                    { "name": "Captain Marvel's interest", "characterId": "carol-danvers", "thisFilm": "Kamala and Carol Danvers briefly swap places due to their entangled powers.", "future": "Sets up their team-up in The Marvels.", "spoils": "The Marvels" }
-                  ]
+                    {
+                      "name": "Captain Marvel's interest",
+                      "characterId": "carol-danvers",
+                      "thisFilm": "Kamala and Carol Danvers briefly swap places due to their entangled powers.",
+                      "future": "Sets up their team-up in The Marvels.",
+                      "spoils": "The Marvels"
+                    }
+                  ],
+                  "deepDive": {
+                    "plot": "Kamran and Bruno are running from the Circle Q explosion. Kamala tells her family she is Night Light and finds out her mother has already told the others, and Muneeba hands her a suit she has made. Nakia hides the two boys in the mosque, and Deever searches it until Nakia opens the one door she is not supposed to and produces a boyfriend. Abdullah disguises them and sends them out the back. Everyone regroups at the school, where Zoe Zimmer turns up to help because Damage Control tried to use her, and Aamir arrives as well. Cleary calls the operation off over the bad press, and Deever ignores him and brings in more agents. A fake bomb at the entrance turns out to play music. After that the teenagers run the agents around the building with fire extinguishers, a foam trap in the chemistry lab and a volley of softballs, and get caught one at a time. Kamran's power is burning through him. Kamala stops him killing agents, tells him what happened to Najma, and he goes down the hallway in a rage. Outside, with every gun trained on him, Kamala puts up a shield, and Deever knocks them both off their feet with a sonic cannon. Kamala gets up, says embiggen, and comes up with giant light fists and legs. She catches a car Kamran throws before it reaches the crowd, then seals the two of them inside a sphere while the rest of his power discharges. She sends him to the harbour, and the neighbourhood forms a line in front of the agents so she can get clear. Afterwards Yusuf finds her on the roof and tells her that Kamal means marvel, and that she has always been his little Ms. Marvel. A week later Bruno tells her he re-ran her genetics and found a mutation. Kamala calls it another label. That night the bangle throws her out of her own bedroom, and Carol Danvers arrives in her place."
+                  }
                 }
               ]
             }
@@ -2779,22 +3075,58 @@
           "releaseOrder": 42,
           "type": "movie",
           "art": { "tmdbId": 609681, "poster": "/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg", "backdrop": "/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg" },
-          "summary": "Carol Danvers, Kamala Khan, and Monica Rambeau find their powers mysteriously entangled, forcing them to swap places with each other and team up against a vengeful Kree revolutionary.",
+          "summary": "Carol Danvers, Monica Rambeau and Kamala Khan swap places every time they use their light powers at once, and a Kree leader is tearing holes in space to rebuild her planet.",
           "beforeWatch": {
-            "context": "A short, light team-up that assumes three separate stories are already in your head: Carol's from Captain Marvel, Monica's from WandaVision, and Kamala's from Ms. Marvel. It does very little to re-introduce any of them. Of the three, Ms. Marvel is the one most worth having fresh.",
+            "context": "Three separate origin stories are important for this movie. Carol Danvers got her powers in Captain Marvel by absorbing the blast when an experimental engine exploded. Mar-Vell had built that engine with power drawn from the Tesseract, which holds the Space Stone. Carol then spent six years on Hala, the Kree capital, flying for the Kree military under an artificial intelligence called the Supreme Intelligence. Monica Rambeau got hers in WandaVision by forcing her way through the wall of Wanda Maximoff's hex. Kamala Khan's powers were already in her, and the old family bangle she puts on is what jump started her light powers. Nick Fury has been off Earth since Avengers: Endgame, building an orbital defence platform called S.A.B.E.R. with Monica on his crew.",
             "watchFirst": ["captain-marvel","wandavision","ms-marvel"]
           },
-          "inUniverseSetting": "2025",
+          "inUniverseSetting": "2026",
           "deepDive": {
-            "plot": "Carol Danvers, Kamala Khan, and Monica Rambeau find their powers mysteriously entangled after a rip in space-time, causing them to swap places every time any of them uses their abilities at once. Forced to team up, they trace the anomaly to Dar-Benn, a Kree revolutionary trying to restore her dying homeworld by stealing resources — including Earth's atmosphere and an entire ocean — using a pair of powerful bracelets connected to Carol's own past. The trio defeats Dar-Benn and repairs the damage, formally becoming an ongoing team by the film's end.",
-            "significance": "Officially unites three of the MCU's most powerful heroes as a working team, and its mid-credit scene teases a Young Avengers-style team assembling from the franchise's younger heroes.",
-            "orderNote": "Follows Ms. Marvel's ending directly, since that series closes on the swap this film opens with. Placed after Secret Invasion in the same 2025 stretch."
+            "plot": "Dar-Benn, the Kree Supremor, digs a Quantum Band out of a ruined city on MB-418 and puts it on. The band tears open a jump point, and because it was forged as one of a pair, every other point on the Kree travel network starts to destabilise. One of those points sits beside the S.A.B.E.R. station, and Monica Rambeau reaches out and touches it. At that same moment Carol Danvers touches the new point and Kamala Khan uses her bangle at home in Jersey City. All three swap places. Kamala's bangle is the second Quantum Band, so the three of them are entangled now and teleport into each other's fights whenever they use their powers at once. Fury brings Monica down to the Khan house to meet Kamala. The three trace Dar-Benn to Tarnax IV, where she is negotiating with Emperor Dro'ge over a Skrull refugee colony. When the talks collapse she siphons the planet's atmosphere to Hala and leaves the Skrulls to suffocate. Carol gets as many Skrulls off as the Hoopty will hold, and King Valkyrie answers her call and takes them back to New Asgard through the Bifrost. Back on the ship, Carol explains where Dar-Benn came from. After Captain Marvel she went to Hala and destroyed the Supreme Intelligence, and the civil war that followed stripped the planet of its air, its water and the light of its sun. Dar-Benn is taking all three back from planets Carol cares about. Water is next, so the three reach the ocean planet Aladna ahead of her, where Carol turns out to be married to Prince Yan. Dar-Benn drains the ocean anyway and nearly gets the second band off Kamala. Earth's sun is the last target. The jump point she opens knocks out most of the S.A.B.E.R. escape pods, so Fury has Goose's newly hatched kittens swallow three hundred and fifty people to get them off the station. The three beat Dar-Benn, who takes Kamala's band, puts both on and strikes them together. That kills her and rips a hole between realities. Kamala and Carol pour their power into Monica, who closes the hole from the far side and cannot get back. Carol flies into Hala's sun and reignites it, then moves into Maria Rambeau's old house on Earth.",
+            "significance": "Carol Danvers carries a story for the first time since Avengers: Endgame. In between she appeared as a hologram in the Shang-Chi and the Legend of the Ten Rings mid-credits scene, and in Kamala's bedroom at the end of Ms. Marvel. We get more information on how Monica Rambeau's powers work. The bangle from Ms. Marvel turns out to be one of a pair of Quantum Bands the Kree forged to build the jump point network the galaxy travels on. The Skrulls are no better off than Secret Invasion left them, and King Valkyrie comes down through the Bifrost to take the survivors of Tarnax IV to New Asgard. Monica seals the hole between realities from the far side, which strands her in another universe with no way back to her own. In the mid-credits scene she wakes up in the X-Mansion with Hank McCoy and a version of her mother Maria who goes by Binary. Kamala starts putting a team of young heroes together, beginning with Kate Bishop. Carol gives up living on her ship and moves into the Rambeau house.",
+            "orderNote": "Ms. Marvel ends on a post-credits scene where Kamala and Carol trade places, and this film opens on that same moment. Secret Invasion sits in between, because it ends with Fury going back up to the S.A.B.E.R. station and getting his job back. He also sounds like himself again by this point, confident and in his element."
           },
           "watchFor": [
-            { "name": "The powers-swapping trio", "thisFilm": "Carol, Kamala, and Monica are forced to literally switch places whenever they use their powers simultaneously.", "future": "Cements the three as an ongoing team." },
-            { "name": "Kate Bishop cameo (mid-credit)", "characterId": "kate-bishop", "thisFilm": "Not present in the main story.", "future": "Teases a Young Avengers team assembling from across the franchise's younger heroes." }
+            {
+              "name": "The Quantum Bands",
+              "thisFilm": "Kamala's bangle is one of two. By the Kree legend Carol repeats, the pair was forged to build the jump point network the galaxy travels on. Dar-Benn digs the other one out of a ruined Kree city, and putting both on at once is what tears a hole between realities."
+            },
+            {
+              "name": "Dar-Benn",
+              "characterId": "dar-benn",
+              "thisFilm": "The Kree Supremor, and a Starforce soldier who was in the building when Carol destroyed the Supreme Intelligence. She calls Carol the Annihilator. Her hammer is a Universal Weapon, the Accuser weapon Ronan carried in Guardians of the Galaxy."
+            },
+            {
+              "name": "Monica Rambeau",
+              "characterId": "monica-rambeau",
+              "thisFilm": "Maria Rambeau's daughter, and she grew up calling Carol her aunt. She is angry with Carol for promising to come back and then staying away while Maria died of cancer. Passing through the wall of the hex in WandaVision changed her DNA, so she can see and manipulate every wavelength of the electromagnetic spectrum, walk through solid matter and turn invisible."
+            },
+            {
+              "name": "S.A.B.E.R.",
+              "characterId": "saber",
+              "thisFilm": "Strategic Aerospace Biophysics and Exolinguistic Response, the orbital platform Fury has been building since Avengers: Endgame. Monica is a captain on its crew, with Dag and Talia working the station beside her."
+            },
+            {
+              "name": "The Skrulls",
+              "characterId": "skrulls",
+              "thisFilm": "The refugees from Captain Marvel, thirty years on and still looking for a planet. Emperor Dro'ge leads the colony on Tarnax IV, and Dar-Benn offers them a place in the Kree Empire and then strips the atmosphere during the peace talks. Carol calls King Valkyrie, who comes through the Bifrost and takes the survivors to New Asgard."
+            },
+            {
+              "name": "Kate Bishop",
+              "characterId": "kate-bishop",
+              "nameIsSpoiler": true,
+              "thisFilm": "Just before the credits roll, Kamala breaks into Kate Bishop's apartment. She tells Kate she has joined a much larger universe, which currently consists of Kamala on her own, and she mentions that Ant-Man has a daughter."
+            },
+            {
+              "name": "Beast and Binary",
+              "nameIsSpoiler": true,
+              "thisFilm": "Monica wakes up in a bed at the X-Mansion in the mid-credits scene. A blue furred mutant scientist called Hank McCoy is standing over her, with an X-Men logo on the monitor behind him, and beside her is Maria Rambeau, alive and going by Binary. Maria has no idea who she is, and McCoy goes off to tell Charles Xavier."
+            }
           ],
-          "postCredit": { "count": 2, "type": "mid+post" }
+          "postCredit": {
+            "count": 1,
+            "type": "mid"
+          }
         }
       ]
     },
@@ -2807,78 +3139,224 @@
           "id": "cap-4",
           "title": "Captain America: Brave New World",
           "year": 2025,
-          "narrativeOrder": 1,
+          "narrativeOrder": 2,
           "releaseOrder": 46,
           "type": "movie",
           "art": { "tmdbId": 822119, "poster": "/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg", "backdrop": "/ywe9S1cOyIhR5yWzK7511NuQ2YX.jpg" },
-          "summary": "Sam Wilson, the new Captain America, gets pulled into an international incident with the newly elected U.S. President when a covert conspiracy threatens to spiral into war.",
+          "summary": "Three years into the job as Captain America, Sam Wilson is helping a new President negotiate a treaty over a newly discovered metal.",
           "beforeWatch": {
-            "context": "About a year after Sam took up the shield, and the first film to test that decision at full scale. It's a political thriller in the mould of The Winter Soldier. Unusually, it also reaches back to The Incredible Hulk — the oldest and most isolated film on this whole list — for several of its major players.",
+            "context": "The opening of the movie is set in late 2026, but most of it takes place in 2027. That is three years after Sam Wilson became Captain America at the end of The Falcon and the Winter Soldier. Joaquin Torres, Bucky Barnes and Isaiah Bradley are all important characters to remember from that series. This movie also pulls a lot from The Incredible Hulk, so it is worth a rewatch if you have not seen that one in a while. One of the people who comes back is Thaddeus Ross. Ross started out as the general hunting Bruce Banner, and that hunt cost him his relationship with his daughter Betty. By Captain America: Civil War he was Secretary of State and delivered the Sokovia Accords, which She-Hulk: Attorney at Law later established were repealed. Remember that the massive Celestial head sticking out of the Indian Ocean is Tiamut, the giant frozen in place when the team stopped his Emergence in Eternals.",
             "watchFirst": ["falcon-winter-soldier","incredible-hulk"]
           },
-          "inUniverseSetting": "2025",
-          "timeSkip": "Roughly a year after Sam takes up the shield in Falcon and Winter Soldier",
+          "inUniverseSetting": "2027",
           "deepDive": {
-            "plot": "New Captain America Sam Wilson, without the benefit of a super-soldier serum, is pulled into an international incident when newly elected U.S. President Thaddeus Ross — the general who once hunted Bruce Banner and later pushed the Sokovia Accords — is targeted during a summit over a rare new metal discovered on an island formed from a dead Celestial's corpse. Sam uncovers a wider conspiracy involving mind-controlled soldiers and secret experiments tied to Ross's past, and must stop the crisis from spiraling into war, all while Ross's suppressed rage and past gamma exposure threatens to transform him into the monstrous Red Hulk.",
-            "significance": "Fully establishes Sam Wilson as Captain America on his own terms — without a serum — and introduces adamantium, a new globally significant metal, as a coming flashpoint for future stories.",
-            "orderNote": "Opens Phase Six as the direct continuation of Sam's arc from Falcon and Winter Soldier."
+            "plot": "Thaddeus Ross wins the 2026 presidential election and promises that the world will meet its threats together. In April 2027 he sends Sam Wilson and Joaquin Torres to Mexico, where a mercenary outfit called SERPENT has a canister of adamantium stolen from Japan. Torres is flying as the new Falcon now, and the two of them get the canister back. Back in Washington, Ross tells Sam he wants him to help rebuild the Avengers. He also invites Sam and Isaiah Bradley to a White House summit on a treaty that would share out the adamantium found on Celestial Island. Partway through Ross's speech, Bradley pulls a gun and shoots at him. Bradley has no memory of doing it and is held for trial facing the death penalty. Sam and Torres find that the shooters' phones were flashing a pattern at them, which means somebody is controlling minds. Sam survives an ambush by SERPENT's leader Sidewinder and takes a call from the man who paid him. They trace Sidewinder's last call to Camp Echo One, a military prison in West Virginia, where Samuel Sterns has been locked up since the end of The Incredible Hulk. Banner's irradiated blood rebuilt Sterns's brain, and Ross had him jailed for the destruction in Harlem without a trial. For sixteen years since then Sterns has been solving Ross's problems from a cell, including the pills that keep Ross's failing heart going and the campaign that put him in office. Ross promised him his freedom and never delivered. Sterns escapes, sets brainwashed soldiers on Sam and Torres, and pushes the United States and Japan to within seconds of firing on each other over the island. Torres is shot down and hospitalised. At a press conference, Sterns leaks Ross's call and reveals that the pills are laced with gamma radiation, and Ross turns into the Red Hulk and tears the White House apart. Sam has no serum and no way to out-punch him, so he draws him out to East Potomac Park and talks him down. The treaty is ratified as the Ozaki-Ross Accords, Bradley is cleared, and Ross resigns and goes to the Raft, where Betty finally comes to see him. In the credits scene Sam goes back to the Raft to see Sterns. Sterns says he has seen a lot of outcomes from his cell, and warns of a war coming from other worlds.",
+            "significance": "Sam Wilson has spent 2-3 years operating as Captain America without any super soldier serum. Joaquin Torres has taken over as Falcon, and Isaiah Bradley is training Sam now, though he still expects the country that experimented on him to turn on him again. Bucky Barnes has gone into politics and is running for Congress. The dead Celestial the Eternals stopped is now known globally as Celestial Island, and the element inside it is adamantium, the metal bonded to Wolverine's skeleton in the comics. Thaddeus Ross has gone from the general chasing Bruce Banner in The Incredible Hulk to the White House, achieving his political victory with the help of Samuel Sterns, the scientist from The Incredible Hulk whose brain mutated after Banner's blood dripped into his forehead wound. Now operating from a prison cell as the Leader. The pills Sterns makes for Ross's heart are laced with gamma radiation, which is what turns Ross into the Red Hulk. Ross resigns as president and is imprisoned in the Raft, last seen in Civil war and Black Widow. Liv Tyler comes back as Betty Ross, seventeen years after The Incredible Hulk. Before his ruin, Ross explicitly proposes reforming the Avengers, a superhero alliance that has been completely defunct since Avengers: Endgame. This question was then later brought up by Sam to a hospitalized Joaquin Torres at the end of the movie.",
+            "orderNote": "Second in Phase Six, after The Fantastic Four: First Steps. That film is cosmic and happens in another universe. Captain America: Brave New World is a political thriller shot around Washington, and it starts the grounded half of Phase Six."
           },
           "watchFor": [
-            { "name": "Adamantium / the Celestial Island", "thisFilm": "A new metal called adamantium is discovered on an island formed from the corpse of the dead Celestial seen in Eternals.", "future": "Becomes a globally fought-over resource expected to matter to future storylines." },
-            { "name": "Sam Wilson without the serum", "characterId": "sam-wilson", "thisFilm": "Chooses to remain Captain America without taking a super-soldier serum.", "future": "Sets him apart as a fully human Captain America going forward." }
+            {
+              "name": "The new metal",
+              "thisFilm": "Ross unveils the element found inside Celestial Island as adamantium, which is the most durable thing on Earth now and harder than vibranium. He makes a point of saying it is not controlled by an isolationist nation, meaning Wakanda.",
+              "future": "In VisionQuest, a bounty hunter called Paladin meets White Vision with a shotgun loaded with adamantium rounds. They get through his armour and leave him with an abdominal wound and failing processors.",
+              "spoils": "VisionQuest"
+            },
+            {
+              "name": "Celestial Island",
+              "thisFilm": "The dead Celestial Tiamut, from Eternals, who partially rose out of the Indian Ocean before Sersi petrified him. His head and one hand still stand above the water, nearest to the island of Socotra off the coast of Yemen. Who gets the mining rights to his body is what the United States and Japan nearly go to war over, and what Ross's treaty is written to settle."
+            },
+            {
+              "name": "Sam Wilson",
+              "characterId": "sam-wilson",
+              "thisFilm": "He has been Captain America for three years and has never taken a super soldier serum. His suit and wings are Wakandan vibranium, and the shield is the one Steve Rogers handed him. Ross asks him to rebuild the Avengers in the first act.",
+              "future": "Fourteen months after Thunderbolts*, the team Valentina Allegra de Fontaine has renamed the New Avengers is dealing with a lawsuit from Sam Wilson over their use of the Avengers trademark. Alexei Shostakov suggests they get around it by calling themselves the New Avengerz.",
+              "spoils": "Thunderbolts*"
+            },
+            {
+              "name": "Joaquin Torres",
+              "characterId": "joaquin-torres",
+              "thisFilm": "Sam's partner from The Falcon and the Winter Soldier, now flying as Falcon. He gets shot down over Celestial Island and finishes the film in hospital at Walter Reed."
+            },
+            {
+              "name": "Isaiah Bradley",
+              "characterId": "isaiah-bradley",
+              "thisFilm": "The super soldier the army experimented on in the 1950s and then jailed for thirty years, introduced in The Falcon and the Winter Soldier. He trains Sam now, and he says plainly that he does not like Sam working for a president. After the White House, prosecutors go for the death penalty."
+            },
+            {
+              "name": "Thaddeus Ross",
+              "characterId": "thaddeus-ross",
+              "thisFilm": "Harrison Ford plays him now, after William Hurt died in 2022. Ross has reached the White House, but his personal life is in shambles. His heart is actively failing, his daughter Betty has spent years refusing to speak to him, and the very medication keeping him alive is what forces his transformation into the Red Hulk."
+            },
+            {
+              "name": "Bucky Barnes",
+              "characterId": "bucky-barnes",
+              "nameIsSpoiler": true,
+              "thisFilm": "He gets one scene, at the hospital, where he tells Sam that Steve Rogers gave people something to believe in and Sam gives them something to aspire to. Then he leaves for a campaign fundraiser, because he is running for Congress.",
+              "future": "Thunderbolts* has Bucky Barnes sworn into the House of Representatives for Brooklyn, with no bills passed in his first year, pushing to impeach Valentina Allegra de Fontaine.",
+              "spoils": "Thunderbolts*"
+            },
+            {
+              "name": "The Leader",
+              "nameIsSpoiler": true,
+              "thisFilm": "Samuel Sterns, the scientist from The Incredible Hulk who got Banner's blood into a cut on his forehead, with Tim Blake Nelson back in the part. Ross has kept him at Camp Echo One as a one man think tank for sixteen years. Repeated gamma doses have turned his skin green and pushed his skull out of shape."
+            }
           ],
-          "postCredit": { "count": 1, "type": "mid" }
+          "postCredit": {
+            "count": 1,
+            "type": "mid"
+          }
         },
         {
           "id": "thunderbolts",
           "title": "Thunderbolts*",
           "year": 2025,
-          "narrativeOrder": 2,
+          "narrativeOrder": 3,
           "releaseOrder": 47,
           "type": "movie",
           "art": { "tmdbId": 986056, "poster": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg", "backdrop": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg" },
-          "summary": "A group of morally gray operatives, assembled by Valentina de Fontaine for her own agenda, are betrayed and forced to work together — uncovering a bigger threat that pushes them to become an unlikely team of antiheroes.",
+          "summary": "Four of Valentina Allegra de Fontaine's operatives are sent into the same vault on the same night, each one hired to kill one of the others.",
           "beforeWatch": {
-            "context": "A team film built from people you've met as supporting characters or antagonists in other stories, most of them at a low point. The threads worth having fresh are Yelena's from Black Widow, John Walker's from The Falcon and the Winter Soldier, and Ava's from Ant-Man and the Wasp. It's the most character-driven and least world-ending film in the phase.",
-            "watchFirst": ["black-widow","falcon-winter-soldier","ant-man-2"]
+            "context": "Thunderbolts* is a sequel to five separate Marvel storylines, so it helps to have the characters' history straight. Yelena Belova is Natasha Romanoff's sister from Black Widow, which also introduced the fake family the two of them were raised in, Alexei Shostakov included. The same film revealed that Taskmaster was Antonia Dreykov, the girl Natasha believed she had killed in Budapest. We last saw Yelena in Hawkeye, where Valentina Allegra de Fontaine paid her to kill Clint Barton. Ava Starr is from Ant-Man and the Wasp. Her father's quantum experiment killed both her parents and left her phasing through solid matter in constant pain, and everything she did in that film was an attempt to stop the pain. John Walker was the government's replacement Captain America in The Falcon and the Winter Soldier, and he lost the shield after beating a surrendering man to death in public. Bucky Barnes was running for Congress in Captain America: Brave New World, and he has the job now. Valentina has been hiring people like this since the end of Black Widow, through The Falcon and the Winter Soldier and Black Panther: Wakanda Forever, and this film is the result. There has also been no Avengers team since Avengers: Endgame, and the Avengers Tower that was being sold off in Spider-Man: Homecoming still has an unrevealed buyer.",
+            "watchFirst": ["black-widow","ant-man-2","falcon-winter-soldier","hawkeye"]
           },
-          "inUniverseSetting": "2025",
+          "inUniverseSetting": "Fall 2027",
           "deepDive": {
-            "plot": "A group of morally gray operatives — Yelena Belova, Bucky Barnes (now a congressman), Red Guardian, Ghost, and John Walker/U.S. Agent — are each separately hired by Valentina de Fontaine to eliminate loose ends, only to discover they've been set up to eliminate each other. Forced to work together to survive, they uncover an even bigger threat: Bob, a traumatized test subject with god-like power and a destructive alternate persona called the Void, created by one of Valentina's own experiments. After stopping Bob's darker half from consuming the world, the team publicly rebrands themselves as a new kind of Avengers.",
-            "significance": "Assembles a team of antiheroes and former villains into a functioning group, and introduces Sentry/Void as one of the most powerful — and unstable — beings in the MCU, expected to matter significantly in Avengers: Doomsday.",
-            "orderNote": "Placed after Brave New World in the same 2025 period, with its own team formally rebranding by the film's end."
+            "plot": "Yelena Belova is working as Valentina Allegra de Fontaine's personal enforcer, and she is miserable. Her sister is dead, every job is the same job, and the job she is on when the film opens is burning de Fontaine's Sentry research out of a lab in Malaysia. Congress is moving to impeach de Fontaine over O.X.E., the private military company behind that research, and Congressman Bucky Barnes is gathering the evidence against her. Yelena asks for something more public and gets sent into a vault in Utah after a rogue operative, who turns out to be Ava Starr. John Walker is already down there with orders to kill Yelena, and Taskmaster arrives with orders to kill Walker. Ava kills Taskmaster. A confused man who says his name is Bob wanders in, the doors seal, and the incinerators come on, because de Fontaine sent all of them into the same room to burn the evidence and the witnesses together. They get out. On the way up Yelena touches Bob's hand and finds herself back in the worst thing she ever did. A strike team is waiting at the surface, and in the fight Bob takes a volley of gunfire, survives it and flies. Alexei Shostakov, Yelena's fake father from the Ohio years, drives in to get her out, and ends up with Walker, Ava and Bob in the car as well. Walker sarcastically names them the Thunderbolts. Bucky runs the convoy off the road and takes them in to testify. O.X.E. takes Bob to the Watchtower, which used to be Avengers Tower, where de Fontaine puts him in a suit, calls him Sentry and presents him to the press as Earth's mightiest hero. The Thunderbolts attack the Watchtower to get him back and nothing they do touches him. Her assistant Mel Gold sets off a kill switch mid-fight. It does not kill Bob, it turns him into the Void, and he walks out into Manhattan turning everyone he passes into a shadow, each one locked inside their worst memory. The others go into the shadows after him, face their own memories, and find Bob in a copy of the room where the experiment was done, listening to his younger self call him worthless. Yelena reaches him first and the rest follow, and what they tell him is that he matters. Bob takes the darkness back and undoes what the Void did to New York, with no memory of it afterwards. With the press already outside, de Fontaine introduces the five of them as the New Avengers and claims she built the team on purpose.",
+            "significance": "The people Ms. Fontaine has been hiring since the end of Black Widow end up on a stage in front of the press, and she introduces them as the New Avengers. She never actually intended to build a cooperative team. The five misfits only met because she initially sent them into the exact same room to assassinate one another, though she gladly takes the credit for their alliance anyway. We get a new powerful entity in Bob. He is traumatized, abused, abandoned, addicted and unstable, and he has the godlike abilities of the Sentry. The power came with the Void, a second shape his own despair can take, which turns people into shadows and locks them inside their worst memory. We also find out who bought Avengers Tower. Valentina bought it from Tony Stark, and it is called the Watchtower now. In the post-credits scene a ship with a 4 painted on the side comes into Earth's atmosphere, and it is not hard to guess which fantastic group of people that belongs to.",
+            "orderNote": "Taking place a few months after the events of Captain America: Brave New World within the same calendar year. It also belongs with the grounded half of the phase, since most of it happens in a vault in Utah and an office tower in Manhattan."
           },
           "watchFor": [
-            { "name": "Bob / the Sentry", "characterId": "bob-reynolds", "thisFilm": "A traumatized test subject with god-like power and a destructive alternate persona called the Void.", "future": "Positioned as one of the most powerful beings in the MCU, expected to matter for Avengers: Doomsday.", "spoils": "Avengers: Doomsday" },
-            { "name": "The New Avengers (post-credit)", "thisFilm": "The team publicly rebrands themselves.", "future": "Expected to factor into the roster assembling for Avengers: Doomsday.", "spoils": "Avengers: Doomsday" }
+            {
+              "name": "Yelena Belova",
+              "characterId": "yelena-belova",
+              "thisFilm": "Natasha Romanoff's sister, still grieving her, and doing cleanup work for de Fontaine. The Thunderbolts name comes from the West Chesapeake Valley Thunderbolts, the soccer team she played for during the three years the fake family spent undercover in Ohio. She is also the one who reaches Bob at the end, after telling him earlier that she keeps her own darkness shut away in the same way."
+            },
+            {
+              "name": "Alexei Shostakov",
+              "characterId": "alexei-shostakov",
+              "thisFilm": "The Red Guardian, the Soviet Union's answer to Captain America, who played Yelena's father for three years in Ohio. He is driving for his own limo company in Washington when the film starts. By the end Alexei is enthusiastically running their entire marketing strategy, which starts with a Wheaties box."
+            },
+            {
+              "name": "Ava Starr",
+              "characterId": "ava-starr",
+              "thisFilm": "Ghost, who phases through anything solid. She is working for de Fontaine by this film and on the run from fifteen countries. She is the one who kills Taskmaster."
+            },
+            {
+              "name": "Bucky Barnes",
+              "characterId": "bucky-barnes",
+              "thisFilm": "A veteran turned brainwashed assassin, turned global fugitive, turned White Wolf, turned pardoned freelancer, turned congressman, and a New Avenger by the end of this film. What a resume. He spends the first half of the film building the impeachment case against de Fontaine and the second half in the field with the people she sent to kill each other."
+            },
+            {
+              "name": "John Walker",
+              "characterId": "john-walker",
+              "thisFilm": "The replacement Captain America from The Falcon and the Winter Soldier, hired by de Fontaine afterwards as U.S. Agent. His marriage to Olivia has ended by this film and he has a small son. He is sent into the vault to kill Yelena, and he is the one who names the team, sarcastically."
+            },
+            {
+              "name": "Bob",
+              "thisFilm": "Bob Reynolds grew up in Florida with a father who beat his mother. He stepped in, and she told him he was only making it worse. A car accident at twelve put him on morphine, he was on methamphetamine by the time he dropped out of school, and he volunteered for Project Sentry in Malaysia because he had nothing else to do. He is the only test subject who survived. The power came with the Void, the part of him that believes nothing matters, which can take a shape of its own and act independently."
+            },
+            {
+              "name": "Taskmaster",
+              "characterId": "taskmaster",
+              "thisFilm": "Disappointment."
+            },
+            {
+              "name": "Valentina Allegra de Fontaine",
+              "characterId": "valentina",
+              "thisFilm": "Director of the CIA and chair of the O.X.E. Group, a private military company she founded as a front for the projects she wanted kept off the books. Her main focus was Project Sentry. Congress is onto the arrangement when the film opens, so she sends her own operatives out to destroy the evidence and then into a vault together so that none of them can testify. She also owns Avengers Tower, which she bought from Tony Stark and runs as the Watchtower."
+            },
+            {
+              "name": "The New Avengers",
+              "nameIsSpoiler": true,
+              "thisFilm": "De Fontaine spends the film trying to erase these five people and then stands in front of the press and claims she assembled them. She picked the name and they are stuck with it. In the post-credits scene, fourteen months later, they are arguing about the lawsuit Sam Wilson has filed over their use of the Avengers trademark, since the name was taken. Alexei's proposed solution is to spell it New Avengerz."
+            },
+            {
+              "name": "The ship at the end",
+              "nameIsSpoiler": true,
+              "thisFilm": "Fourteen months after the rest of the film, the Watchtower's systems report an extra-dimensional ship entering the atmosphere. It has a 4 on the side, so it belongs to the Fantastic Four, and it has crossed over from their universe into this one.",
+              "future": "The Fantastic Four: First Steps ends with Doctor Doom in the Baxter Building on Earth-828, sitting with Reed and Sue's son. Both that family and Doom are in Avengers: Doomsday.",
+              "spoils": "Avengers: Doomsday"
+            }
           ],
-          "postCredit": { "count": 1, "type": "post" }
+          "postCredit": {
+            "count": 1,
+            "type": "post"
+          }
         },
         {
           "id": "fantastic-four-1",
           "title": "The Fantastic Four: First Steps",
           "year": 2025,
-          "narrativeOrder": 3,
+          "narrativeOrder": 1,
           "releaseOrder": 48,
           "type": "movie",
           "art": { "tmdbId": 617126, "poster": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg", "backdrop": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg" },
-          "summary": "Set on a retro-futuristic alternate Earth, Mister Fantastic, the Invisible Woman, the Human Torch, and the Thing must protect their world from Galactus, a cosmic being that devours planets, after his herald arrives to prepare Earth for consumption.",
+          "summary": "On a different Earth in a retro-futuristic 1960s, the only four superheroes on the planet are warned that a world eater called Galactus has chosen them next.",
           "beforeWatch": {
-            "context": "Set on a different Earth entirely, with a retro-futuristic 1960s look, and requires nothing at all — no other film feeds into it. The team already has its powers and is already famous when the film opens, so don't expect an origin story. Treat it as a fresh start.",
+            "context": "While almost every other story in this guide takes place on the main Marvel timeline officially named Earth-616 by characters in Loki and Doctor Strange in the Multiverse of Madness, this movie happens in a different reality. The Fantastic Four live on Earth-828, a separate universe where none of the events from the previous MCU films ever happened. Their 1960s is a retro-futuristic one, so you get the clothes, the cars and the television of that decade next to technology that did not exist in our version of 1965. Because of this, you can watch this one without having seen a single prior MCU film. The team already have their powers and four years of fame when the film starts, and the space flight that changed them is covered in about a minute of old news footage.",
             "watchFirst": []
           },
-          "inUniverseSetting": "1960s, on an alternate Earth",
-          "timeSkip": "Joins the mainline MCU timeline by the film's end",
+          "inUniverseSetting": "1960s",
           "deepDive": {
-            "plot": "On a parallel Earth that developed advanced technology decades ahead of the real world, the Fantastic Four — Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm — are already established, beloved heroes when a herald known as the Silver Surfer arrives to announce that Galactus, a planet-devouring cosmic entity, is coming to consume their world. The team races to find a way to stop Galactus without sacrificing Sue and Reed's newborn son, whom Galactus wants in exchange for sparing Earth, ultimately defeating him and choosing to bring their entire world's timeline closer to the mainline MCU universe.",
-            "significance": "Introduces the Fantastic Four and one of the MCU's most powerful cosmic threats, Galactus, while setting up their crossover into the main timeline ahead of Avengers: Doomsday.",
-            "orderNote": "Placed last among the fully released Phase Six films, since its ending is what draws this alternate Earth into the mainline timeline just before Doomsday."
+            "plot": "Reed Richards and his wife Sue Storm find out that Sue is pregnant, a few days before a television special celebrating four years of the Fantastic Four. Four years earlier, Reed had built the first working spacecraft on his world, the Excelsior, and taken it into space with Sue, her brother Johnny Storm and his oldest friend Ben Grimm. Cosmic rays hit the ship and went through all four of them. Afterwards Reed could stretch, Sue could turn invisible and put up force fields, Johnny could set himself on fire and fly, and Ben's whole body had turned to orange rock. Since then they have been the only people with powers on Earth-828, and Sue has been running a humanitarian organisation called the Future Foundation out of the Baxter Building. Then the sky over Manhattan turns orange and a woman on a silver surfboard comes down into Times Square. She calls herself the herald of Galactus, tells the world that Earth is next, and flies off. The team trace her earlier visits and find five planets that no longer exist. They take the Excelsior out to meet Galactus face to face, and he offers to spare Earth in exchange for the baby Sue is carrying, because the child has the Power Cosmic and could inherit the hunger from him. They say no and run, and Reed uses the gravity of a neutron star to shake the Surfer off and slingshot the ship home. Galactus forces the birth early, so Franklin is born on board. Back in New York, Reed tells the press what Galactus asked for and that the family refused, and most of the public decides one baby is a fair price for a planet. Sue wins the crowd back with a speech, and Reed realises that his teleportation bridge could be built big enough to move Earth out of Galactus's path. Every government on the planet helps put the bridges up. The Silver Surfer destroys every bridge except the one in Times Square. So Reed changes the plan and uses Franklin as bait. New York evacuates into Harvey Elder's tunnels, Galactus walks into Manhattan and snatches the baby off the Baxter Building, and the four of them push him back towards the portal. Johnny nearly goes through the portal with him, but the Silver Surfer turns on her master and rams Galactus through instead. The effort kills Sue. Franklin puts his hands on her and brings her back.",
+            "significance": "This is the official debut of the Fantastic Four in the MCU, and all of it happens inside their own reality. There are no Avengers on Earth-828, no Spider-Man, no Thunderbolts and no X-Men. Reed Richards, Sue Storm, Johnny Storm and Ben Grimm are the only four people on the planet with powers, and all four of them got those powers from the same cosmic rays on the same flight. Sue is pregnant for the first half of the film, with both parents openly wishing the baby is born normal. Franklin is born wielding the Power Cosmic, the same force that turned a mortal man into Galactus billions of years ago. He brings his mother back from the dead, and he is the reason Galactus offers to spare an entire world. There goes being normal. At the end Galactus is forced through the teleportation bridge with Reed aiming it at the far side of the universe. Then the mid-credits scene jumps forward four years. Sue leaves Franklin alone in the living room for a minute and comes back to find a man in a green cloak sitting with her son, holding a metal mask in his hand.",
+            "orderNote": "While Phase Five wrapped up with stories about cosmic gods, Celestials and alternate realities, The Fantastic Four: First Steps carries all of that straight into Phase Six with a planet-devouring threat and a second Earth. Since most of Phase Six is much more grounded, placing a cosmic adventure in the middle of it would have felt out of place. It is also a good place to set up the biggest story of the phase."
           },
           "watchFor": [
-            { "name": "Galactus", "characterId": "galactus", "thisFilm": "A planet-devouring cosmic being who threatens to consume Earth.", "future": "One of the most powerful threats introduced in the MCU, with implications for future cosmic-scale stories." },
-            { "name": "The Fantastic Four join the main timeline (post-credit)", "thisFilm": "Their alternate Earth is drawn closer to the mainline MCU universe.", "future": "Sets up their crossover into Avengers: Doomsday.", "spoils": "Avengers: Doomsday" }
+            {
+              "name": "Reed Richards",
+              "characterId": "reed-richards",
+              "thisFilm": "Mister Fantastic, who can stretch his body into any shape, and the smartest man on his planet. He built the flying car, the talking robot H.E.R.B.I.E. and the rocket that took the four of them into space. The technology that puts Earth-828 decades ahead of a real 1965 is mostly his."
+            },
+            {
+              "name": "Sue Storm",
+              "characterId": "sue-storm",
+              "thisFilm": "can turn invisible and generate powerful force fields, and she leads the Future Foundation, which got the world to disarm. She also gets every government on the planet to build the teleportation bridges together."
+            },
+            {
+              "name": "Johnny Storm",
+              "characterId": "johnny-storm",
+              "thisFilm": "The Human Torch. He sets himself on fire, he flies, and he is the youngest of the family. He enjoys the famous side of the job more than the other three do. For most of this film, though, he sits with old space recordings and teaches himself the Silver Surfer's language, and he learns enough of it to change her mind at the end."
+            },
+            {
+              "name": "Ben Grimm",
+              "characterId": "ben-grimm",
+              "thisFilm": "was the pilot on the space flight that permanently mutated his body, and he is still the one flying the Excelsior in this film. The closest thing he has to a normal life outside of his superhero duties is his relationship with Rachel Rozman, a local schoolteacher."
+            },
+            {
+              "name": "Cosmic power",
+              "thisFilm": "Cosmic rays hit the four of them on the Excelsior flight and changed what their bodies can do. The Power Cosmic is where Galactus gets his own power, and it works on a far bigger scale. It turned a mortal man into the Devourer of Worlds billions of years ago, and a fraction of it was enough to make Shalla-Bal into the Silver Surfer. Franklin is born with the Power Cosmic already in him, which is why Galactus will trade a whole planet for one baby."
+            },
+            {
+              "name": "Franklin Richards",
+              "characterId": "franklin-richards",
+              "thisFilm": "Reed and Sue's son, born on board the Excelsior while the family is running from Galactus. He has the Power Cosmic, and Galactus wants him as a successor to take over the hunger. When Sue is killed in the final battle, Franklin puts his hands on her and brings her back from the dead."
+            },
+            {
+              "name": "Galactus",
+              "characterId": "galactus",
+              "thisFilm": "is a massive entity known as the Devourer of Worlds. Billions of years ago he was a mortal man from another world, and then the Power Cosmic left him with a hunger he can only hold off by eating planets. In the climax, Sue uses her force fields to trap him inside the Times Square teleportation bridge, and the Silver Surfer rams him the rest of the way through."
+            },
+            {
+              "name": "Doctor Doom",
+              "nameIsSpoiler": true,
+              "thisFilm": "Four years after the rest of the film, Sue is reading to Franklin in the Baxter Building and leaves the room to fetch another book. She comes back to find a man in a green cloak sitting with her son, with a metal mask in his hand. That is Victor von Doom, played by Robert Downey Jr.",
+              "future": "Thunderbolts* ends with a scene set fourteen months later. The New Avengers pick up a signal from space, and the footage shows a ship from another universe coming into Earth's atmosphere with the Fantastic Four's 4 on the side. Both this family and Doom are in Avengers: Doomsday.",
+              "spoils": "Thunderbolts*/Avengers: Doomsday"
+            }
           ],
-          "postCredit": { "count": 1, "type": "post" }
+          "postCredit": {
+            "count": 2,
+            "type": "mid+post"
+          },
+          "optionalViewing": {
+            "note": "None of these are required, and none of them connect to this film. The Fantastic Four have been made into movies three times before, and all three show the space flight and the origin story that The Fantastic Four: First Steps skips.",
+            "items": [
+              "Fantastic Four (2005)",
+              "Fantastic Four: Rise of the Silver Surfer (2007)",
+              "Fantastic Four (2015)"
+            ]
+          }
         },
         {
           "id": "spiderman-4",
@@ -2887,10 +3365,65 @@
           "narrativeOrder": 4,
           "releaseOrder": 49,
           "type": "movie",
-          "released": false,
-          "expectedRelease": "July 31, 2026",
           "art": { "tmdbId": 969681, "poster": "/iPOn6DinuVyLY17YM9mKuPofV08.jpg", "backdrop": "/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg" },
-          "summary": "Details are under wraps ahead of release."
+          "summary": "Four years after the world forgot Peter Parker, Spider-Man is working New York on his own when something starts moving from one person's body into the next.",
+          "inUniverseSetting": "Fall 2028",
+          "beforeWatch": {
+            "context": "Spider-Man: No Way Home ended with Doctor Strange casting a spell that made everybody forget Peter Parker. Spider-Man is still remembered, the man under the mask is not, and Peter decided in that film not to tell Ned Leeds or Michelle Jones who he was. The two of them left for MIT, and this film opens four years later. The Department of Damage Control have been around since Spider-Man: Homecoming and went after Kamala Khan in Ms. Marvel, and by Wonder Man they had a high-security prison of their own. Bruce Banner built a device that holds his gamma back and lets him live as a man, which is why he is in human form in the Shang-Chi and the Legend of the Ten Rings post-credits scene. The last we saw of him was She-Hulk: Attorney at Law. This film also sits after Thunderbolts* and after Daredevil: Born Again, the series where Wilson Fisk was mayor of New York. Frank Castle is in it too, with his heavy history as a former Marine who walked away from a corrupt black-ops unit in Afghanistan, and the men he could have exposed had his wife Maria and both of his children killed in Central Park. He kills criminals now, and he does not kill innocents. His own Netflix series covers all of that, but none of it is really needed for this film, which is preceded by The Punisher: One Last Kill, a 48 minute Disney+ special from May 2026.",
+            "watchFirst": ["spiderman-3","The Punisher: One Last Kill"]
+          },
+          "optionalViewing": ["she-hulk","Daredevil: Born Again"],
+          "deepDive": {
+            "plot": "Four years after the world forgot Peter Parker, he is still Spider-Man and working New York on his own, and he has been ignoring headaches for months. Chasing a stolen tank, he crosses paths with Frank Castle, and after the tank hits a Department of Damage Control building he finds a woman inside with no memory of what she has just done. Something is jumping from one person to the next. It frees Mac Gargan during a prison transfer. Yelena Belova tells him this is possession and not mind control, and that whoever it is has been searching Damage Control files for something called V-Max. The agency's director, Bill Metzger, says he has never heard the term. At an MIT graduation party Peter sees Michelle with a new boyfriend, has a panic attack, and wakes the next morning wrapped in webbing he produced himself. The emotional damage has accelerated the mutations in his arachnid DNA, which makes him stronger and his web-shooters useless. He nearly loses control fighting Gargan, so he asks Bruce Banner, now a professor at Empire State University, about the device Banner wears to stay human. The telepath then uses Ned's posts to find Michelle and throws her off a roof. Peter saves her and photographs the face behind the possession. At Castle's base they identify her as a foster child called Jean Grey, and Peter and Michelle build two inhibitors. Grey takes Banner the next morning, turns him into the Hulk and attacks a Damage Control vault, still hunting V-Max. She drops Banner for Castle, Banner's inhibitor is destroyed, and the Hulk who comes back is bigger and angrier than he has ever been until Peter calms him by taking off his mask. Grey goes after Metzger in person, which gives Peter the opening to get an inhibitor onto her. Banner is arrested and Grey is moved to the agency's facility on Roosevelt Island. Yelena calls Peter with what Metzger lied about. Sara was Jean's sister, and Damage Control took her for experiments. Jean works out that V-Max was a weathered Vent Max label on an air vent, the last thing her sister saw, and her grief comes out as a psionic blast that freezes part of New York. Peter fights through the field and through the Hand, who carry weapons that cut synthetic webbing, takes off his own inhibitor and reaches her before she can kill Metzger. Castle, who has been lining up a shot on her from a distance, fires anyway. Peter takes the bullet, and Jean keeps him breathing telepathically while Castle gets him to Metro-General.",
+            "significance": "Peter spent the end of Spider-Man: No Way Home deciding not to tell Ned and Michelle who he was, and he spends this one dealing with four long years isolated from his friends. Michelle learns who he is, although she still remembers none of their life together. Peter walks up to Ned as a stranger, introduces himself as Peter and offers their old handshake, and Ned replicates the entire sequence purely out of muscle memory and seemingly remembers who Peter is. Peter also undergoes a physical transformation as stress accelerates the mutations in his arachnid DNA, forcing him to spend most of the story relying on an inhibitor device to suppress the changes, only to tear the inhibitor off during the finale. It also puts Spider-Man and the Punisher on the same side for most of the film's second half. We also get a brief cameo from Yelena as well as Savage Hulk for the first time since Avengers: Infinity War, bigger than he has ever been. The Department of Damage Control have fully corrupted their original purpose and become an agency that captures and experiments on enhanced individuals, and by 2028 they are hunting mutants. Jean Grey is the first of the X-Men to appear in the main timeline. Every mutant with an X-Men name before her was a visitor from another universe.",
+            "orderNote": "Set after Thunderbolts*, and keeps to the grounded half of Phase Six. It depends heavily on the Department of Damage Control storyline that was developed in Ms. Marvel and Wonder Man, so both of those belong in front of it."
+          },
+          "watchFor": [
+            {
+              "name": "Peter Parker",
+              "characterId": "peter-parker",
+              "thisFilm": "Four years of isolation have left Peter alone in his superhero duties. The stress accelerates the mutations in his arachnid DNA, which gives him organic webbing and a massive surge of strength that he struggles to control. He spends most of the film trying to shut that down with an inhibitor. He takes the inhibitor off at the end and stops treating what he is as something to fix."
+            },
+            {
+              "name": "Ned and MJ",
+              "thisFilm": "Peter chose not to tell either of them who he was at the end of Spider-Man: No Way Home, and four years later they have graduated from MIT and come back to New York without him. Michelle finds out who he is when she ends up at Frank Castle's base, though she remembers none of their life together, and she later calls him Peter in front of Ned without thinking. Ned gets the last scene of the film, where Peter offers him their old handshake."
+            },
+            {
+              "name": "The inhibitor",
+              "thisFilm": "The device Bruce Banner wears holds his own gamma back and keeps him in human form. Peter modifies the design to build a universal inhibitor, which can suppress mutating genes in any individual. Banner warns him that a device able to switch off any mutation would be dangerous. Anyone who has seen previous X-Men media will recognise this as the power-dampening collar that stops a mutant using their powers."
+            },
+            {
+              "name": "Bruce Banner",
+              "characterId": "bruce-banner",
+              "thisFilm": "A professor at Empire State University now, and still wearing his inhibitor. He tells Peter the technology could suppress mutating DNA and warns him off building a universal one. Jean Grey then takes him over, destroys the inhibitor and uses the Hulk as a weapon on a Damage Control vault.",
+              "future": "An extended look shown with the Avengers: Endgame re-release is set after this film. Banner is in a cell in an underground military facility, recording notes on a serum to suppress gamma radiation, when Doctor Doom teleports in. The video glitches, the Hulk roars, and Doom takes him away and leaves green runes behind.",
+              "spoils": "Avengers: Doomsday"
+            },
+            {
+              "name": "Punisher",
+              "characterId": "frank-castle",
+              "thisFilm": "Frank Castle has operated as a lethal vigilante ever since his wife and two children were murdered in a mass shooting in Central Park. He and Spider-Man work the same case through the back half of this film, and the two of them develop a big-brother, little-brother dynamic despite their clashing morals. He and Peter mention an incident on Staten Island throughout the movie. He also decides Jean Grey has to die, which is how Peter ends up shot. Castle takes Peter to the hospital, and then he puts the suit on himself as a decoy so Peter can walk out unnoticed. Frank sees Peter's face."
+            },
+            {
+              "name": "The DODC",
+              "characterId": "damage-control",
+              "thisFilm": "Their director is Bill Metzger. Sara Grey was taken by the agency for experiments when she was a girl, and Metzger lies to Peter about who she was. He spends the film trying to copy her sister's telepathy for the agency's own use, he has the Hand working for him, and he holds his prisoners on Roosevelt Island. By 2028 the agency is hunting mutants."
+            },
+            {
+              "name": "Jean Grey",
+              "nameIsSpoiler": true,
+              "thisFilm": "Jean Grey is a foster child driven entirely by what Damage Control did to her older sister Sara, who the agency took and experimented on when they were children. Sara died in their custody, and the last thing she did was send Jean a telepathic message. V-Max, the term Jean has been hunting through their files, turns out to be a weathered Vent Max label on an air vent, the last thing Sara ever saw. Peter reaches her by showing her a memory of May Parker telling him to accept what made him different. She leaves New York on a bus at the end."
+            },
+            {
+              "name": "The post-credits scene",
+              "nameIsSpoiler": true,
+              "thisFilm": "Ned's Spidey Tracker app reports a new Spider-Man sighting, and it is not in Queens or anywhere else on Earth. The location glitches, and then settles somewhere in outer space."
+            }
+          ],
+          "postCredit": {
+            "count": 1,
+            "type": "post"
+          }
         },
         {
           "id": "visionquest",

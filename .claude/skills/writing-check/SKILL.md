@@ -28,16 +28,17 @@ Read each field start to finish and check for:
 3. **Negation setups.** "Not X, but Y", "not just X", or a "Not X." fragment followed by "Y."
 4. **Threes.** A list of three where three isn't the real number, especially three clipped fragments.
 5. **Fragments and punchlines.** Short sentences used for a dry or dramatic beat. Bare one-line facts with nothing connecting them.
-6. **Repeated openings.** Three sentences in a row starting the same way.
-7. **Too austere.** If you trimmed, make sure the descriptive detail and connectors survived.
-8. **Field fit.** `summary` is one sentence with no ordering notes. `context` is orientation, not a preview. `future` stands alone without `thisFilm`. Full titles on first mention.
-9. **Spoilers.** `context` never mentions this title's own events or anything later. Chip names in "Before you watch" give nothing away (use `nameIsSpoiler` if they do).
-10. **Abstract things that move.** Any sentence where an idea, film, scene or story is the subject of a movement verb (arrives, runs, lands, leans, stands, reaches back, picks up). Rewrite with a person or event as the subject.
-11. **Empty closing tags.** The last few words of each sentence. If they are vague and point back at "it", "there" or "him" without naming anything, cut them or say the actual fact. "ever since" belongs here too: say how long, or say what happened in the meantime. So does "nobody" opening the clause that closes a sentence ("a supply nobody knew about"): say who, or say the fact straight.
-12. **"Rather than".** Banned outright, not only where the contrast is fake.
-13. **Vagueness.** Any "here", "this", "that", "those" or filler noun standing in for something you have not named. Name it. Then check the end of every sentence and clause: ending on "it", "them" or "that" is the most common shape of this, and it is almost always avoidable.
-14. **Announcing sentences.** Any sentence that only sets up the next one ("Two things do reach back"). Cut it and lead with the fact. Check for emphatic "do" or "does".
-15. **Facts.** Anything you are not sure of goes on a list for the user instead of into the text. Episode titles and dates come from TMDB, never from memory.
+6. **Split stubs.** Every sentence you shortened to clear a LONG flag. Splitting at the nearest full stop leaves a stub that carries no fact of its own and points back at the sentence before ("There is none about this series", "Read it as a jump forward"). Rewrite the passage and fold the small point into the sentence that already names the things it is about. A short sentence that does carry its own fact is fine, so this is a judgement call every time and the checker cannot help.
+7. **Repeated openings.** Three sentences in a row starting the same way.
+8. **Too austere.** If you trimmed, make sure the descriptive detail and connectors survived.
+9. **Field fit.** `summary` is one sentence with no ordering notes. `context` is orientation, not a preview. `future` stands alone without `thisFilm`. Full titles on first mention.
+10. **Spoilers.** `context` never mentions this title's own events or anything later. Chip names in "Before you watch" give nothing away (use `nameIsSpoiler` if they do).
+11. **Abstract things that move.** Any sentence where an idea, film, scene or story is the subject of a movement verb (arrives, runs, lands, leans, stands, reaches back, picks up). Rewrite with a person or event as the subject.
+12. **Empty closing tags.** The last few words of each sentence. If they are vague and point back at "it", "there" or "him" without naming anything, cut them or say the actual fact. "ever since" belongs here too: say how long, or say what happened in the meantime. So does "nobody" opening the clause that closes a sentence ("a supply nobody knew about"): say who, or say the fact straight.
+13. **"Rather than".** Banned outright, not only where the contrast is fake.
+14. **Vagueness.** Any "here", "this", "that", "those" or filler noun standing in for something you have not named. Name it. Then check the end of every sentence and clause: ending on "it", "them" or "that" is the most common shape of this, and it is almost always avoidable.
+15. **Announcing sentences.** Any sentence that only sets up the next one ("Two things do reach back"). Cut it and lead with the fact. Check for emphatic "do" or "does".
+16. **Facts.** Anything you are not sure of goes on a list for the user instead of into the text. Episode titles and dates come from TMDB, never from memory.
 
 ## 3. Report
 

@@ -54,9 +54,12 @@ const BANNED = [
   'absolutely', 'totally', 'completely', 'incredibly', 'extremely', 'utterly', 'truly', 'deeply',
   // banned outright
   'rather than', 'go in cold', 'dive into', 'unleash', 'game-changing',
+  // vague verbs that stand in for naming the thing (added 7 Nov 2026)
+  'runs through', 'come out of', 'comes out of', 'on the table', 'turns up', 'turn up',
   // critic vocabulary and the patterns found in finished entries
-  'runs with', 'reach back', 'reaches back', 'arrives with', 'leans on', 'lands on', 'the run',
+  'runs with', 'reach back', 'reaches back', 'arrives with', 'leans on', 'lands on', 'in the run',
   'thread', 'deliberate', 'fresh', 'picks up', 'picked up', 'built on', 'load-bearing',
+
   'best scene', 'widely', 'takes nothing', 'leaves it there', 'ever since'
 ];
 
@@ -79,9 +82,13 @@ const CASED = new Set(['foster']);
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+// Real titles the data names but the tracker does not carry, so they cannot be
+// read out of the data. Blanked before the colon scan like the tracked ones.
+const OUTSIDE_TITLES = ['Daredevil: Born Again', 'X-Men: The Animated Series'];
+
 // Every real entry title, read from the data so the list cannot drift. Titles
 // legitimately contain colons, so they are blanked before the colon scan.
-const TITLES = [];
+const TITLES = [...OUTSIDE_TITLES];
 for (const p of movies.phases) {
   for (const m of p.movies) {
     if (m.title.includes(':')) TITLES.push(m.title);
