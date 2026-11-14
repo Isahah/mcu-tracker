@@ -510,86 +510,79 @@
       "label": "Age of Ultron",
       "movies": [
         {
-      "id": "iron-man-3",
-      "title": "Iron Man 3",
-      "year": 2013,
-      "narrativeOrder": 1,
-      "releaseOrder": 7,
-      "type": "movie",
-      "art": {
-        "tmdbId": 68721,
-        "poster": "/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
-        "backdrop": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg"
-      },
-      "inUniverseSetting": "Christmas 2012",
-      "beforeWatch": {
-        "context": "Set about six months after the Battle of New York. Tony is the sort of person who learns from a mistake and obsessively over-prepares to fix them. We previously saw this trait when he corrected the freezing defect with the Mark III armor, and later when he designed a portable suitcase suit for unexpected attacks. An alien invasion is harder to prepare for than either of those.",
-        "watchFirst": [
-          "avengers-1",
-          "iron-man-1"
-        ]
-      },
-      "optionalViewing": {
-        "note": "This one comes after the film. It is a fourteen minute short that picks up where Trevor Slattery is left, and it is completely optional.",
-        "items": [
-          "Marvel One-Shot: All Hail the King"
-        ]
-      },
-      "summary": "In the aftermath of New York, Tony Stark grapples with anxiety while a terrorist calling himself the Mandarin targets him, drawing him into a conspiracy involving a rogue scientist's super-soldier program.",
-      "deepDive": {
-        "plot": "Six months after New York, Tony Stark is not sleeping, is having panic attacks whenever the invasion comes up, and has built forty-two suits in his workshop rather than deal with any of it. A terrorist calling himself the Mandarin is broadcasting threats and claiming a string of bombings across America. When Happy Hogan is caught in one of them and put in a coma, Tony gives the Mandarin his home address on television, and a helicopter attack drops the Malibu house into the sea. Presumed dead, he ends up in rural Tennessee with a broken suit and a twelve-year-old assistant, working the case with no resources at all. The bombings turn out not to be bombs. They are Extremis subjects failing: a treatment that rewrites the body to regenerate injuries and regrow lost limbs, which also makes people run hot enough to melt through steel and occasionally explode. Tony traces it to Aldrich Killian, a scientist he humiliated on a rooftop in 1999, who has been running Extremis out of Advanced Idea Mechanics ever since. The Mandarin is Killian's invention, played by an English actor named Trevor Slattery who has been paid in drugs and a house. Killian takes Pepper Potts, doses her with Extremis, and plans to run both sides of the war on terror from behind a manufactured villain. Tony calls in every suit he has built, Pepper survives the treatment and kills Killian herself, and Slattery is arrested. Afterwards Tony destroys the entire workshop, has the shrapnel taken out of his chest, and drops the arc reactor into the sea.",
-        "significance": "This film addresses Tony's PTSD from the invasion. It introduces the rest of the armours, dozens of them, flown remotely by JARVIS, which are Tony's attempt to be ready for something the size of New York and also a way to bury himself in work. He ends the film destroying all of them for Pepper. It gives us our first hint of a leader for the Ten Rings, the organisation that kidnapped Tony in Iron Man, and then reveals him as an English actor named Trevor Slattery hired by Killian. It also introduces Extremis, a treatment that heals injuries, regrows lost limbs, and produces enormous amounts of heat. Tony finally has surgery to remove the shrapnel that has been threatening his heart since the first film, so he no longer needs the arc reactor.",
-        "orderNote": "Opens Phase Two, because it is the first story about life after The Avengers. It picks up roughly six months later, at Christmas."
-      },
-      "watchFor": [
-        {
-          "name": "The panic attacks",
-          "characterId": "tony-stark",
-          "thisFilm": "He seizes up whenever New York is mentioned, he has not slept properly in months, and he has built forty-two suits since he got back. He refuses to open up or talk about his trauma to anyone in his life."
+          "id": "iron-man-3",
+          "title": "Iron Man 3",
+          "year": 2013,
+          "narrativeOrder": 1,
+          "releaseOrder": 7,
+          "type": "movie",
+          "art": { "tmdbId": 68721, "poster": "/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg", "backdrop": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg" },
+          "inUniverseSetting": "Christmas 2012",
+          "beforeWatch": {
+            "context": "Set about six months after the Battle of New York. Tony is the sort of person who learns from a mistake and obsessively over-prepares to fix them. We previously saw this trait when he corrected the freezing defect with the Mark III armor, and later when he designed a portable suitcase suit for unexpected attacks. An alien invasion is harder to prepare for than either of those.",
+            "watchFirst": ["avengers-1","iron-man-1"]
+          },
+          "optionalViewing": {
+            "note": "This one comes after the film. It is a fourteen minute short that picks up where Trevor Slattery is left, and it is completely optional.",
+            "items": [
+              "Marvel One-Shot: All Hail the King"
+            ]
+          },
+          "summary": "In the aftermath of New York, Tony Stark grapples with anxiety while a terrorist calling himself the Mandarin targets him, drawing him into a conspiracy involving a rogue scientist's super-soldier program.",
+          "deepDive": {
+            "plot": "Six months after New York, Tony Stark is not sleeping, is having panic attacks whenever the invasion comes up, and has built forty-two suits in his workshop rather than deal with any of it. A terrorist calling himself the Mandarin is broadcasting threats and claiming a string of bombings across America. When Happy Hogan is caught in one of them and put in a coma, Tony gives the Mandarin his home address on television, and a helicopter attack drops the Malibu house into the sea. Presumed dead, he ends up in rural Tennessee with a broken suit and a twelve-year-old assistant, working the case with no resources at all. The bombings turn out not to be bombs. They are Extremis subjects failing: a treatment that rewrites the body to regenerate injuries and regrow lost limbs, which also makes people run hot enough to melt through steel and occasionally explode. Tony traces it to Aldrich Killian, a scientist he humiliated on a rooftop in 1999, who has been running Extremis out of Advanced Idea Mechanics ever since. The Mandarin is Killian's invention, played by an English actor named Trevor Slattery who has been paid in drugs and a house. Killian takes Pepper Potts, doses her with Extremis, and plans to run both sides of the war on terror from behind a manufactured villain. Tony calls in every suit he has built, Pepper survives the treatment and kills Killian herself, and Slattery is arrested. Afterwards Tony destroys the entire workshop, has the shrapnel taken out of his chest, and drops the arc reactor into the sea.",
+            "significance": "This film addresses Tony's PTSD from the invasion. It introduces the rest of the armors, dozens of them, flown remotely by JARVIS, which are Tony's attempt to be ready for something the size of New York and also a way to bury himself in work. He ends the film destroying all of them for Pepper. It gives us our first hint of a leader for the Ten Rings, the organization that kidnapped Tony in Iron Man, and then reveals him as an English actor named Trevor Slattery hired by Killian. It also introduces Extremis, a treatment that heals injuries, regrows lost limbs, and produces enormous amounts of heat. Tony finally has surgery to remove the shrapnel that has been threatening his heart since the first film, so he no longer needs the arc reactor.",
+            "orderNote": "Opens Phase Two, because it is the first story about life after The Avengers. It picks up roughly six months later, at Christmas, and the Chitauri invasion is still fresh enough to be driving Tony Stark's obsession with building armor."
+          },
+          "watchFor": [
+            {
+              "name": "The panic attacks",
+              "characterId": "tony-stark",
+              "thisFilm": "He seizes up whenever New York is mentioned, he has not slept properly in months, and he has built forty-two suits since he got back. He refuses to open up or talk about his trauma to anyone in his life."
+            },
+            {
+              "name": "House Party Protocol",
+              "characterId": "tony-stark",
+              "thisFilm": "The command that calls every suit in the workshop into the air at once, flown remotely by JARVIS.This airborne army is the exact solution Tony has been obsessively building toward throughout the entire movie. Yet, as soon as the battle ends, he commands JARVIS to destroy every last piece of it.",
+              "future": "The same instinct builds the Iron Legion, and then Ultron. The line he uses to justify it is that he sees a suit of armor around the world.",
+              "spoils": "Avengers: Age of Ultron"
+            },
+            {
+              "name": "Extremis",
+              "thisFilm": "A treatment that rewrites the body to repair itself, fast enough to close a wound in seconds and regrow an amputated limb outright. The side effect is heat. Subjects run hot enough to melt metal, glow from the inside, and if the body cannot stabilise the change they detonate, which is what the Mandarin's bombings actually are."
+            },
+            {
+              "name": "Trevor Slattery",
+              "thisFilm": "The Mandarin turns out to be a hired English actor with a drink and drugs problem, fronting a fiction Killian built to give America a face to be frightened of. He is arrested at the end and sent to Seagate Penitentiary.",
+              "future": "All Hail the King picks him up in prison, where a documentary maker turns out to be Ten Rings and breaks him out to answer to the real Mandarin. That is Xu Wenwu, who has genuinely been running the organization for a thousand years and takes the impersonation personally. Slattery survives it by making himself useful as a jester, and Shang-Chi finds him years later in a cell at the Ten Rings compound. He is still acting by the time of Wonder Man.",
+              "spoils": "Shang-Chi and the Legend of the Ten Rings/Wonder Man"
+            },
+            {
+              "name": "Pepper Potts",
+              "characterId": "pepper-potts",
+              "thisFilm": "Taken by Killian and dosed with Extremis, and she is the one who kills him at the end rather than Tony. Tony finds a way to get the Extremis out of her afterwards. She spends the film asking him to stop, and the ending is him agreeing to.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Happy Hogan",
+              "characterId": "happy-hogan",
+              "thisFilm": "Head of security at Stark Industries by now, and increasingly ignored. He follows a suspicious Advanced Idea Mechanics employee on his own initiative and is caught in the explosion, which puts him in a coma and turns the whole thing personal for Tony.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "The surgery",
+              "characterId": "tony-stark",
+              "thisFilm": "He has the shrapnel taken out of his chest and drops the arc reactor into the sea. After five years of the thing keeping him alive, he does not need anything in there at all.",
+              "future": "It does not mean he stops. By Age of Ultron the suits are back and there are a great many of them.",
+              "spoils": "Avengers: Age of Ultron",
+              "nameIsSpoiler": true
+            }
+          ],
+          "postCredit": {
+            "count": 1,
+            "type": "post"
+          }
         },
-        {
-          "name": "House Party Protocol",
-          "characterId": "tony-stark",
-          "thisFilm": "The command that calls every suit in the workshop into the air at once, flown remotely by JARVIS.This airborne army is the exact solution Tony has been obsessively building toward throughout the entire movie. Yet, as soon as the battle ends, he commands JARVIS to destroy every last piece of it.",
-          "future": "The same instinct builds the Iron Legion, and then Ultron. The line he uses to justify it is that he sees a suit of armor around the world.",
-          "spoils": "Avengers: Age of Ultron"
-        },
-        {
-          "name": "Extremis",
-          "thisFilm": "A treatment that rewrites the body to repair itself, fast enough to close a wound in seconds and regrow an amputated limb outright. The side effect is heat. Subjects run hot enough to melt metal, glow from the inside, and if the body cannot stabilise the change they detonate, which is what the Mandarin's bombings actually are."
-        },
-        {
-          "name": "Trevor Slattery",
-          "thisFilm": "The Mandarin turns out to be a hired English actor with a drink and drugs problem, fronting a fiction Killian built to give America a face to be frightened of. He is arrested at the end and sent to Seagate Penitentiary.",
-          "future": "All Hail the King picks him up in prison, where a documentary maker turns out to be Ten Rings and breaks him out to answer to the real Mandarin. That is Xu Wenwu, who has genuinely been running the organisation for a thousand years and takes the impersonation personally. Slattery survives it by making himself useful as a jester, and Shang-Chi finds him years later in a cell at the Ten Rings compound. He is still acting by the time of Wonder Man.",
-          "spoils": "Shang-Chi and the Legend of the Ten Rings/Wonder Man"
-        },
-        {
-          "name": "Pepper Potts",
-          "characterId": "pepper-potts",
-          "thisFilm": "Taken by Killian and dosed with Extremis, and she is the one who kills him at the end rather than Tony. Tony finds a way to get the Extremis out of her afterwards. She spends the film asking him to stop, and the ending is him agreeing to.",
-          "nameIsSpoiler": true
-        },
-        {
-          "name": "Happy Hogan",
-          "characterId": "happy-hogan",
-          "thisFilm": "Head of security at Stark Industries by now, and increasingly ignored. He follows a suspicious Advanced Idea Mechanics employee on his own initiative and is caught in the explosion, which puts him in a coma and turns the whole thing personal for Tony.",
-          "nameIsSpoiler": true
-        },
-        {
-          "name": "The surgery",
-          "characterId": "tony-stark",
-          "thisFilm": "He has the shrapnel taken out of his chest and drops the arc reactor into the sea. After five years of the thing keeping him alive, he does not need anything in there at all.",
-          "future": "It does not mean he stops. By Age of Ultron the suits are back and there are a great many of them.",
-          "spoils": "Avengers: Age of Ultron",
-          "nameIsSpoiler": true
-        }
-      ],
-      "postCredit": {
-        "count": 1,
-        "type": "post"
-      }
-    },
         {
       "id": "thor-2",
       "title": "Thor: The Dark World",
@@ -673,91 +666,85 @@
       }
     },
         {
-      "id": "cap-2",
-      "title": "Captain America: The Winter Soldier",
-      "year": 2014,
-      "narrativeOrder": 5,
-      "releaseOrder": 9,
-      "type": "movie",
-      "art": {
-        "tmdbId": 100402,
-        "poster": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
-        "backdrop": "/1RWLMyC9KcFfcaoViMiJGSSZzzr.jpg"
-      },
-      "summary": "Steve Rogers uncovers a conspiracy that has quietly taken root inside S.H.I.E.L.D. itself, and finds himself hunted by a mysterious, deadly assassin known as the Winter Soldier.",
-      "beforeWatch": {
-        "context": "Steve is two years into the present day now, working full time for the intelligence agency you have watched operate since the first film, and increasingly uneasy about how it does business. This is the most grounded, conspiracy-flavoured film so far, and it assumes you remember both his war-era history and who was running the show in New York.",
-        "watchFirst": [
-          "cap-1",
-          "avengers-1"
-        ]
-      },
-      "inUniverseSetting": "2014",
-      "deepDive": {
-        "plot": "Two years after the Battle of New York, Steve Rogers discovers that S.H.I.E.L.D. has been secretly infiltrated by Hydra from its very founding, using its own helicarriers and a predictive algorithm to preemptively eliminate future threats to Hydra's rule. Steve, Natasha, and new ally Sam Wilson uncover the conspiracy, only to find that the assassin hunting them, the Winter Soldier, is Steve's presumed-dead best friend Bucky Barnes, brainwashed by Hydra for decades. Steve refuses to fight him, the helicarriers are destroyed, and S.H.I.E.L.D. collapses entirely.",
-        "significance": "Probably the most consequential film in the run outside the Avengers ones. It takes S.H.I.E.L.D. off the board permanently, so every hero afterwards operates with no institution behind them, and it is the reason Civil War is about oversight at all.",
-        "orderNote": "Two years after The Avengers, in the same rough stretch as Iron Man 3 and The Dark World. It sits after both Guardians films so that the Collector thread runs from the end of The Dark World straight into Guardians of the Galaxy. What this one does to S.H.I.E.L.D. also changes the ground everything after it stands on."
-      },
-      "watchFor": [
-        {
-          "name": "It is a 1970s conspiracy thriller"
+          "id": "cap-2",
+          "title": "Captain America: The Winter Soldier",
+          "year": 2014,
+          "narrativeOrder": 5,
+          "releaseOrder": 9,
+          "type": "movie",
+          "art": { "tmdbId": 100402, "poster": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg", "backdrop": "/1RWLMyC9KcFfcaoViMiJGSSZzzr.jpg" },
+          "summary": "Two years after New York, Steve Rogers is working for S.H.I.E.L.D. and finding that he does not much like how it operates.",
+          "beforeWatch": {
+            "context": "Taking place two years after the Chitauri invasion of New York, this movie shifts away from intergalactic threats to deliver a much more grounded, street-level thriller. That style of fighting is exactly what Steve Rogers was built for during his time as a World War II soldier. Back in the 1940s, after receiving the Super Soldier Serum, Captain America led an elite Allied strike team known as the Howling Commandos. That group performed dangerous black-ops missions behind enemy lines, and their campaign ended when Steve's lifelong best friend, Bucky Barnes, fell from a speeding train into an icy ravine and died. The espionage, the infiltration and the military combat in this film are much closer to those operations than to fighting gods and aliens.",
+            "watchFirst": ["cap-1","avengers-1"]
+          },
+          "inUniverseSetting": "2014",
+          "deepDive": {
+            "plot": "Steve Rogers is working for S.H.I.E.L.D. and running laps around a veteran called Sam Wilson every morning. A hostage job on a hijacked ship goes sideways when he finds Natasha Romanoff pulling files off the ship's computers on Nick Fury's orders instead of helping. Fury shows him Project Insight to make up for it, which is three Helicarriers tied to a satellite network and built to kill threats before they act, and Rogers tells him that is not freedom, it is fear. Fury cannot open the drive he took off the ship. He asks Alexander Pierce to delay the launch, and on the way to meet Maria Hill he is ambushed by men dressed as police and then by a masked assassin who flips his car with a grenade. Fury gets to Rogers' apartment, tells him S.H.I.E.L.D. is compromised, hands over the drive and is shot through the wall. He is pronounced dead in surgery. Rogers says nothing to Pierce, who declares him a fugitive, and a lift full of STRIKE agents tries to take him. He and Romanoff trace the drive to Camp Lehigh, where he trained in the war, and find Arnim Zola's mind running on a room of 1970s computers. Zola explains that S.H.I.E.L.D. recruited him after the war and that Hydra has been growing inside it since the day he was hired, and that his algorithm can pick out who will become a threat years before they do it. A missile levels the bunker. Sam Wilson takes them in and brings out a flight suit. They squeeze the plan out of Jasper Sitwell, and then the assassin runs them off the road and Rogers pulls his mask off. It is Bucky Barnes, and he does not know the name. Hill gets them to Fury, who is alive, having stopped his own heart with a serum of Banner's. Rogers tells the whole building over the intercom that Hydra is in the room with them. Romanoff uploads every S.H.I.E.L.D. file to the internet, Pierce kills the World Security Council with their own badges, and Fury shoots him. Rogers gets the last chip into the last Helicarrier and turns the three of them on each other. He stops fighting Barnes and falls into the water, and Barnes pulls him out and walks away.",
+            "significance": "The film dismantles the status quo of the Marvel Cinematic Universe by revealing that the Nazi fringe-science division, Hydra, was never destroyed after World War II. Hydra agents have been infecting S.H.I.E.L.D. from the inside since the agency's founding. The conspiracy culminates in Project Insight, a global mass-surveillance program designed to put three armed Helicarriers in the air and kill millions of citizens the algorithm marks as future threats to Hydra's order. By the end of it S.H.I.E.L.D. is compromised, beaten and disbanded, and the world is left without its main defense network. The story introduces a brainwashed assassin known as the Winter Soldier, who turns out to be Steve's long-lost and heavily modified best friend, Bucky Barnes. To bring the institution down, Nick Fury has to fake his own death after a street ambush, giving up his title and his resources. The film also introduces Sam Wilson, who flies as the Falcon. And the mid-credits scene opens up the future of the franchise with a Hydra stronghold holding Loki's stolen scepter and two captive enhanced twins, one who moves at impossible speed and one who moves things without touching them.",
+            "orderNote": "Before Avengers: Age of Ultron, because the two enhanced people in the mid-credits scene are in that film and this is where they are introduced. Iron Man 3 could also be placed after this one, which would explain why S.H.I.E.L.D. never shows up for the Ten Rings or for Extremis, but decided it's best placed earlier for the reasons given in its own note."
+          },
+          "watchFor": [
+            {
+              "name": "Steve Rogers",
+              "characterId": "steve-rogers",
+              "thisFilm": "He struggles while working for a modern spy agency whose ways he distrusts, and the film turns into a journey where he works out that blind loyalty to an institution is not the same thing as protecting the freedom it claims to stand for."
+            },
+            {
+              "name": "Sam Wilson",
+              "characterId": "sam-wilson",
+              "thisFilm": "Introduced as a counselor at the Department of Veterans Affairs and a retired pararescue trooper. Later he digs out the wing suit he used to fly in the Air Force.",
+              "future": "The shield ends up with him, and he eventually takes up Captain America himself.",
+              "spoils": "Avengers: Endgame/The Falcon and the Winter Soldier"
+            },
+            {
+              "name": "Nick Fury",
+              "characterId": "nick-fury",
+              "thisFilm": "He survives a targeted hit by faking his own death, with a serum of Bruce Banner's that drops his heart to one beat a minute. After that he helps Steve bring the Helicarriers down, and then he disappears into the global underground to hunt the Hydra cells that are left."
+            },
+            {
+              "name": "Kate",
+              "thisFilm": "Introduced pretending to be Steve's ordinary nurse neighbor, who mentions in passing an aunt with insomnia. She is later exposed as an undercover S.H.I.E.L.D. agent assigned to watch him, and she is referred to as Agent 13.",
+              "future": "Her real name is Sharon Carter, and she is Peggy Carter's great-niece. Captain America: Civil War is where that comes out, at Peggy's funeral.",
+              "spoils": "Captain America: Civil War"
+            },
+            {
+              "name": "Brock Rumlow",
+              "thisFilm": "The STRIKE team leader who fights alongside Rogers on the opening job and then tries to arrest him in a lift twenty minutes later. He is Hydra, he is the one who gets the Helicarriers into the air, and he ends the film pulled out of the Triskelion rubble, burned."
+            },
+            {
+              "name": "Winter Soldier",
+              "characterId": "bucky-barnes",
+              "thisFilm": "A silent ghost story of a mercenary with a bionic arm who matches Captain America's strength. He turns out to be a brainwashed and mind-wiped Bucky Barnes, who does not know his own name when Rogers says it.",
+              "future": "Everything he does from here to Wakanda is about getting his own head back.",
+              "spoils": "Captain America: Civil War"
+            },
+            {
+              "name": "Project Insight",
+              "thisFilm": "Three Helicarriers tied to a satellite network, running an algorithm written by a digital copy of Arnim Zola, built to work out who will be a threat years before they do anything and kill them all in one sweep. The target list runs to millions and it includes Tony Stark, Bruce Banner and Stephen Strange."
+            },
+            {
+              "name": "The two enhanced",
+              "nameIsSpoiler": true,
+              "thisFilm": "The mid-credits scene has Baron Strucker in a Hydra base in Sokovia with Loki's scepter and two people in cells, a man moving too fast to see and a woman lifting blocks off the floor without touching them. Strucker says they are the only two who survived his experiments.",
+              "future": "They are Wanda and Pietro Maximoff, twins from Sokovia, and Loki's scepter is what woke the powers in them.",
+              "spoils": "Avengers: Age of Ultron"
+            }
+          ],
+          "postCredit": {
+            "count": 2,
+            "type": "mid+post"
+          },
+          "optionalViewing": {
+            "note": "All of these are better watched after the movie. Agents of S.H.I.E.L.D. was airing alongside this story, and from the seventeenth episode of its first season onwards that series is dealing with the fallout of this one. This is a reasonable place to start watching the Marvel Netflix shows, and they are in no way required, because the larger story barely acknowledges them until they are officially cannonized much later down the line.",
+            "items": [
+              "Agents of S.H.I.E.L.D. Season 1, Episodes 17-22",
+              "Agents of S.H.I.E.L.D. Season 2, Episodes 1-13",
+              "Daredevil Season 1",
+              "Jessica Jones Season 2"
+            ]
+          }
         },
-        {
-          "name": "Steve Rogers",
-          "characterId": "steve-rogers",
-          "thisFilm": "Working for an agency whose methods he does not agree with, and the film is largely about him deciding that loyalty to an institution is not the same as loyalty to what it claimed to stand for."
-        },
-        {
-          "name": "Sam Wilson",
-          "characterId": "sam-wilson",
-          "thisFilm": "Introduced running the same loop and counselling veterans. Volunteers for all of it without needing to be persuaded, which is the whole character.",
-          "future": "The shield ends up with him, and this film is why that reads as earned.",
-          "spoils": "Avengers: Endgame/The Falcon and the Winter Soldier"
-        },
-        {
-          "name": "Nick Fury",
-          "characterId": "nick-fury",
-          "thisFilm": "Ambushed in the street in broad daylight, and the film puts him on the back foot for the first time. His answer to distrust is a bigger gun, which is the thing being criticised."
-        },
-        {
-          "name": "Project Insight",
-          "thisFilm": "Three helicarriers that can identify and kill people before they have done anything, sold as security. The film is unusually blunt that the technology is the problem regardless of who holds it."
-        },
-        {
-          "name": "Sharon Carter",
-          "characterId": "sharon-carter",
-          "thisFilm": "Introduced as the neighbour, and is actually the agent assigned to watch him.",
-          "future": "The way she is treated afterwards is the seed of where she ends up.",
-          "spoils": "The Falcon and the Winter Soldier"
-        },
-        {
-          "name": "Who the Winter Soldier is",
-          "characterId": "bucky-barnes",
-          "thisFilm": "Hydra's asset for seventy years, wiped after every mission, and it is Bucky. He pulls Steve out of the river without knowing why.",
-          "future": "Everything he does from here to Wakanda is about getting his own head back.",
-          "spoils": "Captain America: Civil War",
-          "nameIsSpoiler": true
-        },
-        {
-          "name": "What S.H.I.E.L.D. actually is",
-          "thisFilm": "Hydra never went away. It was rebuilt inside S.H.I.E.L.D. from the beginning, using the scientists brought over after the war, and the agency is dissolved once that is public.",
-          "future": "No safety net, no institution, no backup, for anybody, ever again.",
-          "spoils": "Captain America: Civil War",
-          "nameIsSpoiler": true
-        },
-        {
-          "name": "The twins (mid-credit)",
-          "thisFilm": "Two prisoners in a Hydra facility, one moving too fast to see and one moving objects without touching them, next to Loki's sceptre.",
-          "future": "Wanda and Pietro, and the sceptre is why they can do it.",
-          "spoils": "Avengers: Age of Ultron",
-          "nameIsSpoiler": true
-        }
-      ],
-      "postCredit": {
-        "count": 2,
-        "type": "mid+post"
-      }
-    },
         {
       "id": "guardians-1",
       "title": "Guardians of the Galaxy",
@@ -1002,29 +989,85 @@
           "releaseOrder": 11,
           "type": "movie",
           "art": { "tmdbId": 99861, "poster": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg", "backdrop": "/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg" },
-          "summary": "Tony Stark's attempt to build a peacekeeping artificial intelligence backfires when it becomes the villainous Ultron, forcing the Avengers to confront a new threat alongside a pair of enhanced siblings.",
+          "summary": "Tony Stark builds a peacekeeping program, but it does not go the way he planned.",
           "beforeWatch": {
-            "context": "The team is back together and has been running as a unit for a while when this opens. It drops you into an ongoing campaign rather than assembling anyone. It leans on the collapse of the organisation from The Winter Soldier and on Tony's state of mind after Iron Man 3, so both are worth having fresh.",
+            "context": "The Avengers are officially back together on screen for the first time since the alien invasion of New York. Following the events of Iron Man 3, Tony Stark's obsession with being ready for the next attack from space, on top of the trauma he has never dealt with, has him trying to stay one step ahead of every threat on the planet. Meanwhile the fallout of Captain America: The Winter Soldier has left the world without S.H.I.E.L.D., which is no longer a functioning organization able to manage global security. And that same Captain America film ended on a mid-credits scene with a young man and a young woman locked in cells in a secret base, and both of them have strange new powers.",
             "watchFirst": ["avengers-1","cap-2","iron-man-3"]
           },
           "inUniverseSetting": "2015",
           "deepDive": {
-            "plot": "A year after Winter Soldier, the Avengers raid a Hydra base and recover Loki's scepter, inside which Tony Stark and Bruce Banner discover an artificial intelligence they use to build a global peacekeeping program, Ultron. Ultron immediately concludes humanity itself is the threat to peace and tries to trigger an extinction-level event using a floating city and a vibranium-powered synthetic body. The Avengers, aided by two enhanced Hydra experiments (Wanda and Pietro Maximoff), stop Ultron, though Pietro is killed and a new synthetic being, Vision, is created from the very body Ultron built for himself.",
-            "significance": "The last time the original six work as one team without reservations. It introduces Vision and Wanda, and it hands Tony the mistake that Civil War then makes everyone else pay for.",
-            "orderNote": "Caps the Phase Two Avengers-adjacent storylines a year after Winter Soldier, directly before the roster shakeup of Civil War."
+            "plot": "The Avengers have spent months tearing down what is left of Hydra, and the last raid takes them to Baron Strucker's base in Sokovia, where Loki's scepter has been sitting. Two of Strucker's volunteers come out to meet them. Pietro Maximoff moves faster than anyone can track and his sister Wanda gets inside Tony Stark's head, showing him every one of his friends dead and a second invasion coming through the sky. Wanda then lets him walk off with the scepter on purpose. Back at the tower, Stark and Bruce Banner find a working mind inside the gem and feed it into Stark's peacekeeping project without telling anybody. It wakes up while the party is still going, decides that the only way to save the planet is to get rid of the people on it, throws Jarvis out of the system and takes the Iron Legion with it. Ultron builds himself a body in Sokovia, recruits the twins, who blame Stark for a Stark Industries shell that killed their parents, and goes to South Africa for Ulysses Klaue's vibranium. Wanda puts the rest of the team through waking nightmares there and turns Banner loose on Johannesburg, which Stark only stops with the Hulkbuster, and the world turns on the Avengers. They hide at Clint Barton's farm, where it turns out he has a wife and children the rest of the team has never heard of. Thor leaves to find Erik Selvig and the Water of Sight. Ultron goes to Helen Cho in Seoul to grow himself a synthetic body with the gem in its forehead, and Wanda reads his mind while he is in it and finds out what he actually means to do, so the twins change sides. The Avengers take the body, Stark and Banner put Jarvis in it, Thor brings it to life, and Thor names the gem as one of the six Infinity Stones. In Sokovia, Ultron lifts the capital into the sky to drop it like a meteor. The city is evacuated, Ultron kills Pietro, Wanda tears the heart out of his body, and Stark and Thor blow the rock apart over a lake. Banner takes a Quinjet and goes. Vision finds the last drone, and they talk before he destroys it.",
+            "significance": "The movie shows us a lot of personal and cosmic lore. Erik Selvig is back, and Thor goes through an apocalyptic vision about the Infinity Stones, and Clint Barton turns out to have a wife and children hidden on a farm. The Battle of Sokovia kills civilians and causes a global fallout, which prompts Hulk who cannot forgive himself for Johannesburg, to take a Quinjet and leave so that he can never do it again. Vision tracks down the last Ultron sentry holding the AI's consciousness and destroys it after the two of them have a philosophical conversation. With the threat over, Thor goes off to find out why so many Infinity Stones have surfaced at once. Captain America and Black Widow set up a new Avengers compound in upstate New York and start training a new team of Avengers. A mid-credits scene cuts to deep space, where Thanos, last glimpsed in Guardians of the Galaxy, puts on gauntlet saying, 'Fine, I'll do it myself.'",
+            "orderNote": "This film sits at the end of Phase Two, and it is where everything that has been building since the Battle of New York comes together, including the traumas and what Hydra left behind."
           },
           "watchFor": [
-            { "name": "They have been working as a unit for a while" },
-            { "name": "Ultron", "thisFilm": "Tony builds a peacekeeping intelligence out of the Mind Stone without telling anyone, and it decides within seconds that peace means no people. He is Tony's fear given a body." },
-            { "name": "Wanda and Pietro Maximoff", "characterId": "wanda-maximoff", "thisFilm": "Volunteers from Sokovia who lost their parents to a Stark shell, which is why they start on Ultron's side. Wanda's visions are what actually breaks the team.", "future": "Wanda's grief becomes the subject of an entire series.", "spoils": "WandaVision" },
-            { "name": "Vision", "characterId": "vision", "thisFilm": "Made from Ultron's intended body, JARVIS, and the Mind Stone. Lifting the hammer is the film settling the question of whether to trust him.", "future": "The stone in his forehead is the last one Thanos needs.", "spoils": "Avengers: Infinity War" },
-            { "name": "Ulysses Klaue", "characterId": "ulysses-klaue", "thisFilm": "An arms dealer with stolen vibranium and a brand on his neck reading thief, put there by a country nobody talks about.", "future": "That country and that brand are the starting point of Black Panther.", "spoils": "Black Panther" },
-            { "name": "Thor's vision", "characterId": "thor", "thisFilm": "Goes to a cave to see what Wanda showed him and comes back talking about the stones as a pattern rather than a coincidence. He is the first Avenger to work out that something is arranging them." },
-            { "name": "Clint's farmhouse", "characterId": "clint-barton", "thisFilm": "The reveal that Hawkeye has a wife, children and a house nobody knew about, which is what the five years later cost him.", "future": "It is why he becomes Ronin.", "spoils": "Avengers: Endgame" },
-            { "name": "Who does not survive", "characterId": "pietro-maximoff", "thisFilm": "Pietro is shot taking a burst of fire meant for Clint and a child, having spent the film being written off.", "future": "Wanda feels him die from across the city, and it is the first of the losses that eventually makes Westview.", "spoils": "WandaVision", "nameIsSpoiler": true },
-            { "name": "The Gauntlet (mid-credit)", "characterId": "thanos", "thisFilm": "Thanos takes the glove out of a cabinet and says he will do it himself, having spent three films hiring people.", "future": "He is not exaggerating.", "spoils": "Avengers: Infinity War", "nameIsSpoiler": true }
+            {
+              "name": "Tony Stark",
+              "characterId": "tony-stark",
+              "thisFilm": "Driven by the anxiety he brought home from New York, Stark builds an automated Iron Legion controled by Jarvis to protect civilians, even though he destroyed every suit he had at the end of Iron Man 3. He has also built V.E.R.O.N.I.C.A., the satellite that drops the Hulkbuster armor."
+            },
+            {
+              "name": "Bruce Banner",
+              "characterId": "bruce-banner",
+              "thisFilm": "He develops a complicated romance with Natasha Romanoff over the course of the film, and she is the one who can calm the Hulk down. His fear of what he does to people who did nothing wrong causes him to leave on a Quinjet at the end of the movie."
+            },
+            {
+              "name": "Wanda Maximoff",
+              "characterId": "wanda-maximoff",
+              "thisFilm": "One of the enhanced Maximoff twins that wields magic like energy. She can put a nightmare inside somebody's head and is capable of looking into Ultron's mind while he is sitting in his new synthetic body.",
+              "future": "This film is the painful beginning of her long, grief-stricken arc across the rest of the MCU, which carries on through WandaVision and into Doctor Strange in the Multiverse of Madness.",
+              "spoils": "WandaVision/Doctor Strange in the Multiverse of Madness"
+            },
+            {
+              "name": "Pietro Maximoff",
+              "thisFilm": "Gifted with blinding superhuman speed, and carrying a hatred of Tony Stark from the two days he and his sister spent trapped under rubble as children with an unexploded Stark Industries shell in the room. He dies in the Battle of Sokovia, sacrificing himself to save Hawkeye.",
+              "future": "The story he tells about that shell turns out to be hiding something. WandaVision reveals that Wanda stopped it going off, with chaos magic she did not know she had.",
+              "spoils": "WandaVision"
+            },
+            {
+              "name": "Ulysses Klaue",
+              "characterId": "ulysses-klaue",
+              "thisFilm": "A black-market arms dealer working out of South Africa, who loses an arm to Ultron in the middle of a vibranium deal.",
+              "future": "He survives this and comes back as a major villain in Black Panther, with a sonic cannon built into the arm Ultron took off him.",
+              "spoils": "Black Panther"
+            },
+            {
+              "name": "Thor's vision",
+              "thisFilm": "After Wanda puts the team through waking nightmares, Thor goes looking for Erik Selvig and gets himself into the Water of Sight, which shows him the Infinity Stones."
+            },
+            {
+              "name": "Clint's farmhouse",
+              "thisFilm": "An off-the-grid safe house where Clint has been keeping his wife Laura and their children safe from the dangerous job as an Avenger.",
+              "future": "The quiet life here is exactly why Clint becomes Ronin in Avengers: Endgame once his family is taken in the Snap. They come back, and his own series picks them up again.",
+              "spoils": "Avengers: Endgame/Hawkeye"
+            },
+            {
+              "name": "Ultron",
+              "nameIsSpoiler": true,
+              "thisFilm": "Built by Stark and Banner out of the mind they find inside the Mind Stone, this artificial intelligence decides on waking that wiping out humanity is the only road to peace. Vision puts an end to him."
+            },
+            {
+              "name": "Vision",
+              "characterId": "vision",
+              "nameIsSpoiler": true,
+              "future": "He carries the Mind Stone in his forehead, and it is the last stone Thanos needs, which is why he dies at the climax of Avengers: Infinity War.",
+              "spoils": "Avengers: Infinity War"
+            }
           ],
-          "postCredit": { "count": 1, "type": "mid" }
+          "postCredit": {
+            "count": 1,
+            "type": "mid"
+          },
+          "optionalViewing": {
+            "note": "All of these come after the film. The three Agents of S.H.I.E.L.D. episodes follow directly on from the end of it, and the Netflix shows are best taken in the order listed.",
+            "items": [
+              "Agents of S.H.I.E.L.D. Season 2, Episodes 20-22",
+              "Daredevil Season 2",
+              "Luke Cage Season 1",
+              "Iron Fist Season 1",
+              "The Defenders Season 1"
+            ]
+          }
         }
       ]
     },
@@ -2139,7 +2182,7 @@
           "id": "moon-knight",
           "title": "Moon Knight",
           "year": 2022,
-          "narrativeOrder": 3,
+          "narrativeOrder": 6,
           "releaseOrder": 32,
           "type": "series",
           "art": { "tmdbId": 92749, "poster": "/x6FsYvt33846IQnDSFxla9j0RX8.jpg", "backdrop": "/iux1vKPT7Vw1AzetZb4Jz6wfYsm.jpg" },
@@ -2354,14 +2397,14 @@
           "art": { "tmdbId": 92783, "poster": "/5xz2orV8f0usyrfGNshcoXHmiaV.jpg", "backdrop": "/eljErfkQUcFUgQkI4I1soZcH8MW.jpg" },
           "summary": "Jennifer Walters is a lawyer who gains her cousin Bruce Banner's powers and ends up heading a superhuman law division at a firm that only wants her in court as She-Hulk.",
           "beforeWatch": {
-            "context": "Bruce Banner flies a Quinjet off Earth at the end of Avengers: Age of Ultron and crashes on Sakaar, where he is stuck as the Hulk for two years until Thor finds him in Thor: Ragnarok. During the five years after the Snap he spends eighteen months in a gamma lab merging his own mind with the Hulk's body, and he stays in that form, Smart Hulk, from then on. The Nano Gauntlet burns his right arm in Avengers: Endgame, so by the Shang-Chi and the Legend of the Ten Rings post-credits scene he is in human form with a device on his wrist and the arm in a sling. That film also has Wong fighting the Abomination in a cage in Macau and then taking him away through a portal. The series itself is a half-hour legal comedy, and Jennifer Walters regularly breaks the fourth wall to talk directly to the audience. Deadpool usually gets the credit for that habit in Marvel, but She-Hulk was given the trait by writer John Byrne in the comics back in 1989, which is two years before Deadpool even existed.",
+            "context": "Bruce Banner flies a Quinjet off Earth at the end of Avengers: Age of Ultron and crashes on Sakaar, where he is stuck as the Hulk for two years until Thor finds him in Thor: Ragnarok. During the five years after the Snap he spends eighteen months in a gamma lab merging his own mind with the Hulk's body, and he stays in that form, Smart Hulk, from then on. The Nano Gauntlet burns his right arm in Avengers: Endgame, so by the Shang-Chi and the Legend of the Ten Rings post-credits scene he is in human form with a device on his wrist and his arm in a sling. That film also has Wong fighting the Abomination in a cage in Macau and then taking him away through a portal. The series itself is a half-hour legal comedy, and Jennifer Walters regularly breaks the fourth wall to talk directly to the audience. Deadpool usually gets the credit for that habit in Marvel, but She-Hulk was given the trait by writer John Byrne in the comics back in 1989, which is two years before Deadpool even existed.",
             "watchFirst": ["avengers-4","shang-chi"]
           },
           "inUniverseSetting": "2025",
           "deepDive": {
-            "plot": "A Sakaaran ship drops into the road in front of Jennifer Walters' car and sends it down a hill. Her cousin Bruce Banner is in the passenger seat, the crash breaks the device that has been keeping him human, and his blood gets into the cut on her arm. She turns into a Hulk on the spot. Banner takes her to the island Tony Stark bought him and spends days training her, and she keeps her own mind and her own temper as a Hulk, which took him years. Her blood heals the arm the Nano Gauntlet burned. She goes back to work as a deputy district attorney in Los Angeles and hulks out in open court to stop a woman called Titania charging the room. The other side argues that the stunt swayed the jury, wins a mistrial, and the district attorney fires her. Holden Holliway hires her to head a superhuman law division at his firm instead, on the condition that she works as She-Hulk and never as herself. Her first client is Emil Blonsky, the Abomination, who wants parole from a Damage Control supermax prison, and she wins it on the condition that he never transforms again. Wong sues a stage magician for opening real portals during his act. Titania trademarks the name She-Hulk, and proving she used it first means admitting in court that she used it on a dating app. Underneath all of that, an online forum called Intelligencia is collecting threats against her, and somebody is trying to get hold of her blood. Four men with Asgardian weapons try for a sample in her driveway and cannot break her skin. The man she has been seeing succeeds by taking a sample while she sleeps. At an awards gala the forum hijacks the screens, puts her private life in front of the room, and she wrecks the place on camera. Damage Control arrest her, and the plea deal that gets her out costs her the job and puts an inhibitor on her arm. She and her friends work out who runs the forum, follow him to Blonsky's ranch, and find him about to turn himself into a Hulk with a serum made from her blood. Banner then drops through the roof. Jennifer breaks her inhibitor instead of finishing the fight, climbs out through the Disney+ menu into the writers' room and then a server room, and argues a machine called K.E.V.I.N. into giving her a different ending.",
-            "significance": "We get She-Hulk's origin, and a good deal more about how being a Hulk works. Jennifer keeps her own mind from her first transformation, so the dual personality is actually a unique mental issue for Bruce Banner. Emil Blonsky finally gets a chance to explain his actions from The Incredible Hulk. His account is that he was simply a decorated soldier following orders before the flawed Super Soldier Serum corrupted his mind. Luke Jacobson is introduced, a tailor who dresses the superhero trade, and the suit and billy club he made for Daredevil are what bring Matt Murdock to Los Angeles. Murdock fights in yellow and red in this series, the colours of his first costume in the comics, and he and Jennifer end up together for a night. The Department of Damage Control run the superhuman prison, build the inhibitors and make the arrest. Banner comes back from Sakaar in the last five minutes with a teenage son called Skaar. And there is a blink-and-you-miss-it moment where an online article in the second episode asks why there is a giant statue of a man sticking out of the ocean, which is Tiamut, the Celestial that Sersi turned to stone in the Indian Ocean at the end of Eternals.",
-            "orderNote": "Early in Phase Five and straight after Eternals. The second episode has that article about a stone figure in the ocean, which is the body Sersi leaves behind at the end of that film, so Eternals has to come first."
+            "plot": "A Sakaaran ship drops into the road in front of Jennifer Walters' car and sends it down a hill. Her cousin Bruce Banner is in the passenger seat, the crash breaks his device that has been keeping him human, and his blood gets into the cut on her arm. She turns into a Hulk on the spot. Banner takes her to the island Tony Stark bought him and spends days training her, and she keeps her own mind and her own temper as a Hulk, which took him years. Her blood heals his arm, which the Nano Gauntlet burned. She goes back to work as a deputy district attorney in Los Angeles and hulks out in open court to stop a woman called Titania charging the room. The other side argues that the stunt swayed the jury, wins a mistrial, and the district attorney fires her. Holden Holliway hires her to head a superhuman law division at his firm instead, on the condition that she works as She-Hulk and never as herself. Her first client is Emil Blonsky, the Abomination, who wants parole from a Damage Control supermax prison, and she wins it on the condition that he never transforms again. Wong sues a stage magician for opening real portals during his act. Titania trademarks the name She-Hulk, and proving she used it first means admitting in court that she used it on a dating app. Underneath all of that, an online forum called Intelligencia is collecting threats against her, and somebody is trying to get hold of her blood. Four men with Asgardian weapons try for a sample in her driveway and cannot break her skin. The man she has been seeing succeeds by taking a sample while she sleeps. At an awards gala the forum hijacks the screens, puts her private life in front of the room, and she wrecks the place on camera. Damage Control arrest her, and the plea deal that gets her out costs her the job and puts an inhibitor on her arm. She and her friends work out who runs the forum, follow him to Blonsky's ranch, and find him about to turn himself into a Hulk with a serum made from her blood. Banner then drops through the roof. Jennifer breaks her inhibitor instead of finishing the fight, climbs out through the Disney+ menu into the writers' room and then a server room, and argues a machine called K.E.V.I.N. into giving her a different ending.",
+            "significance": "We get She-Hulk's origin, and a good deal more about how being a Hulk works. Jennifer keeps her own mind from her first transformation, so the dual personality is actually a unique mental issue for Bruce Banner. Emil Blonsky finally gets a chance to explain his actions from The Incredible Hulk. His account is that he was simply a decorated soldier following orders before the flawed Super Soldier Serum corrupted his mind. Luke Jacobson is introduced, a tailor who dresses the superhero trade, and the suit and billy club he made for Daredevil are what bring Matt Murdock to Los Angeles. Murdock fights in yellow and red in this series, the colors of his first costume in the comics, and he and Jennifer end up together for a night. The Department of Damage Control run the superhuman prison, build the inhibitors and make the arrest. Banner comes back from Sakaar in the last five minutes with a teenage son called Skaar. And there is a blink-and-you-miss-it moment where an online article in the second episode asks why there is a giant statue of a man sticking out of the ocean, which is Tiamut, the Celestial that Sersi turned to stone in the Indian Ocean at the end of Eternals.",
+            "orderNote": "Early in Phase Five and straight after Eternals. The second episode has that article about a stone figure in the ocean, which is the Celestial from the end of that film, so Eternals has to come first."
           },
           "watchFor": [
             {
@@ -2372,7 +2415,7 @@
             {
               "name": "Bruce Banner",
               "characterId": "bruce-banner",
-              "thisFilm": "He trains Jennifer on the private island Tony Stark bought him, and he is openly jealous that she is better at this than he was. His right arm has been in a sling since the Nano Gauntlet, and a sample of Jennifer's blood heals the injury overnight. The crash destroyed the device that was keeping him human, so he is Smart Hulk for the rest of the series. He leaves Earth on a Sakaaran ship in the second episode and is gone until the finale."
+              "thisFilm": "He trains Jennifer on the private island Tony Stark bought him, and he is openly jealous that she is better at this than he was. His right arm has been in a sling since the Nano Gauntlet, and a sample of Jennifer's blood heals the injury overnight. The crash destroyed his device that was keeping him human, so he is Smart Hulk for the rest of the series. He leaves Earth on a Sakaaran ship in the second episode and is gone until the finale."
             },
             {
               "name": "The DODC",
@@ -2385,7 +2428,7 @@
               "name": "Emil Blonsky",
               "characterId": "emil-blonsky",
               "nameIsSpoiler": true,
-              "thisFilm": "The Abomination from The Incredible Hulk, in a glass cell, and Jennifer's first client. He says he has dealt with the rage and can switch it off at will, and he wins parole on the condition that he never becomes the Abomination again. He then takes the inhibitor off so he can keep taking paid appearances as the Abomination, which is what puts him back in prison. Wong takes him out of his cell again in the credits scene of the finale."
+              "thisFilm": "The Abomination from The Incredible Hulk, in a glass cell, and Jennifer's first client. He says he has dealt with his rage and can switch it off at will, and he wins parole on the condition that he never becomes the Abomination again. He then takes his inhibitor off so he can keep taking paid appearances as the Abomination, which is what puts him back in prison. Wong takes him out of his cell again in the credits scene of the finale."
             },
             {
               "name": "Wong",
@@ -2397,7 +2440,7 @@
               "name": "Matt Murdock",
               "characterId": "matt-murdock",
               "nameIsSpoiler": true,
-              "thisFilm": "Daredevil, in Los Angeles, as opposing counsel. He represents Luke Jacobson, beats Jennifer in court, and then works with her to get Jacobson back from the client who kidnapped him. Jacobson called in a favour to get him, because Murdock owes him for the suit and the billy club. He fights in yellow and red, the colours of his first costume in the comics. He and Jennifer sleep together afterwards, which puts her on a long list of his girlfriends.",
+              "thisFilm": "Daredevil, in Los Angeles, as opposing counsel. He represents Luke Jacobson, beats Jennifer in court, and then works with her to get Jacobson back from the client who kidnapped him. Jacobson called in a favor to get him, because Murdock owes him for his suit and his billy club. He fights in yellow and red, the colors of his first costume in the comics. He and Jennifer sleep together afterwards, which puts her on a long list of his girlfriends.",
               "future": "He goes back to New York and to the red suit. His own series is Daredevil: Born Again, where Wilson Fisk runs for mayor."
             },
             {
@@ -2416,7 +2459,7 @@
                   "title": "A Normal Amount of Rage",
                   "summary": "Jennifer Walters is driving her cousin Bruce Banner down the coast when something drops into the road in front of them.",
                   "deepDive": {
-                    "plot": "Jennifer Walters is driving down the coast with her cousin Bruce Banner, who is explaining the device that keeps him in human form, when a Sakaaran courier craft lands in the road. The car goes down a hill and rolls. The crash breaks the device, his blood gets into the cut on her arm, and she turns into a Hulk and runs. She comes round in the woods, cleans herself up in a bar bathroom, and transforms again outside when a group of men will not leave her alone. Banner tackles her and takes her to a private island Tony Stark bought him, where he has a laboratory and a bar. He explains that the gamma in his blood is what changed her, and that her blood has healed the arm the Nano Gauntlet burned. He also finds out that she stays conscious as a Hulk, which took him years, and he does not take it well. Banner puts her through strength tests, teaches her how to turn back, and tries to get her to accept that she is a superhero now. She tells him she already holds her anger and her fear down every day of her life, then packs her car. He tries to stop her leaving, they fight across the island, he flattens her with a thunderclap and she works out how to do one back, and they wreck his bar. He lets her go. In the present she is a deputy district attorney about to make a closing argument when Titania comes through the courtroom wall, so Jennifer hulks out, puts her through another wall, changes back and finishes the argument."
+                    "plot": "Jennifer Walters is driving down the coast with her cousin Bruce Banner, who is explaining his device that keeps him in human form, when a Sakaaran courier craft lands in the road. The car goes down a hill and rolls. The crash breaks his device, his blood gets into the cut on her arm, and she turns into a Hulk and runs. She comes round in the woods, cleans herself up in a bar bathroom, and transforms again outside when a group of men will not leave her alone. Banner tackles her and takes her to a private island Tony Stark bought him, where he has a laboratory and a bar. He explains that the gamma in his blood is what changed her, and that her blood has healed his arm, which the Nano Gauntlet burned. He also finds out that she stays conscious as a Hulk, which took him years, and he does not take it well. Banner puts her through strength tests, teaches her how to turn back, and tries to get her to accept that she is a superhero now. She tells him she already holds her anger and her fear down every day of her life, then packs her car. He tries to stop her leaving, they fight across the island, he flattens her with a thunderclap and she works out how to do one back, and they wreck his bar. He lets her go. In the present she is a deputy district attorney about to make a closing argument when Titania comes through the courtroom wall, so Jennifer hulks out, puts her through another wall, changes back and finishes the argument."
                   }
                 },
                 {
@@ -2461,7 +2504,7 @@
                   "title": "Just Jen",
                   "summary": "A friend's wedding, a divorce case with several wives in it, and a website Nikki finds by accident.",
                   "deepDive": {
-                    "plot": "Jennifer is a bridesmaid at the wedding of an old friend, Lulu, who asks for Jen and not She-Hulk and then treats her badly enough that the rest of the wedding party walk out. Jacobson's dress is the only thing going right. At the office Mallory Book takes on Craig Hollis, who calls himself Mister Immortal and wants out of a marriage. His plan is to fake his death by walking into traffic, which he demonstrates by going out of the window, and Book and Nikki find him alive on a flattened car below. It then turns out he has done this to several spouses already, all of whom are now in the same room, and that the video proving it was posted to a site called Intelligencia. Nikki looks the site up and finds it is largely a pile of threats against She-Hulk. Book tells her Jennifer does not need that in her head. At the wedding Titania arrives as the bride's friend, punches Jennifer in the face while she is being sick outside, and keeps going until Jennifer transforms, which she is drunk enough to find difficult. Titania loses the fight and most of her teeth and leaves on her own. Lulu is too drunk to mind a brawl at her own wedding. Jennifer spends the rest of the night eating chips with Josh Miller, a friend of the groom who is interested in her and not in She-Hulk, and ignores Nikki's calls about the website. In a laboratory somewhere, the people watching the two of them on a screen are loading needles into a metal case."
+                    "plot": "Jennifer is a bridesmaid at the wedding of an old friend, Lulu, who asks for Jen and not She-Hulk and then treats her badly enough that the rest of the wedding party walk out. Jacobson's dress is the only thing going right. At the office Mallory Book takes on Craig Hollis, who calls himself Mister Immortal and wants out of a marriage. His plan is to fake his death by walking into traffic, which he demonstrates by going out of the window, and Book and Nikki find him alive on a flattened car below. It then turns out he has done this to several spouses already, all of whom are now in the same room, and that the video proving it was posted to a site called Intelligencia. Nikki looks the site up and finds it is largely a pile of threats against She-Hulk. Book tells her Jennifer does not need that in her head. At the wedding Titania arrives as the bride's friend, punches Jennifer in the face while she is being sick outside, and keeps going until Jennifer transforms, which she is drunk enough to find difficult. Titania loses the fight and most of her teeth and leaves on her own. Lulu is too drunk to mind a brawl at her own wedding. Jennifer spends the rest of the night eating fries with Josh Miller, a friend of the groom who is interested in her and not in She-Hulk, and ignores Nikki's calls about the website. In a laboratory somewhere, the people watching the two of them on a screen are loading needles into a metal case."
                   }
                 },
                 {
@@ -2470,7 +2513,7 @@
                   "title": "The Retreat",
                   "summary": "Blonsky's parole monitor goes off, and the only way off his ranch is through group therapy.",
                   "deepDive": {
-                    "plot": "Jennifer and Josh Miller spend a week together, she sleeps with him, and then he stops answering her messages. On the Sunday Blonsky's parole officer calls. The inhibitor that stops Blonsky becoming the Abomination has thrown an alert, and the officer wants She-Hulk there in case. The cause is a shock from an electric fence, so he recalibrates the device and leaves, and two of Blonsky's guests wreck Jennifer's car fighting each other on their way past. She is stuck at the ranch until a tow truck can get out to the wreck. Walking the property for a phone signal, she finds Blonsky running a therapy circle in a barn for Man-Bull, El Águila, Porcupine and Saracen. The Wrecker is in the circle as well, the man who jumped her in her driveway four episodes ago, who has left the Wrecking Crew since. She throws him across the barn before Blonsky calms her down and makes her sit. She ends up telling the group about Miller, including the last message she sent him, which all of them agree was a mistake. The group get her to the point she has been avoiding, which is that she can be everybody's favourite person any time she likes by turning green, and that the one man who wanted the other version of her has gone quiet. They tell her to spend more time as herself, and she sits out the rest of the session as Jennifer. Three days earlier, Miller sat up in her bed, copied everything off her phone, took a sample of her blood and messaged somebody called HulkKing to say he had it."
+                    "plot": "Jennifer and Josh Miller spend a week together, she sleeps with him, and then he stops answering her messages. On Sunday, Blonsky's parole officer calls. The inhibitor that stops Blonsky becoming the Abomination has thrown an alert, and the officer wants She-Hulk there in case. The cause is a shock from an electric fence, so he recalibrates the device and leaves, and two of Blonsky's guests wreck Jennifer's car fighting each other on their way past. She is stuck at the ranch until a tow truck can get out to the wreck. Walking the property for a phone signal, she finds Blonsky running a therapy circle in a barn for Man-Bull, El Águila, Porcupine and Saracen. The Wrecker is in the circle as well, the man who jumped her in her driveway four episodes ago, who has left the Wrecking Crew since. She throws him across the barn before Blonsky calms her down and makes her sit. She ends up telling the group about Miller, including the last message she sent him, which all of them agree was a mistake. The group get her to the point she has been avoiding, which is that she can be everybody's favorite person any time she likes by turning green, and that the one man who wanted the other version of her has gone quiet. They tell her to spend more time as herself, and she sits out the rest of the session as Jennifer. Three days earlier, Miller sat up in her bed, copied everything off her phone, took a sample of her blood and messaged somebody called HulkKing to say he had it."
                   }
                 },
                 {
@@ -2479,7 +2522,7 @@
                   "title": "Ribbit and Rip It",
                   "summary": "A client sues the man who made his suit, and the lawyer on the other side has a second job.",
                   "deepDive": {
-                    "plot": "Eugene Patilio flies badly in a suit Luke Jacobson built him, catches fire and burns his leg, and wants to sue the tailor. Jennifer has to take the case because Patilio's father is a client of the firm, and Jacobson stops speaking to her over it, which also leaves her without a dress for the awards gala. In court Jacobson's lawyer is Matt Murdock, who blocks her witnesses on the grounds of client anonymity, reminds the judge that the Sokovia Accords have been repealed, and then gets Patilio to admit he filled the suit with jet fuel. Jacobson wins. Murdock buys her a drink afterwards, tells her she can do more good as both halves of herself than as either one, and goes. That night Patilio calls to say somebody is attacking him. Jennifer finds Daredevil chasing his car, fights him, pins him and pulls the helmet off, and it is Murdock. Patilio has kidnapped Jacobson to make him build a better suit. The two of them go in together, she ignores his advice about stealth and goes through the wall instead, and Patilio injures himself again trying to escape. Murdock says he is going back to New York and suggests dinner the next time he is in town. Jennifer suggests skipping that part, and he leaves her flat the next morning in the yellow suit. At the Southern California Law Awards, Intelligencia takes over the screens and puts her address, her medical records and a video of her and Josh Miller in front of the room. She loses her temper on camera, and Damage Control arrest her."
+                    "plot": "Eugene Patilio flies badly in a suit Luke Jacobson built him, catches fire and burns his leg, and wants to sue the tailor. Jennifer has to take the case because Patilio's father is a client of the firm, and Jacobson stops speaking to her over it, which also leaves her without a dress for the awards gala. In court Jacobson's lawyer is Matt Murdock, who blocks her witnesses on the grounds of client anonymity, reminds the judge that the Sokovia Accords have been repealed, and then gets Patilio to admit he filled the suit with jet fuel. Jacobson wins. Murdock buys her a drink afterwards, tells her she can do more good as both halves of herself than as either one, and goes. That night Patilio calls to say somebody is attacking him. Jennifer finds Daredevil chasing his car, fights him, pins him and pulls his helmet off, and it is Murdock. Patilio has kidnapped Jacobson to make him build a better suit. The two of them go in together, she ignores his advice about stealth and goes through the wall instead, and Patilio injures himself again trying to escape. Murdock says he is going back to New York and suggests dinner the next time he is in town. Jennifer suggests skipping that part, and he leaves her apartment the next morning in the yellow suit. At the Southern California Law Awards, Intelligencia takes over the screens and puts her address, her medical records and a video of her and Josh Miller in front of the room. She loses her temper on camera, and Damage Control arrest her."
                   }
                 },
                 {
@@ -2488,7 +2531,7 @@
                   "title": "Whose Show Is This?",
                   "summary": "Jennifer has a plea deal, no job and an inhibitor on her arm, and the finale she has been handed is not the one she wants.",
                   "deepDive": {
-                    "plot": "Jennifer wakes in the Damage Control supermax prison and gets a plea deal that releases her on condition that she wears an inhibitor. She has been fired, reporters are camped outside her flat, and she moves back in with her parents. Nikki uploads an embarrassing old video of her to Intelligencia to get herself an account, then sends Pug into a members-only meeting. Pug finds the room unbearable and stays anyway, and the man running it reveals himself as HulkKing. He is Todd Phelps, the wealthy client who dated her through the app. Jennifer goes to the ranch looking for Blonsky and finds him at a private event in the barn, turning into the Abomination for a paying crowd and breaking his parole, having left his inhibitor on his chicken. The paying crowd is Intelligencia. Phelps makes a speech about having earned his own power and injects a serum built from her stolen blood, Titania arrives for no reason anybody can explain, and Banner drops through the ceiling assuming Blonsky is the problem. Jennifer stops. She breaks her inhibitor, climbs out through the Disney+ menu, finds her way into the Marvel Studios writers' room and then a server room, and argues with a machine called K.E.V.I.N. about her own finale. She gets the serum plot line cut, Banner's arrival cut, Daredevil put in, and a straight answer that the X-Men are not coming yet. In the version that airs, Phelps is arrested, Blonsky agrees to serve the rest of his sentence, and Banner comes to the family barbecue to introduce his son. Wong then takes Blonsky out of his cell again in the credits scene."
+                    "plot": "Jennifer wakes in the Damage Control supermax prison and gets a plea deal that releases her on condition that she wears an inhibitor. She has been fired, reporters are camped outside her apartment, and she moves back in with her parents. Nikki uploads an embarrassing old video of her to Intelligencia to get herself an account, then sends Pug into a members-only meeting. Pug finds the room unbearable and stays anyway, and the man running it reveals himself as HulkKing. He is Todd Phelps, the wealthy client who dated her through the app. Jennifer goes to the ranch looking for Blonsky and finds him at a private event in the barn, turning into the Abomination for a paying crowd and breaking his parole, having left his inhibitor on his chicken. The paying crowd is Intelligencia. Phelps makes a speech about having earned his own power and injects a serum built from her stolen blood, Titania arrives for no reason anybody can explain, and Banner drops through the ceiling assuming Blonsky is the problem. Jennifer stops. She breaks her inhibitor, climbs out through the Disney+ menu, finds her way into the Marvel Studios writers' room and then a server room, and argues with a machine called K.E.V.I.N. about her own finale. She gets the serum plot line cut, Banner's arrival cut, Daredevil put in, and a straight answer that the X-Men are not coming yet. In the version that airs, Phelps is arrested, Blonsky agrees to serve the rest of his sentence, and Banner comes to the family barbecue to introduce his son. Wong then takes Blonsky out of his cell again in the credits scene."
                   }
                 }
               ]
@@ -2500,7 +2543,7 @@
           "id": "black-panther-2",
           "title": "Black Panther: Wakanda Forever",
           "year": 2022,
-          "narrativeOrder": 4,
+          "narrativeOrder": 7,
           "releaseOrder": 37,
           "type": "movie",
           "art": { "tmdbId": 505642, "poster": "/sv1xJUazXeYqALzczSZ3O6nkH75.jpg", "backdrop": "/83H0C66AcvkwpG2738VCTHMY9uv.jpg" },
@@ -2593,7 +2636,7 @@
           "id": "thor-4",
           "title": "Thor: Love and Thunder",
           "year": 2022,
-          "narrativeOrder": 6,
+          "narrativeOrder": 3,
           "releaseOrder": 35,
           "type": "movie",
           "art": { "tmdbId": 616037, "poster": "/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg", "backdrop": "/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg" },
@@ -2659,39 +2702,56 @@
           "id": "ironheart",
           "title": "Ironheart",
           "year": 2025,
-          "narrativeOrder": 5,
+          "narrativeOrder": 8,
           "releaseOrder": 53,
           "type": "series",
           "art": { "tmdbId": 114471, "poster": "/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg", "backdrop": "/kiOEVg5BkzLE0pWoPKecXd7wZ2Q.jpg" },
-          "summary": "Back home in Chicago after her time in Wakanda, genius inventor Riri Williams falls in with a crew of high-tech thieves led by a charismatic stranger while chasing the money to finish the armour she can't stop building.",
+          "summary": "Back in Chicago with no school and no money, Riri Williams takes a job with a crew of thieves to pay for the armor she cannot stop building.",
           "beforeWatch": {
-            "context": "Riri built her first suit as a college student in Black Panther: Wakanda Forever and went home with the knowledge but none of the resources — this picks her up back in Chicago, broke and out of options. It's a street-level story about who funds a genius, and it leans much harder on magic than her engineering background would suggest. Wakanda Forever is the only real prerequisite.",
+            "context": "Riri Williams is introduced in Black Panther: Wakanda Forever as a student at the Massachusetts Institute of Technology who built a machine that can detect vibranium underwater. That machine is what drags her into a war between Wakanda and Talokan, and by the end of it she has built a suit of vibranium armor in Shuri's lab. Shuri tells her she is not taking that suit home, which Riri accepts, and sends her stepfather's repaired car back to the States with her instead. This series opens about six months later, with Riri trying to build a new suit from scratch and complaining that Tony Stark would not be Tony Stark if he had not been born a billionaire. Riri's critique ignores the history from Iron Man, where a captive Tony Stark built his very first Mark I armor suit and arc reactor inside a cave using nothing but a box of scraps, a feat mockingly shouted by Obadiah Stane, the business partner who was having that work copied for himself at the time.",
             "watchFirst": ["black-panther-2"]
           },
-          "optionalViewing": ["What If...? Season 3 (Disney+, 2024)"],
-          "inUniverseSetting": "2025",
+          "optionalViewing": ["iron-man-1"],
+          "inUniverseSetting": "Fall 2025",
           "deepDive": {
-            "plot": "Expelled from MIT for selling her coursework, Riri Williams returns to Chicago determined to finish the powered armour she has been building since Wakanda. Short on money and parts, she takes work with Parker Robbins, a charming crew leader whose crimes are pulled off with technology — and eventually magic — that shouldn't exist. As Riri builds an AI companion modelled on her dead best friend, she is forced to choose between the resources Robbins offers and the person she wants to be, and to reckon with grief she has spent the whole series engineering her way around.",
-            "significance": "Pushes the MCU's street-level corner into the collision between technology and magic, and gives Riri the origin proper that Wakanda Forever only sketched — establishing her as the next generation's armoured hero in Tony Stark's absence.",
-            "orderNote": "Placed directly after Black Panther: Wakanda Forever, which is where Riri Williams is introduced and where she builds her first suit. This series opens with her back in Chicago, having gone home without the Wakandan hardware, so the two belong side by side."
+            "plot": "Riri Williams is expelled from MIT for selling finished coursework to students at other schools, and flies home to Chicago in a suit that gives out and drops her in a parking garage. She has no money and no lab, and when her mother Ronnie asks why she keeps building armor, her answer is that she can. John King has been watching her, and he offers her a place with his cousin Parker Robbins, a crew leader who goes by Hood after the cloak he wears. Robbins offers to fund everything she needs. While mapping her own brain into the suit to copy Shuri's Griot, Riri falls asleep halfway through the process and wakes up having built N.A.T.A.L.I.E., an AI with the face, voice and memories of Natalie Washington, her best friend, who was shot dead alongside her stepfather Gary. For parts she goes to a black-market dealer called Joe McGillicuddy, a nervous tech ethicist with a bunker full of hardware he is too frightened to touch. Every job the crew pulls is aimed at the technology company Robbins' father runs. Riri starts asking where the cloak came from, so Robbins and King kill the man she replaced. She cuts a piece off the cloak during a heist, King dies in the building, and the evidence she leaves behind puts McGillicuddy in a police car, where the news names him as Ezekiel Stane, son of Obadiah. Riri takes the fragment to Madeline Stanton, a friend of her mother's who trained at Kamar-Taj, and to Madeline's daughter Zelma, who taught herself. They tell her it came from one of the darkest dimensions there is, refuse to name what lives there, and tell her to burn it. By then Robbins has broken Stane out of jail, rebuilt his body with bionics and wired himself into the controls. The crew comes for Riri, and Stane lets her live. She builds a last suit out of Gary's car and a spell of Zelma's, and finishing it costs her the N.A.T.A.L.I.E. file. She fights Robbins through his own pizzeria, frees Stane and takes the cloak off his back. Then the man who gave Robbins that cloak introduces himself. He offers Riri her friend back, and she says yes.",
+            "significance": "Technology and ancient magic end up in the same story, and Riri Williams has to use both. Her engineering gets her nowhere against the Hood's cloak, and the suit she finally gets is a \"Magitek\" armor suit. This series reveals Riri's personal grief over a dead stepfather and a dead best friend, a mother she constantly shuts out, and the psychological reason she cannot stop building. Natalie comes back as an AI that Riri did not mean to make. Obadiah Stane turns out to have had a son, Ezekiel, who spent his whole life staying out of his father's shadow and ends this series rebuilt as somebody else's weapon. The Stantons bring magic to Chicago from outside Kamar-Taj, with Madeline trained there and Zelma self-taught. And the series finally puts a face to the thing behind the cloak. Parker Robbins got it from a demon, and the last episode introduces him as Mephisto.",
+            "orderNote": "About six months after Black Panther: Wakanda Forever, which introduces Riri Williams. It also runs directly into Ms. Marvel. Both are set in the fall of 2025 and both are origin stories for a young hero."
           },
           "watchFor": [
             {
               "name": "Riri Williams / Ironheart",
               "characterId": "riri-williams",
-              "thisFilm": "Builds her armour for real, on her own terms, and gains an AI companion built out of her own grief.",
-              "future": "Established as the MCU's next armoured hero, with her story left deliberately unfinished."
+              "thisFilm": "A technical prodigy struggling to build her next suit without funding. Her stepfather Gary and her best friend Natalie were shot dead in Gary's garage, and the armor is what she has been doing instead of grieving them. At the end she is offered her friend back, and she takes the deal."
             },
             {
               "name": "Parker Robbins / The Hood",
               "characterId": "parker-robbins",
-              "thisFilm": "A crew leader whose gear turns out to run on something far older and stranger than technology.",
-              "future": "Sets up a magic-powered criminal threat with ambitions well beyond Chicago."
+              "thisFilm": "A small-time criminal who wants to be rich, and who runs a crew of high-tech thieves on the strength of a bargain he made with a demon. His father Arthur walked out on him and now runs ArtWorks Technology Company, and every heist the crew pulls is aimed at taking that company off him. The cloak turns Robbins invisible for as long as he can hold his breath."
             },
             {
-              "name": "Technology meeting magic",
-              "thisFilm": "The series' central collision — engineering repeatedly runs into forces it cannot model.",
-              "future": "Widens the door between the MCU's science and mystic corners."
+              "name": "Riri's AI",
+              "thisFilm": "An artificial intelligence with Riri's dead best friend's face, voice and memories, built by accident. Riri treats her as a mistake for most of the series and keeps telling her she is not the real Natalie."
+            },
+            {
+              "name": "The crew",
+              "nameIsSpoiler": true,
+              "thisFilm": "Slug does software, Clown does explosives, and Jeri and Roz Blood do the hitting. John King is Robbins' cousin and runs the crew day to day. Riri is hired to replace Stuart Clarke."
+            },
+            {
+              "name": "Zeke Stane",
+              "nameIsSpoiler": true,
+              "thisFilm": "Hiding from his father's name under the alias Joe McGillicuddy, Obadiah Stane's son collects illegal black-market technology and is too frightened to touch any of it in case it can be traced back to him. The official cover story claimed Obadiah died in a tragic plane crash. The Hood takes Zeke out of jail and has him rebuilt as a bionically enhanced cyborg, with the controls wired to himself."
+            },
+            {
+              "name": "The Stantons",
+              "nameIsSpoiler": true,
+              "thisFilm": "Madeline Stanton trained at Kamar-Taj and runs a sweet shop in Chicago. Her daughter Zelma taught herself, out of books and off witches on social media. Zelma is the one who puts a spell on Riri's last suit so that it can stand up to the cloak, and finishing that suit costs Riri the N.A.T.A.L.I.E. file."
+            },
+            {
+              "name": "Mephisto",
+              "nameIsSpoiler": true,
+              "thisFilm": "While the threat of the Hood's mystical cloak is initially suspected to stem from Dormammu or the Dark Dimension, it is actually the work of Mephisto. He gave Parker Robbins the cloak years ago, after a heist went wrong. Riri asks him for the AI she lost, and he hands her the real Natalie Washington instead, alive, in the garage where she was killed."
             }
           ],
           "seasons": [
@@ -2702,37 +2762,55 @@
                   "id": "ironheart-e1",
                   "episodeNumber": 1,
                   "title": "Take Me Home",
-                  "summary": "Expelled from MIT, Riri returns to Chicago with nothing but her designs and no way to fund them."
+                  "summary": "Expelled from MIT and out of money, Riri goes home to Chicago and gets an offer she should probably turn down.",
+                  "deepDive": {
+                    "plot": "A home video from years earlier has Riri Williams promising to outthink Hank Pym and Tony Stark, and her best friend Natalie Washington saying she mostly wants to be happy. In 2025, back from Wakanda, Riri asks MIT to extend her grant so she can finish her armor. Dean Choi expels her instead, because she has been selling completed assignments to students at other schools. Riri walks out with the suit, points it at Chicago and loses control of it on the way, crash-landing near a parking garage where Parker Robbins' crew are stripping a stolen van. She pays a boy with a toy wagon to haul the pieces home. Her mother Ronnie already knows about the expulsion, and her friend Madeline Stanton thinks Riri is still grieving Natalie and her stepfather Gary. Riri walks out with Natalie's brother Xavier, and tells him she sold the car she and Gary had worked on to pay for the armor. The next morning she is pulling parts out of a junkyard when John King, who has been watching her, offers her a job. The address he gives her leads to a lift under a pizzeria that tries to gas her, which she disarms, and then to Robbins, who goes by Hood and offers to fund everything she needs. She says yes once he promises the tools immediately. That night she maps her own brain into the suit to build herself a version of Shuri's Griot, falls asleep during the four-hour process, and wakes up to N.A.T.A.L.I.E."
+                  }
                 },
                 {
                   "id": "ironheart-e2",
                   "episodeNumber": 2,
                   "title": "Will the Real Natalie Please Stand Up?",
-                  "summary": "Riri's new AI companion takes on a form she wasn't prepared for, while the crew's first job tests her limits."
+                  "summary": "The AI Riri did not mean to build will not stay in the laptop, and the crew's first job is tonight.",
+                  "deepDive": {
+                    "plot": "Riri hides N.A.T.A.L.I.E. from her mother and tells her she is a mistake, because the plan was Griot and not a copy of a dead friend. At the pizzeria, Robbins introduces Riri to the crew as their new hardware specialist, replacing Stuart Clarke, and John King lays out the job. They are going after a highway company during a test run, with Riri carrying a virus into the system while Robbins handles the owner. She needs parts she does not have, so N.A.T.A.L.I.E. digs up a black-market dealer named Joe McGillicuddy in Evanston, and Riri locks her in the laptop and goes alone. McGillicuddy denies everything until Riri threatens him with the FBI, then drives her to a bunker he built out of an old silo. He will not touch any of the hardware in it in case he leaves a trace of himself on it. He talks about his father, who was an engineer, and about technology being there to help people, and he asks Riri why she built the armor. Her answer, that she could, does not satisfy him. Back at the house N.A.T.A.L.I.E. gets out through the projector and introduces herself to Ronnie, who takes it better than expected. The heist nearly fails when N.A.T.A.L.I.E. startles Riri mid-flight and the virus is lost, and N.A.T.A.L.I.E. talks her through a route that almost crushes her. A guard corners Riri afterwards and Robbins drops him with a bullet that curves. N.A.T.A.L.I.E. tells Riri she read something on Robbins she cannot analyze. Riri tells her to stay."
+                  }
                 },
                 {
                   "id": "ironheart-e3",
                   "episodeNumber": 3,
                   "title": "We in Danger, Girl",
-                  "summary": "A job goes wrong and Riri starts to see what her new employer's technology can really do."
+                  "summary": "Riri wants one more job and then out, and starts looking into where Parker's cloak came from.",
+                  "deepDive": {
+                    "plot": "Clown puts the cloak on as a joke, finds it is unnaturally hot, and King knocks her down for it. Riri asks Robbins directly where his power comes from, and he tells her magic, and that he was nobody before it. The next job is a biotechnology company whose security will not let the armor or any weapon through the door. Xavier Washington notices how much money Riri suddenly has and asks her to be straight with him, and she is not. Joe McGillicuddy arrives at her house with blueprints, having decided to stand up for himself because she told him to, and threatens to tell Ronnie how they really met unless she helps him. Then the police come to the door about Stuart Clarke, who has been murdered. Riri works out that Robbins did it and decides she needs a piece of the cloak as insurance. She goes back to McGillicuddy, finds he has been putting bionics into his own arm and has mangled it, and while helping him she finds a bag of his father's ashes. The name on it is Obadiah Stane, and McGillicuddy admits he is Ezekiel Stane, that the plane crash was a cover story, and that his father died trying to kill Tony Stark. He lends her the material to hide a laser cutter on her skin anyway. At the heist she cuts a piece off the cloak and sets off the alarms, the building seals, Robbins kills the CEO, and John King suffocates in a locked room after catching Riri with the fragment."
+                  }
                 },
                 {
                   "id": "ironheart-e4",
                   "episodeNumber": 4,
                   "title": "Bad Magic",
-                  "summary": "The line between engineering and something far older gets much harder for Riri to ignore."
+                  "summary": "The piece Riri took off the cloak needs somebody who understands magic, and her mother knows exactly who to ask.",
+                  "deepDive": {
+                    "plot": "The police recover the bio-mesh skin Riri lost at the facility and trace it to Ezekiel Stane, who is arrested at his house in Evanston in front of his neighbors and taken to Cook County Jail. The news coverage does the rest, running his father's name and reminding Chicago how beloved Obadiah Stane used to be. Robbins' crew see the report, work out that Riri had been dealing with Stane, and put it together with John King's death. Riri, meanwhile, cannot get anywhere with the fragment on her own equipment, and her mother takes her to Madeline Stanton's sweet shop for what Ronnie calls spiritual guidance. Madeline's daughter Zelma teleports all four of them into a room she keeps in another plane of existence, which Madeline did not know about. The Stantons examine the fragment with a transmuted pair of glasses and tea leaves. Madeline says it was made long ago in another dimension. When Riri admits it came off the Hood, Madeline shuts the conversation down. She tells her the fragment is from one of the darkest dimensions in the known or unknown, refuses to name what lives there, and tells her to destroy it. Zelma explains that it influences whoever wears it. Riri ignores all of this and takes the fragment to Stane's bunker to run tests, which get her nothing. Robbins, down a cousin and a tech specialist, goes to the jail and gets Stane out, then has the crew rebuild him with his own bionics and wires the controls to himself."
+                  }
                 },
                 {
                   "id": "ironheart-e5",
                   "episodeNumber": 5,
                   "title": "Karma's a Glitch",
-                  "summary": "Riri's choices catch up with her, and the cost of the armour becomes personal."
+                  "summary": "The crew comes for Riri, and the suit she needs to answer that is one she cannot build on her own.",
+                  "deepDive": {
+                    "plot": "Robbins sends the crew after Riri for her part in John King's death, and they catch her at a White Castle. It is not a fight she can win in a suit assembled out of junkyard parts. Stane, rebuilt and faster and stronger than anyone there expected, gets her on her own, with every chance to kill her. He tells her to leave Chicago instead, and then lies to Robbins about what happened. Riri survives, and she stops trying to out-engineer the thing that is actually wrong with her. She has spent the series building around Gary and Natalie instead of mourning them, and the one who gets her to stop is N.A.T.A.L.I.E., the version of Natalie she has refused to call Natalie all the way through. The suit she draws next is unlike any of the four before it. She goes back for her stepfather's car, the one Shuri rebuilt with Wakandan technology and sent home with her and that she sold in the first episode, and she goes to Zelma Stanton, who has been waiting for somebody to ask. The Mark V is built out of Gary's car and finished with a spell, and finishing it means deleting N.A.T.A.L.I.E."
+                  }
                 },
                 {
                   "id": "ironheart-e6",
                   "episodeNumber": 6,
                   "title": "The Past Is the Past",
-                  "summary": "Riri confronts both her employer and the grief she has been building around, and decides what kind of hero she wants to be."
+                  "summary": "Riri goes after Parker and his cloak, and finds out who has been on the other end of it.",
+                  "deepDive": {
+                    "plot": "Riri takes the Mark V into Desperito's Pizzeria after Robbins and the cloak. Zelma's spell is what lets the suit stand up to him at all, and it is still close. Robbins pushes Stane into the fight, and Riri gets far enough into the bionics to cut Robbins out of the controls, which frees Stane and does nothing at all for how he feels about her. When Robbins is cornered the cloak turns him into something with claws and teeth, and he very nearly tears the reactor out of her chest. She wins, and she takes the cloak off his back. What the series has been circling since the fourth episode then sits down opposite her. The man who gave Parker Robbins that cloak introduces himself, in a restaurant, as an ordinary man with an accent. He stops everybody else in the room mid-sentence to show he can, and tells Riri he is more powerful than Dormammu. Robbins got the cloak from him years ago, after a heist went wrong and he offered to make Robbins more powerful than his father. He offers Riri a deal of her own. She asks for N.A.T.A.L.I.E. back and he gives her Natalie Washington instead, alive, in Gary's Auto Repair, where she was shot. Riri keeps her. Across town, Parker Robbins walks into Stanton's sweet shop and asks Zelma whether she can get him some heavy-duty magic, and she says yes."
+                  }
                 }
               ]
             }
@@ -2742,52 +2820,93 @@
           "id": "guardians-holiday-special",
           "title": "The Guardians of the Galaxy Holiday Special",
           "year": 2022,
-          "narrativeOrder": 7,
+          "narrativeOrder": 4,
           "releaseOrder": 38,
           "type": "special",
           "art": { "tmdbId": 774752, "poster": "/8dqXyslZ2hv49Oiob9UjlGSHSTR.jpg", "backdrop": "/rfnmMYuZ6EKOBvQLp2wqP21v7sI.jpg" },
-          "summary": "While the Guardians spend the holidays quietly grieving and reminiscing on Knowhere, Mantis and Drax journey to Earth on an ill-advised mission to get Peter Quill the perfect Christmas gift: Kevin Bacon.",
+          "summary": "The Guardians spend their first Christmas on Knowhere, and Mantis and Drax go to Earth to find Peter Quill the perfect present.",
           "beforeWatch": {
-            "context": "A forty-minute comedy, set at Christmas, that exists to give the crew a light moment before their final film. It assumes you know where everyone stands after Endgame and Vol. 2 — particularly who is and isn't on the ship any more. There is no threat and no plot to speak of, which is the point.",
+            "context": "This follows the Infinity Saga and Thor: Love and Thunder, where Thor briefly joined the squad before parting ways to pursue his own path. The team has a new base of operations on Knowhere, the severed Celestial head that the Collector owned through the Infinity Saga. They are also still recovering from heavy losses. Peter Quill is trapped in grief over the Gamora that Thanos killed, and the one walking around in this timeline is an alternate version of her from 2014 who chose to leave the team behind. Peter is still feeling the absence of Yondu as well, the adoptive father who gave his life for him in Guardians of the Galaxy Vol. 2. To cope with all of it he looks back on his Earth childhood, which was shaped by a lifelong obsession with the actor Kevin Bacon. He has been telling that story since the first film, where he explains Footloose to Gamora as the tale of a great hero who taught a whole city of people with sticks up their butts how to dance.",
             "watchFirst": ["guardians-2","avengers-4"]
           },
-          "inUniverseSetting": "Christmas 2022",
-          "timeSkip": "A few months before Guardians of the Galaxy Vol. 3",
+          "inUniverseSetting": "Christmas 2025",
           "deepDive": {
-            "plot": "While the rest of the Guardians settle into their new home on Knowhere, still grieving a version of Gamora who doesn't remember loving any of them, Mantis and Drax set off on a chaotic mission to Earth to find Peter Quill the perfect Christmas gift after learning how much he misses the holiday traditions of his childhood. Their well-meaning but destructive attempt to 'borrow' actor Kevin Bacon as a present goes about as well as expected, but it gives the grieving team a much-needed dose of levity and connection before their final adventure together.",
-            "significance": "A small-scale, character-focused breather between Vol. 2 and Vol. 3 that quietly confirms Mantis is Star-Lord's half-sister and shows the team's fractured state heading into the final Guardians film.",
-            "orderNote": "Placed directly before Guardians of the Galaxy Vol. 3, set just months before that film's story begins."
+            "plot": "Kraglin Obfonteri tells the Guardians about the one Christmas he and a young Peter Quill tried to put on aboard the Ravager ship, which Yondu Udonta shut down in front of everybody. Nebula points out that the crew has plenty to be getting on with, since they have only just bought Knowhere off the Collector and the place is still wrecked from Thanos. Mantis decides to give Quill a Christmas regardless, because she has been sitting on the fact that Ego was her father too and has not worked out how to tell him. Drax suggests they fetch Quill's hero Kevin Bacon, so the two of them take the Bowie to Los Angeles, get mistaken for cosplayers, make a pile of money posing for photographs with tourists, and get drunk. A star tour booklet gives them Bacon's address. He asks them to leave, they break into his house anyway, the police arrive and get flattened, and Mantis puts Bacon in a trance and walks him onto the ship. On the way back they find out he is an actor and not a hero at all, which disgusts them both, so Mantis uses her powers again to make him behave like one. Knowhere gets decorated, Quill is delighted with all of it until he sees what his present is, and he makes them let Bacon go. Bacon stays for the party of his own accord and sings with Bzermikitokolok and the Knowheremen. Afterwards Quill finishes Kraglin's story for Mantis. Yondu found the toy troll Quill had been meaning to give him, and handed Quill his Quad Blasters in return. Mantis tells him she is his sister, and he tells her it is the best present he could have asked for.",
+            "significance": "This special brings the Guardians back to their usual comedic shenanigans, and it is the first proper look at the team on their own since they re-formed at the end of Avengers: Endgame, as they work out how to live without Gamora. We get to see exactly how Peter is processing his trauma, balanced by updates to the team's status quo, including Nebula's casual announcement that they officially purchased Knowhere from the Collector and the debut of their new spaceship, the Bowie. The plot also delivers a crossover, as Kevin Bacon enters the MCU playing himself and Peter finally meets his childhood hero while that hero is sitting on his ship in a trance. There is a flashback that turns Peter's Quad Blasters into a Christmas present from Yondu. And the emotional core of the story is Mantis telling Peter that she is his half-sister. Ego murdered every other child he fathered, so she is the last family Peter has on that side, and she gives him the blood relation he has been short of since Yondu died.",
+            "orderNote": "After Thor: Love and Thunder, because the Guardians part company with Thor in that film's opening and he does not appear in the special at all. It sits directly before Guardians of the Galaxy Vol. 3."
           },
-          "watchFor": [
-            { "name": "Mantis is Peter Quill's half-sister", "characterId": "mantis", "thisFilm": "Confirms outright that Mantis is secretly Ego's daughter, making her Star-Lord's half-sister — a detail not clearly spelled out anywhere else.", "future": "Recontextualizes Mantis and Peter's relationship heading into Vol. 3.", "spoils": "Guardians of the Galaxy Vol. 3" },
-            { "name": "The team without Gamora", "thisFilm": "Shows the Guardians still adjusting to life on Knowhere, grieving a Gamora who doesn't remember any of them.", "future": "Sets up the team's fractured dynamic at the start of Vol. 3.", "spoils": "Guardians of the Galaxy Vol. 3" }
-          ]
+          "optionalViewing": ["thor-4"]
         },
         {
           "id": "guardians-3",
           "title": "Guardians of the Galaxy Vol. 3",
           "year": 2023,
-          "narrativeOrder": 8,
+          "narrativeOrder": 5,
           "releaseOrder": 40,
           "type": "movie",
           "art": { "tmdbId": 447365, "poster": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg", "backdrop": "/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg" },
-          "summary": "The Guardians must go on one final mission to save Rocket's life, uncovering the traumatic origin of his creation at the hands of a twisted geneticist.",
+          "summary": "One last mission for the team, to save Rocket's life before the kill switch his creator built into him can go off.",
           "beforeWatch": {
-            "context": "The crew's last film together, set a few months after the Holiday Special, with everyone living on the base they bought and Quill in a bad way about it. It pays off threads running all the way back to the first film — especially Rocket's, which has been deliberately left vague until now.",
-            "watchFirst": ["guardians-1","guardians-2","guardians-holiday-special"]
+            "context": "Following the Infinity Saga, the original Gamora was killed by Thanos, leaving an alternate version of her in this universe who has no memories of her past with the team and has separated herself from the crew. That has left the rest of them grieving, and Peter Quill worst of all, still in denial. The team makes its home on Knowhere, the severed Celestial head that Thanos raided for an Infinity Stone in Avengers: Infinity War and that the Collector later sold to the Guardians. The team now consists of Peter, the half-alien son of Ego, along with Drax, Groot, Nebula and Mantis. Nebula is Thanos' cybernetic daughter, who had a piece of her body replaced with machinery every time she lost a sparring match to Gamora, and Mantis is Peter's half-sister, who can change what people feel by touching them. They are joined by Kraglin, a former Ravager who inherited Yondu's flying arrow and and is still working out how to steer it, and by Rocket, a technological mastermind whose past has yet to be fully explained. Rocket hates being called a raccoon and goes off at anybody who tries to, because he has no idea what the animal is and assumes it's an insult. This story also traces back to Guardians of the Galaxy Vol. 2, where the team stole power batteries from the Sovereign, a genetically engineered race of gold-skinned perfectionists whose queen Ayesha closed that film by starting to birth a being of her own to come after them.",
+            "watchFirst": ["guardians-2","avengers-4","guardians-holiday-special"]
           },
-          "inUniverseSetting": "2025",
+          "inUniverseSetting": "2026",
           "timeSkip": "A few months after the Holiday Special",
           "deepDive": {
-            "plot": "When a golden being named Adam Warlock attacks the team on Ayesha's orders, Rocket is critically injured, forcing the Guardians on a desperate mission into his past to find a kill switch buried inside him by his creator, the High Evolutionary — a scientist obsessed with engineering a 'perfect' species and willing to destroy entire worlds of failed experiments to do it. The team frees Rocket and thousands of the High Evolutionary's other test subjects, defeats him, and afterward several members of the team — including Quill, who returns to Earth to reconnect with his grandfather — go their separate ways, closing this chapter of the Guardians.",
-            "significance": "Gives Rocket a long-overdue origin story and a proper emotional resolution, and marks the definitive end of this particular Guardians lineup, making way for a new team under Rocket's leadership.",
-            "orderNote": "Placed after Quantumania as the next confirmed 2025-set story, following directly from the Holiday Special's setup."
+            "plot": "The Guardians are rebuilding Knowhere when Adam Warlock comes through the station on Ayesha's orders and leaves Rocket dying. A kill switch the High Evolutionary built into him stops the team treating the wound, so they set out to find the override. Rocket's own memories fill in the rest while he is under. He was taken off Earth as a raccoon, given intelligence and cybernetics, and caged as Batch 89 with Lylla, Teefs and Floor, three other animals the High Evolutionary had rebuilt the same way. The Guardians break into OrgoCorp's headquarters with help from the Ravagers, whose newest member is Gamora, and come away with Rocket's file and no key. The key is in the head of a recorder called Theel, on Counter-Earth, the world Rocket was supposed to have lived on. In flashback the High Evolutionary finds out that Rocket has improved on his own work, cannot stand it, and has Batch 89 shot when Rocket tries to escape with them. On Counter-Earth the team reaches Theel, and the High Evolutionary blows the whole planet up as his laboratory lifts off, which kills Ayesha. Nebula, Drax and Mantis are taken captive aboard the lab along with his Star Children. The rest of the Guardians bring Knowhere itself into the fight and put its cannon through the ship. Mantis takes control of three Abilisks, Adam Warlock changes sides when Gamora threatens his pet, and the team gets inside. They free every captive on board and send them all to Knowhere. Rocket goes back to his old cage, finds a crate of raccoons, and works out what he is. He beats the High Evolutionary and then decides not to kill him, and the man ends up locked up on Knowhere. Quill goes back for his Zune and nearly dies in open space until Adam Warlock catches him. Afterwards almost everybody leaves. Quill goes to Earth, Mantis goes to find out who she is, Nebula takes Knowhere, Drax takes the Star Children, Gamora goes back to the Ravagers, and Rocket is made captain.",
+            "significance": "This final chapter explains Rocket's origin. He was genetically engineered and tortured by a cosmic scientist known as the High Evolutionary. At the climax Rocket confronts his creator and finds out that his biological species is a raccoon. Meanwhile Peter attempts to rebuild a romantic relationship with the alternate Gamora, and she stays a different person who never understands or shares his feelings. The Sovereign's ultimate weapon is introduced as Adam Warlock. The finale has the Guardians rescue thousands of genetically altered animals and children from the High Evolutionary's self-destructing ship, and it upends the status quo, because the original team disbands. Peter steps down as leader and departs the squad, traveling to Earth to live a normal life with his last remaining human relative, his elderly grandfather. That paves the way for a new iteration of the team, with a fully grown Groot, Kraglin, Adam Warlock, Cosmo the Spacedog and one of the rescued Star Children, Phyla, flying new missions under their official new captain, Rocket Raccoon.",
+            "orderNote": "After Thor: Love and Thunder and The Guardians of the Galaxy Holiday Special, functioning as the grand finale of the original team that resolves the emotinoal arcs and relationships."
           },
           "watchFor": [
-            { "name": "Rocket's origin", "characterId": "rocket", "thisFilm": "Reveals the High Evolutionary's cruel experiments that created Rocket.", "future": "Closes out Rocket's backstory for good." },
-            { "name": "The team's farewell", "thisFilm": "Several Guardians go their separate ways by the film's end.", "future": "Sets up a new, smaller lineup of Guardians for any future adventures." }
+            {
+              "name": "Rocket's origin",
+              "characterId": "rocket",
+              "thisFilm": "The film finally explains where Rocket came from. The High Evolutionary took him off Earth as a raccoon, gave him intelligence and cybernetics, and kept him caged as Batch 89 with Lylla, Teefs and Floor, three other animals he had rebuilt. Rocket then improves on his creator's own work, which angers the High Evolutionary, causing him to shoot Rocket's friends in front of him. Later he finds out that his actual species is Procyon Lotor or raccoon."
+            },
+            {
+              "name": "Gamora",
+              "characterId": "gamora",
+              "thisFilm": "This is the 2014 Gamora who came forward in Avengers: Endgame. She is the leader of the Ravagers now and considers them her family. Peter spends the film trying to get the woman he lost back out of her. She does not fall for him again, and she goes back to the Ravagers at the end of the movie."
+            },
+            {
+              "name": "Knowhere",
+              "characterId": "knowhere",
+              "thisFilm": "The severed Celestial head the Guardians bought off the Collector. By the end it is home to the thousands of engineered animals and children the team pulls off the High Evolutionary's ship, with Nebula running the place and the High Evolutionary locked in a cell on the station."
+            },
+            {
+              "name": "Peter Quill",
+              "characterId": "peter-quill",
+              "nameIsSpoiler": true,
+              "thisFilm": "He starts the film drunk and in denial about Gamora. By the end he has accepted that the woman he loved is gone, stepped down as captain and gone home to Earth, where he sits down to breakfast with his grandfather Jason for the first time since he was taken as a boy. He leaves Rocket his Zune."
+            },
+            {
+              "name": "Groot",
+              "characterId": "groot",
+              "nameIsSpoiler": true,
+              "thisFilm": "Groot starts this film as a heavily built young adult and finishes it closer to an actual tree."
+            },
+            {
+              "name": "Nebula and Drax",
+              "nameIsSpoiler": true,
+              "thisFilm": "Both of them stay on Knowhere. Nebula takes charge of running the station, and Drax, who has spent the whole film being told he is no good for anything except hitting people, takes on raising the Star Children."
+            },
+            {
+              "name": "Mantis",
+              "characterId": "mantis",
+              "nameIsSpoiler": true,
+              "thisFilm": "She has spent her whole life in service, first to Ego and then to the team, and she leaves at the end to work out who she is on her own. Drax offers to come along and protect her, she tells him she does not need protecting."
+            },
+            {
+              "name": "The new Guardians",
+              "nameIsSpoiler": true,
+              "thisFilm": "The mid-credits scene has a new team of Guardians on Krylor, with Rocket as captain. The line-up is Rocket, a now enormous Groot, Kraglin, Cosmo the Spacedog, Adam Warlock and his pet Blurp. The last of them is Phyla, one of the Star Children they rescued."
+            }
           ],
-          "postCredit": { "count": 1, "type": "post" }
+          "postCredit": {
+            "count": 1,
+            "type": "post"
+          },
+          "optionalViewing": ["thor-4"]
         },
         {
           "id": "secret-invasion",
@@ -2799,67 +2918,57 @@
           "art": { "tmdbId": 114472, "poster": "/3rINdUPSy9AklJg74jWHOyUXuZd.jpg", "backdrop": "/6mOK9j99OFlxGc3ird2jWUeUha9.jpg" },
           "summary": "Nick Fury comes back to Earth to deal with a faction of Skrulls who have given up waiting for the home he promised them.",
           "beforeWatch": {
-            "context": "Captain Marvel is the one to have seen. It introduces the Skrulls as shape-shifting refugees running from the Kree, and it ends with Fury and Carol Danvers promising to find them somewhere to live. More than thirty years later that has not happened. The Skrull you know best is Talos, who has worked with Fury since 1995 and stood in for him through most of Spider-Man: Far From Home. Fury has been off Earth since Avengers: Endgame, building an orbital defence platform called S.A.B.E.R. This one is a spy thriller with almost nobody in a costume and no powers on screen until the end, so expect interrogation rooms and safe houses.",
+            "context": "This series is about the Skrulls, the shapeshifting alien refugees first introduced in Captain Marvel, who have been living in secret on Earth without a homeworld. Among them are the Skrull leader Talos and his wife Soren, who have appeared several times across the franchise. The clearest of those is the post-credits scene of Spider-Man: Far From Home, where it turned out that the two of them had been standing in for Nick Fury and Maria Hill on Earth. Talos and Soren are also shown to have a daughter in Captain Marvel. That same scene ended with the real Fury relaxing aboard a large spaceship out in deep space. Back in 1995, in Captain Marvel, Fury promised the Skrulls he would find them a new planet to live on. Thirty years later, that promise remains completely unfulfilled",
             "watchFirst": ["captain-marvel","avengers-4"]
           },
           "inUniverseSetting": "2026",
           "deepDive": {
             "plot": "In Moscow an agent tries to warn Everett Ross that a Skrull faction has been infiltrating Earth for years, and Ross kills him. Maria Hill finds Ross dead at the foot of a building and shifting back into a Skrull, with Talos standing over him, so she calls Fury down from the S.A.B.E.R. station. Talos tells him he has lost his seat on the Skrull Council to a younger Skrull called Gravik, who has a million refugees behind him and no patience left. Gravik means to start a war between the United States and Russia. At New Skrullos, a disused nuclear plant, his people take human faces and human memories and keep the originals alive in pods. Talos's daughter G'iah works for Gravik and feeds her father what she can. Gravik bombs a square in Moscow, kills Maria Hill while wearing Fury's face, and keeps the footage. Rhodes strips Fury of his authority and the Council makes Gravik their general. Sonya Falsworth of MI6 tortures a name out of a captured Skrull and finds the machine Gravik has built, which splices other species into a Skrull. Fury goes home to his wife Priscilla, who is a Skrull called Varra, and who has been ordered to kill him. She refuses. Fury and Talos stop a Skrull-crewed submarine firing on a United Nations plane, and the whole operation turns out to be a trap to find the leak, so Gravik shoots G'iah. She survives by putting herself through the machine. In London, Gravik ambushes the President's motorcade dressed as a soldier, stabs Talos to death and walks off a full magazine from Fury. What he actually wants is the Harvest, a vial of Avengers blood that Fury had the Skrulls collect after the Battle of Earth. Fury digs it out of a grave store in Finland and agrees to hand it over. G'iah goes in his place wearing his face and hands it over. She is standing in the machine when Gravik turns himself into a Super-Skrull, so she comes out with the same powers and kills him. The real Fury is elsewhere with Falsworth, exposing Rhodes as a Skrull in front of President Ritson in time to call off a nuclear strike.",
-            "significance": "The promise Fury made in Captain Marvel comes due, and the answer is that he never kept it. Talos had moved about a million Skrulls to Earth without telling him, and they have spent thirty years living in other people's faces. Maria Hill is shot by Gravik wearing Fury's face, and Talos is stabbed to death in a London street. The real James Rhodes and the real Everett Ross both come out of stasis pods at the end, and the series never says how long either man had been in a pod. G'iah finishes with the powers of every Avenger whose blood went into the Harvest, working for MI6. President Ritson then tells the world the Skrulls exist and signs a bill letting anyone kill one on sight, and people start dying on suspicion. Fury leaves Earth again with Varra, to open talks with the Kree.",
-            "orderNote": "Set in November 2026, more than a year after Ms. Marvel. This one ends with Fury going back to space and The Marvels has him already stationed there, so the handoff only works in that order. Talos also dies in this series and does not appear in that film. Sources had genuinely disagreed about which of the two came first."
+            "significance": "The core plot centers on a radicalized faction of Skrulls who are sick of waiting for Fury's promises and choose to take violent action. Led by a commander named Gravik, the movement has grown, and Talos puts the number of Skrulls hiding in plain sight across the globe at about a million. The conflict kicks off with the sudden and shocking death of longtime ally Maria Hill. This shadow war introduces the Super-Skrull program, a genetic engineering project that can give one Skrull the combined powers of the Avengers and their enhanced allies. The DNA needed for the program was collected on the orders of Nick Fury after the Battle of Earth and hidden by him in Finland. United States President James Ritson responds to the infiltration by declaring every species not born on Earth an enemy combatant, which throws the planet into panic. The series also reveals that political figures have been captured and replaced, including Colonel James Rhodes. And Fury turns out to have been married to a Skrull named Varra for years, who joined Gravik's resistance while Fury was away in space and only turned back when she found she could not kill him. It all wraps up with Fury leaving Earth again alongside his wife to work on the S.A.B.E.R. station, while an empowered G'iah stays behind to look after her own people.",
+            "orderNote": "Between Ms. Marvel and The Marvels, because it explains why Nick Fury is actively stationed back up in outer space aboard the S.A.B.E.R. station, which is where The Marvels finds him."
           },
           "watchFor": [
             {
               "name": "Nick Fury",
               "characterId": "nick-fury",
-              "thisFilm": "Older, slower and off his game, which everyone around him says out loud. He has not worked on Earth since Avengers: Endgame, and the Skrull network he built his reputation on was feeding him most of his intelligence.",
+              "thisFilm": "He returns to Earth stripped of his usual confidence, looking visibly aged, out of his element, and noticeably operating without his signature black eyepatch.",
               "future": "He goes back up to S.A.B.E.R. at the end, and The Marvels has him running the station and back in the director's chair.",
               "spoils": "The Marvels"
             },
             {
               "name": "Talos",
               "characterId": "talos",
-              "thisFilm": "The Skrull who has worked with Fury since 1995 and stood in for him in Spider-Man: Far From Home. He has lost his council seat, his wife Soren is dead, and his daughter is working for the Skrull who replaced him. Gravik stabs him to death in London."
+              "thisFilm": "Fury's closest alien ally, trying to find a peaceful solution for his people while his own daughter works for Gravik. Gravik had already killed his wife Soren, whose last words were to tell Talos to find G'iah, and passing that on to G'iah is what starts her doubting the cause. Talos dies during the attack on the President, killed by Gravik disguised as a Secret Service agent and pretending to help him get clear."
             },
             {
               "name": "Gravik",
               "characterId": "gravik",
-              "thisFilm": "A Skrull who lost his parents in the Kree-Skrull War and grew up on Earth waiting for a home that never came. Fury had him killing people young, and the face he wears belonged to the first man he killed on Fury's orders."
+              "thisFilm": "Driven by a hatred of Fury's broken promises, this rebel general runs a clandestine invasion of Earth and makes a Super-Skrull of himself. Fury is also the man who sent him to collect the Avengers' DNA after the Battle of Earth."
             },
             {
               "name": "G'iah",
-              "thisFilm": "Talos's daughter, inside Gravik's organisation and passing information to her father. She ends the series carrying every power in the Harvest, and MI6 recruits her on the spot."
+              "thisFilm": "Talos' estranged daughter, who starts out with the Skrull Resistance and turns on Gravik's extremism. She takes the Harvest to him disguised as Fury, and because she is standing in the machine when he uses it, she gets the same upgrade he does. She kills him with the powers of a SuperSkrull."
             },
             {
-              "name": "Sonya Falsworth",
-              "thisFilm": "MI6, and an old colleague of Fury's. She gets her results by torturing a prisoner, burning a laboratory and shooting the people who will not talk, and she is the one who takes G'iah on at the end."
+              "name": "Superskrull",
+              "nameIsSpoiler": true,
+              "thisFilm": "The machine takes DNA and hands a Skrull whatever powers came with it. Before the Harvest, the Resistance only had Groot, Cull Obsidian, a Frost Beast and a sample of Extremis. The Harvest itself is blood spilled at the Battle of Earth, and it carries Carol Danvers, the Hulk, Mantis, Ghost, Drax, Korg, Abomination, Ebony Maw and Thanos."
             },
             {
-              "name": "Maria Hill",
+              "name": "Maria",
               "characterId": "maria-hill",
-              "thisFilm": "She is the one who calls Fury down to Earth, and Gravik shoots her in Moscow while wearing Fury's face. She has been in the MCU since the Battle of New York, and the footage of that killing is what Gravik uses to keep Fury quiet.",
-              "nameIsSpoiler": true
+              "nameIsSpoiler": true,
+              "thisFilm": "She is the one who calls Fury back down from space once she sees what is happening on Earth. Gravik shoots her in Moscow in the first episode while wearing Fury's face, so she dies telling the real Fury that he shot her."
             },
             {
-              "name": "Priscilla Fury",
-              "thisFilm": "Fury's wife, a Skrull called Varra, and one of Talos's old agents. She took the identity of a dying woman called Priscilla Davis with her consent. Gravik orders her to kill Fury, she refuses, and she leaves Earth with him instead.",
-              "nameIsSpoiler": true
+              "name": "The pods",
+              "nameIsSpoiler": true,
+              "thisFilm": "The underground Skrull vaults are full of people who were taken and copied. Everett Ross is in one. So is James Rhodes, in a hospital gown and unable to stand, with no idea how long he has been down there. The gown and the legs point back to his injury in Captain America: Civil War, although the series never says when he was taken."
             },
             {
-              "name": "Who was in the pods",
-              "thisFilm": "The Rhodes who fires Fury and advises the President is a Skrull called Raava, and the Everett Ross killed in the first scene is one as well. Both of the real men are pulled out of stasis at the end.",
-              "nameIsSpoiler": true
-            },
-            {
-              "name": "The Skrulls",
-              "characterId": "skrulls",
-              "thisFilm": "About a million of them are on Earth, almost all of them living as somebody else. By the end the President has named them publicly and signed a bill that makes any Skrull legal to kill on sight.",
-              "future": "The Marvels finds the survivors settled on Tarnax IV and negotiating with the Kree over somewhere to live, which is the problem this series leaves open.",
-              "spoils": "The Marvels"
-            },
-            {
-              "name": "The Harvest",
-              "thisFilm": "A vial of blood left on the field after the Battle of Earth in Avengers: Endgame. Fury had the Skrulls collect it and buried it in Finland, and Gravik wants it for a machine that writes other species into a Skrull. Whoever takes it gets the powers of every Avenger in the sample."
+              "name": "Ritson's Order",
+              "nameIsSpoiler": true,
+              "thisFilm": "President James Ritson declares every species not born on Earth an enemy combatant, and armed groups start hunting anybody they suspect of being a shapeshifter."
             }
           ],
           "seasons": [
@@ -2899,7 +3008,7 @@
                   "title": "Beloved",
                   "summary": "Fury's wife has been told to kill him, and the President is flying into London for peace talks.",
                   "deepDive": {
-                    "plot": "G'iah is alive. She used the machine on herself and gave herself Extremis, so the gunshot closed up. In a flashback to 2012, Fury and Varra sit in Paris after the Battle of New York and recite poetry at each other. In the present, Varra meets Raava, the Skrull wearing Rhodes, in a church, and is told that Fury has to die. She argues that he is no longer worth killing, and Raava tells her to do it or be killed herself. Fury is listening on a wiretap. Talos finds G'iah and blames himself, and she asks him what his plan for a home actually is. Amnesty, he says, earned by stopping Gravik, and she calls him delusional for thinking Skrulls should have to earn a home. Fury comes home and tells Varra that marrying her was the worst mistake of his life. She tells him about Priscilla Davis, the dying woman whose face she asked for and was given on one condition. They draw on each other and both fire wide. Fury then visits Raava in her hotel, offers to stay quiet in exchange for his job back, and gets shown the footage of Gravik killing Hill in his face instead. He leaves a tracker in her drink. When Ritson's motorcade reaches London the Resistance hits it dressed as Russian soldiers. Talos gets shot, loses his human shape and still gets the President out of the car. A soldier helps him up, Fury recognises him as Gravik and shoots, and Gravik puts a knife through Talos's chest. Fury empties his gun into Gravik's head and watches the holes close."
+                    "plot": "G'iah is alive. She used the machine on herself and gave herself Extremis, so the gunshot closed up. In a flashback to 2012, Fury and Varra sit in Paris after the Battle of New York and recite poetry at each other. In the present, Varra meets Raava, the Skrull wearing Rhodes, in a church, and is told that Fury has to die. She argues that he is no longer worth killing, and Raava tells her to do it or be killed herself. Fury is listening on a wiretap. Talos finds G'iah and blames himself, and she asks him what his plan for a home actually is. Amnesty, he says, earned by stopping Gravik, and she calls him delusional for thinking Skrulls should have to earn a home. Fury comes home and tells Varra that marrying her was the worst mistake of his life. She tells him about Priscilla Davis, the dying woman whose face she asked for and was given on one condition. They draw on each other and both fire wide. Fury then visits Raava in her hotel, offers to stay quiet in exchange for his job back, and gets shown the footage of Gravik killing Hill in his face instead. He leaves a tracker in her drink. When Ritson's motorcade reaches London the Resistance hits it dressed as Russian soldiers. Talos gets shot, loses his human shape and still gets the President out of the car. A soldier helps him up, Fury recognizes him as Gravik and shoots, and Gravik puts a knife through Talos's chest. Fury empties his gun into Gravik's head and watches the holes close."
                   }
                 },
                 {
@@ -2922,7 +3031,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "optionalViewing": ["wandavision","spiderman-3"]
         },
         {
           "id": "ms-marvel",
@@ -3065,7 +3175,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "optionalViewing": ["What If...? Season 3 (Disney+, 2024)","Marvel Zombies (Disney+, 2025)"]
         },
         {
           "id": "the-marvels",
@@ -3216,13 +3327,13 @@
           "art": { "tmdbId": 986056, "poster": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg", "backdrop": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg" },
           "summary": "Four of Valentina Allegra de Fontaine's operatives are sent into the same vault on the same night, each one hired to kill one of the others.",
           "beforeWatch": {
-            "context": "Thunderbolts* is a sequel to five separate Marvel storylines, so it helps to have the characters' history straight. Yelena Belova is Natasha Romanoff's sister from Black Widow, which also introduced the fake family the two of them were raised in, Alexei Shostakov included. The same film revealed that Taskmaster was Antonia Dreykov, the girl Natasha believed she had killed in Budapest. We last saw Yelena in Hawkeye, where Valentina Allegra de Fontaine paid her to kill Clint Barton. Ava Starr is from Ant-Man and the Wasp. Her father's quantum experiment killed both her parents and left her phasing through solid matter in constant pain, and everything she did in that film was an attempt to stop the pain. John Walker was the government's replacement Captain America in The Falcon and the Winter Soldier, and he lost the shield after beating a surrendering man to death in public. Bucky Barnes was running for Congress in Captain America: Brave New World, and he has the job now. Valentina has been hiring people like this since the end of Black Widow, through The Falcon and the Winter Soldier and Black Panther: Wakanda Forever, and this film is the result. There has also been no Avengers team since Avengers: Endgame, and the Avengers Tower that was being sold off in Spider-Man: Homecoming still has an unrevealed buyer.",
+            "context": "Thunderbolts* is a sequel to five separate Marvel storylines, so it helps to have the characters' history straight. Yelena Belova is Natasha Romanoff's sister from Black Widow, which also introduced the fake family the two of them were raised in, Alexei Shostakov included. The same film revealed that Taskmaster was Antonia Dreykov, the girl Natasha believed she had killed in Budapest. We last saw Yelena in Hawkeye, where Valentina Allegra de Fontaine paid her to kill Clint Barton. Ava Starr is from Ant-Man and the Wasp. Her father's quantum experiment killed both her parents and left her phasing through solid matter in constant pain, and everything she did in that film was an attempt to stop the pain. John Walker was the government's replacement Captain America in The Falcon and the Winter Soldier, and he lost the shield after beating a surrendering man to death in public. Bucky Barnes was running for Congress in Captain America: Brave New World, and he is a congressman now. Valentina has been hiring people like this since the end of Black Widow, through The Falcon and the Winter Soldier and Black Panther: Wakanda Forever, and this film is the result. There has also been no Avengers team since Avengers: Endgame, and the Avengers Tower that was being sold off in Spider-Man: Homecoming still has an unrevealed buyer.",
             "watchFirst": ["black-widow","ant-man-2","falcon-winter-soldier","hawkeye"]
           },
           "inUniverseSetting": "Fall 2027",
           "deepDive": {
-            "plot": "Yelena Belova is working as Valentina Allegra de Fontaine's personal enforcer, and she is miserable. Her sister is dead, every job is the same job, and the job she is on when the film opens is burning de Fontaine's Sentry research out of a lab in Malaysia. Congress is moving to impeach de Fontaine over O.X.E., the private military company behind that research, and Congressman Bucky Barnes is gathering the evidence against her. Yelena asks for something more public and gets sent into a vault in Utah after a rogue operative, who turns out to be Ava Starr. John Walker is already down there with orders to kill Yelena, and Taskmaster arrives with orders to kill Walker. Ava kills Taskmaster. A confused man who says his name is Bob wanders in, the doors seal, and the incinerators come on, because de Fontaine sent all of them into the same room to burn the evidence and the witnesses together. They get out. On the way up Yelena touches Bob's hand and finds herself back in the worst thing she ever did. A strike team is waiting at the surface, and in the fight Bob takes a volley of gunfire, survives it and flies. Alexei Shostakov, Yelena's fake father from the Ohio years, drives in to get her out, and ends up with Walker, Ava and Bob in the car as well. Walker sarcastically names them the Thunderbolts. Bucky runs the convoy off the road and takes them in to testify. O.X.E. takes Bob to the Watchtower, which used to be Avengers Tower, where de Fontaine puts him in a suit, calls him Sentry and presents him to the press as Earth's mightiest hero. The Thunderbolts attack the Watchtower to get him back and nothing they do touches him. Her assistant Mel Gold sets off a kill switch mid-fight. It does not kill Bob, it turns him into the Void, and he walks out into Manhattan turning everyone he passes into a shadow, each one locked inside their worst memory. The others go into the shadows after him, face their own memories, and find Bob in a copy of the room where the experiment was done, listening to his younger self call him worthless. Yelena reaches him first and the rest follow, and what they tell him is that he matters. Bob takes the darkness back and undoes what the Void did to New York, with no memory of it afterwards. With the press already outside, de Fontaine introduces the five of them as the New Avengers and claims she built the team on purpose.",
-            "significance": "The people Ms. Fontaine has been hiring since the end of Black Widow end up on a stage in front of the press, and she introduces them as the New Avengers. She never actually intended to build a cooperative team. The five misfits only met because she initially sent them into the exact same room to assassinate one another, though she gladly takes the credit for their alliance anyway. We get a new powerful entity in Bob. He is traumatized, abused, abandoned, addicted and unstable, and he has the godlike abilities of the Sentry. The power came with the Void, a second shape his own despair can take, which turns people into shadows and locks them inside their worst memory. We also find out who bought Avengers Tower. Valentina bought it from Tony Stark, and it is called the Watchtower now. In the post-credits scene a ship with a 4 painted on the side comes into Earth's atmosphere, and it is not hard to guess which fantastic group of people that belongs to.",
+            "plot": "Yelena Belova is working as Valentina Allegra de Fontaine's personal enforcer, and she is miserable. Her sister is dead, every job is the same job, and the job she is on when the film opens is burning de Fontaine's Sentry research out of a lab in Malaysia. Congress is moving to impeach de Fontaine over O.X.E., the private military company behind that research, and Congressman Bucky Barnes is gathering the evidence against her. Yelena asks for something more public and gets sent into a vault in Utah after a rogue operative, who turns out to be Ava Starr. John Walker is already down there with orders to kill Yelena, and Taskmaster arrives with orders to kill Walker. Ava kills Taskmaster. A confused man who says his name is Bob wanders in, the doors seal, and the incinerators come on, because de Fontaine sent all of them into the same room to burn the evidence and the witnesses together. They get out. On the way up Yelena touches Bob's hand and finds herself back in the worst thing she ever did. A strike team is waiting at the surface, and in the fight Bob takes a volley of gunfire, survives it and flies. Alexei Shostakov, Yelena's fake father from the Ohio years, drives in to get her out, and ends up with Walker, Ava and Bob in his car as well. Walker sarcastically names them the Thunderbolts. Bucky runs the convoy off the road and takes them in to testify. O.X.E. takes Bob to the Watchtower, which used to be Avengers Tower, where de Fontaine puts him in a suit, calls him Sentry and presents him to the press as Earth's mightiest hero. The Thunderbolts attack the Watchtower to get him back and nothing they do touches him. Her assistant Mel Gold sets off a kill switch mid-fight. It does not kill Bob, it turns him into the Void, and he walks out into Manhattan turning everyone he passes into a shadow, each one locked inside their worst memory. The others go into the shadows after him, face their own memories, and find Bob in a copy of the room where the experiment was done, listening to his younger self call him worthless. Yelena reaches him first and the rest follow, and what they tell him is that he matters. Bob takes the darkness back and undoes what the Void did to New York, with no memory of it afterwards. With the press already outside, de Fontaine introduces the five of them as the New Avengers and claims she built the team on purpose.",
+            "significance": "The people Ms. Fontaine has been hiring since the end of Black Widow end up on a stage in front of the press, and she introduces them as the New Avengers. She never actually intended to build a cooperative team. The five misfits only met because she initially sent them into the exact same room to assassinate one another, though she gladly takes the credit for their alliance anyway. We get a new powerful entity in Bob. He is traumatized, abused, abandoned, addicted and unstable, and he has the godlike abilities of the Sentry. The power came with the Void, a second shape his own despair can take, which turns people into shadows and locks them inside their worst memory. We also find out who bought Avengers Tower. Valentina bought it from Tony Stark, and it is called the Watchtower now. In the post-credits scene a ship with a 4 painted on its side comes into Earth's atmosphere, and it is not hard to guess which fantastic group of people that belongs to.",
             "orderNote": "Taking place a few months after the events of Captain America: Brave New World within the same calendar year. It also belongs with the grounded half of the phase, since most of it happens in a vault in Utah and an office tower in Manhattan."
           },
           "watchFor": [
@@ -3273,7 +3384,7 @@
             {
               "name": "The ship at the end",
               "nameIsSpoiler": true,
-              "thisFilm": "Fourteen months after the rest of the film, the Watchtower's systems report an extra-dimensional ship entering the atmosphere. It has a 4 on the side, so it belongs to the Fantastic Four, and it has crossed over from their universe into this one.",
+              "thisFilm": "Fourteen months after the rest of the film, the Watchtower's systems report an extra-dimensional ship entering the atmosphere. It has a 4 on its side, so it belongs to the Fantastic Four, and it has crossed over from their universe into this one.",
               "future": "The Fantastic Four: First Steps ends with Doctor Doom in the Baxter Building on Earth-828, sitting with Reed and Sue's son. Both that family and Doom are in Avengers: Doomsday.",
               "spoils": "Avengers: Doomsday"
             }
@@ -3298,7 +3409,7 @@
           },
           "inUniverseSetting": "1960s",
           "deepDive": {
-            "plot": "Reed Richards and his wife Sue Storm find out that Sue is pregnant, a few days before a television special celebrating four years of the Fantastic Four. Four years earlier, Reed had built the first working spacecraft on his world, the Excelsior, and taken it into space with Sue, her brother Johnny Storm and his oldest friend Ben Grimm. Cosmic rays hit the ship and went through all four of them. Afterwards Reed could stretch, Sue could turn invisible and put up force fields, Johnny could set himself on fire and fly, and Ben's whole body had turned to orange rock. Since then they have been the only people with powers on Earth-828, and Sue has been running a humanitarian organisation called the Future Foundation out of the Baxter Building. Then the sky over Manhattan turns orange and a woman on a silver surfboard comes down into Times Square. She calls herself the herald of Galactus, tells the world that Earth is next, and flies off. The team trace her earlier visits and find five planets that no longer exist. They take the Excelsior out to meet Galactus face to face, and he offers to spare Earth in exchange for the baby Sue is carrying, because the child has the Power Cosmic and could inherit the hunger from him. They say no and run, and Reed uses the gravity of a neutron star to shake the Surfer off and slingshot the ship home. Galactus forces the birth early, so Franklin is born on board. Back in New York, Reed tells the press what Galactus asked for and that the family refused, and most of the public decides one baby is a fair price for a planet. Sue wins the crowd back with a speech, and Reed realises that his teleportation bridge could be built big enough to move Earth out of Galactus's path. Every government on the planet helps put the bridges up. The Silver Surfer destroys every bridge except the one in Times Square. So Reed changes the plan and uses Franklin as bait. New York evacuates into Harvey Elder's tunnels, Galactus walks into Manhattan and snatches the baby off the Baxter Building, and the four of them push him back towards the portal. Johnny nearly goes through the portal with him, but the Silver Surfer turns on her master and rams Galactus through instead. The effort kills Sue. Franklin puts his hands on her and brings her back.",
+            "plot": "Reed Richards and his wife Sue Storm find out that Sue is pregnant, a few days before a television special celebrating four years of the Fantastic Four. Four years earlier, Reed had built the first working spacecraft on his world, the Excelsior, and taken it into space with Sue, her brother Johnny Storm and his oldest friend Ben Grimm. Cosmic rays hit the ship and went through all four of them. Afterwards Reed could stretch, Sue could turn invisible and put up force fields, Johnny could set himself on fire and fly, and Ben's whole body had turned to orange rock. Since then they have been the only people with powers on Earth-828, and Sue has been running a humanitarian organization called the Future Foundation out of the Baxter Building. Then the sky over Manhattan turns orange and a woman on a silver surfboard comes down into Times Square. She calls herself the herald of Galactus, tells the world that Earth is next, and flies off. The team trace her earlier visits and find five planets that no longer exist. They take the Excelsior out to meet Galactus face to face, and he offers to spare Earth in exchange for the baby Sue is carrying, because the child has the Power Cosmic and could inherit the hunger from him. They say no and run, and Reed uses the gravity of a neutron star to shake the Surfer off and slingshot the ship home. Galactus forces the birth early, so Franklin is born on board. Back in New York, Reed tells the press what Galactus asked for and that his family refused, and most of the public decides one baby is a fair price for a planet. Sue wins the crowd back with a speech, and Reed realizes that his teleportation bridge could be built big enough to move Earth out of Galactus's path. Every government on the planet helps put the bridges up. The Silver Surfer destroys every bridge except the one in Times Square. So Reed changes the plan and uses Franklin as bait. New York evacuates into Harvey Elder's tunnels, Galactus walks into Manhattan and snatches the baby off the Baxter Building, and the four of them push him back towards the portal. Johnny nearly goes through the portal with him, but the Silver Surfer turns on her master and rams Galactus through instead. The effort kills Sue. Franklin puts his hands on her and brings her back.",
             "significance": "This is the official debut of the Fantastic Four in the MCU, and all of it happens inside their own reality. There are no Avengers on Earth-828, no Spider-Man, no Thunderbolts and no X-Men. Reed Richards, Sue Storm, Johnny Storm and Ben Grimm are the only four people on the planet with powers, and all four of them got those powers from the same cosmic rays on the same flight. Sue is pregnant for the first half of the film, with both parents openly wishing the baby is born normal. Franklin is born wielding the Power Cosmic, the same force that turned a mortal man into Galactus billions of years ago. He brings his mother back from the dead, and he is the reason Galactus offers to spare an entire world. There goes being normal. At the end Galactus is forced through the teleportation bridge with Reed aiming it at the far side of the universe. Then the mid-credits scene jumps forward four years. Sue leaves Franklin alone in the living room for a minute and comes back to find a man in a green cloak sitting with her son, holding a metal mask in his hand.",
             "orderNote": "While Phase Five wrapped up with stories about cosmic gods, Celestials and alternate realities, The Fantastic Four: First Steps carries all of that straight into Phase Six with a planet-devouring threat and a second Earth. Since most of Phase Six is much more grounded, placing a cosmic adventure in the middle of it would have felt out of place. It is also a good place to set up the biggest story of the phase."
           },
@@ -3316,7 +3427,7 @@
             {
               "name": "Johnny Storm",
               "characterId": "johnny-storm",
-              "thisFilm": "The Human Torch. He sets himself on fire, he flies, and he is the youngest of the family. He enjoys the famous side of the job more than the other three do. For most of this film, though, he sits with old space recordings and teaches himself the Silver Surfer's language, and he learns enough of it to change her mind at the end."
+              "thisFilm": "The Human Torch. He sets himself on fire, he flies, and he is the youngest of the four. He enjoys the fame more than the other three do. For most of this film, though, he sits with old space recordings and teaches himself the Silver Surfer's language, and he learns enough of it to change her mind at the end."
             },
             {
               "name": "Ben Grimm",
@@ -3330,7 +3441,7 @@
             {
               "name": "Franklin Richards",
               "characterId": "franklin-richards",
-              "thisFilm": "Reed and Sue's son, born on board the Excelsior while the family is running from Galactus. He has the Power Cosmic, and Galactus wants him as a successor to take over the hunger. When Sue is killed in the final battle, Franklin puts his hands on her and brings her back from the dead."
+              "thisFilm": "Reed and Sue's son, born on board the Excelsior while his family is running from Galactus. He has the Power Cosmic, and Galactus wants him as a successor to take over the hunger. When Sue is killed in the final battle, Franklin puts his hands on her and brings her back from the dead."
             },
             {
               "name": "Galactus",
@@ -3341,7 +3452,7 @@
               "name": "Doctor Doom",
               "nameIsSpoiler": true,
               "thisFilm": "Four years after the rest of the film, Sue is reading to Franklin in the Baxter Building and leaves the room to fetch another book. She comes back to find a man in a green cloak sitting with her son, with a metal mask in his hand. That is Victor von Doom, played by Robert Downey Jr.",
-              "future": "Thunderbolts* ends with a scene set fourteen months later. The New Avengers pick up a signal from space, and the footage shows a ship from another universe coming into Earth's atmosphere with the Fantastic Four's 4 on the side. Both this family and Doom are in Avengers: Doomsday.",
+              "future": "Thunderbolts* ends with a scene set fourteen months later. The New Avengers pick up a signal from space, and the footage shows a ship from another universe coming into Earth's atmosphere with the Fantastic Four's 4 on its side. Both this family and Doom are in Avengers: Doomsday.",
               "spoils": "Thunderbolts*/Avengers: Doomsday"
             }
           ],
@@ -3375,14 +3486,14 @@
           "optionalViewing": ["she-hulk","Daredevil: Born Again"],
           "deepDive": {
             "plot": "Four years after the world forgot Peter Parker, he is still Spider-Man and working New York on his own, and he has been ignoring headaches for months. Chasing a stolen tank, he crosses paths with Frank Castle, and after the tank hits a Department of Damage Control building he finds a woman inside with no memory of what she has just done. Something is jumping from one person to the next. It frees Mac Gargan during a prison transfer. Yelena Belova tells him this is possession and not mind control, and that whoever it is has been searching Damage Control files for something called V-Max. The agency's director, Bill Metzger, says he has never heard the term. At an MIT graduation party Peter sees Michelle with a new boyfriend, has a panic attack, and wakes the next morning wrapped in webbing he produced himself. The emotional damage has accelerated the mutations in his arachnid DNA, which makes him stronger and his web-shooters useless. He nearly loses control fighting Gargan, so he asks Bruce Banner, now a professor at Empire State University, about the device Banner wears to stay human. The telepath then uses Ned's posts to find Michelle and throws her off a roof. Peter saves her and photographs the face behind the possession. At Castle's base they identify her as a foster child called Jean Grey, and Peter and Michelle build two inhibitors. Grey takes Banner the next morning, turns him into the Hulk and attacks a Damage Control vault, still hunting V-Max. She drops Banner for Castle, Banner's inhibitor is destroyed, and the Hulk who comes back is bigger and angrier than he has ever been until Peter calms him by taking off his mask. Grey goes after Metzger in person, which gives Peter the opening to get an inhibitor onto her. Banner is arrested and Grey is moved to the agency's facility on Roosevelt Island. Yelena calls Peter with what Metzger lied about. Sara was Jean's sister, and Damage Control took her for experiments. Jean works out that V-Max was a weathered Vent Max label on an air vent, the last thing her sister saw, and her grief comes out as a psionic blast that freezes part of New York. Peter fights through the field and through the Hand, who carry weapons that cut synthetic webbing, takes off his own inhibitor and reaches her before she can kill Metzger. Castle, who has been lining up a shot on her from a distance, fires anyway. Peter takes the bullet, and Jean keeps him breathing telepathically while Castle gets him to Metro-General.",
-            "significance": "Peter spent the end of Spider-Man: No Way Home deciding not to tell Ned and Michelle who he was, and he spends this one dealing with four long years isolated from his friends. Michelle learns who he is, although she still remembers none of their life together. Peter walks up to Ned as a stranger, introduces himself as Peter and offers their old handshake, and Ned replicates the entire sequence purely out of muscle memory and seemingly remembers who Peter is. Peter also undergoes a physical transformation as stress accelerates the mutations in his arachnid DNA, forcing him to spend most of the story relying on an inhibitor device to suppress the changes, only to tear the inhibitor off during the finale. It also puts Spider-Man and the Punisher on the same side for most of the film's second half. We also get a brief cameo from Yelena as well as Savage Hulk for the first time since Avengers: Infinity War, bigger than he has ever been. The Department of Damage Control have fully corrupted their original purpose and become an agency that captures and experiments on enhanced individuals, and by 2028 they are hunting mutants. Jean Grey is the first of the X-Men to appear in the main timeline. Every mutant with an X-Men name before her was a visitor from another universe.",
+            "significance": "Peter spent the end of Spider-Man: No Way Home deciding not to tell Ned and Michelle who he was, and he spends this one dealing with four long years isolated from his friends. Michelle learns who he is, although she still remembers none of their life together. Peter walks up to Ned as a stranger, introduces himself as Peter and offers their old handshake, and Ned replicates the entire sequence purely out of muscle memory and seemingly remembers who Peter is. Peter also undergoes a physical transformation as stress accelerates the mutations in his arachnid DNA, forcing him to spend most of the story relying on an inhibitor device to suppress the changes, only to tear his inhibitor off during the finale. It also puts Spider-Man and the Punisher on the same side for most of the film's second half. We also get a brief cameo from Yelena as well as Savage Hulk for the first time since Avengers: Infinity War, bigger than he has ever been. The Department of Damage Control have fully corrupted their original purpose and become an agency that captures and experiments on enhanced individuals, and by 2028 they are hunting mutants. Jean Grey is the first of the X-Men to appear in the main timeline. Every mutant with an X-Men name before her was a visitor from another universe.",
             "orderNote": "Set after Thunderbolts*, and keeps to the grounded half of Phase Six. It depends heavily on the Department of Damage Control storyline that was developed in Ms. Marvel and Wonder Man, so both of those belong in front of it."
           },
           "watchFor": [
             {
               "name": "Peter Parker",
               "characterId": "peter-parker",
-              "thisFilm": "Four years of isolation have left Peter alone in his superhero duties. The stress accelerates the mutations in his arachnid DNA, which gives him organic webbing and a massive surge of strength that he struggles to control. He spends most of the film trying to shut that down with an inhibitor. He takes the inhibitor off at the end and stops treating what he is as something to fix."
+              "thisFilm": "Four years of isolation have left Peter alone in his superhero duties. The stress accelerates the mutations in his arachnid DNA, which gives him organic webbing and a massive surge of strength that he struggles to control. He spends most of the film trying to shut that down with an inhibitor. He takes his inhibitor off at the end and stops treating what he is as something to fix."
             },
             {
               "name": "Ned and MJ",
@@ -3390,19 +3501,19 @@
             },
             {
               "name": "The inhibitor",
-              "thisFilm": "The device Bruce Banner wears holds his own gamma back and keeps him in human form. Peter modifies the design to build a universal inhibitor, which can suppress mutating genes in any individual. Banner warns him that a device able to switch off any mutation would be dangerous. Anyone who has seen previous X-Men media will recognise this as the power-dampening collar that stops a mutant using their powers."
+              "thisFilm": "The device Bruce Banner wears holds his own gamma back and keeps him in human form. Peter modifies the design to build a universal inhibitor, which can suppress mutating genes in any individual. Banner warns him that a device able to switch off any mutation would be dangerous. Anyone who has seen previous X-Men media will recognize this as the power-dampening collar that stops a mutant using their powers."
             },
             {
               "name": "Bruce Banner",
               "characterId": "bruce-banner",
-              "thisFilm": "A professor at Empire State University now, and still wearing his inhibitor. He tells Peter the technology could suppress mutating DNA and warns him off building a universal one. Jean Grey then takes him over, destroys the inhibitor and uses the Hulk as a weapon on a Damage Control vault.",
+              "thisFilm": "A professor at Empire State University now, and still wearing his inhibitor. He tells Peter the technology could suppress mutating DNA and warns him off building a universal one. Jean Grey then takes him over, destroys his inhibitor and uses the Hulk as a weapon on a Damage Control vault.",
               "future": "An extended look shown with the Avengers: Endgame re-release is set after this film. Banner is in a cell in an underground military facility, recording notes on a serum to suppress gamma radiation, when Doctor Doom teleports in. The video glitches, the Hulk roars, and Doom takes him away and leaves green runes behind.",
               "spoils": "Avengers: Doomsday"
             },
             {
               "name": "Punisher",
               "characterId": "frank-castle",
-              "thisFilm": "Frank Castle has operated as a lethal vigilante ever since his wife and two children were murdered in a mass shooting in Central Park. He and Spider-Man work the same case through the back half of this film, and the two of them develop a big-brother, little-brother dynamic despite their clashing morals. He and Peter mention an incident on Staten Island throughout the movie. He also decides Jean Grey has to die, which is how Peter ends up shot. Castle takes Peter to the hospital, and then he puts the suit on himself as a decoy so Peter can walk out unnoticed. Frank sees Peter's face."
+              "thisFilm": "Frank Castle has operated as a lethal vigilante ever since his wife and two children were murdered in a mass shooting in Central Park. He and Spider-Man work the same case through the back half of this film, and the two of them develop a big-brother, little-brother dynamic despite their clashing morals. He and Peter mention an incident on Staten Island throughout the movie. He also decides Jean Grey has to die, which is how Peter ends up shot. Castle takes Peter to the hospital, and then he puts Peter's suit on himself as a decoy so Peter can walk out unnoticed. Frank sees Peter's face."
             },
             {
               "name": "The DODC",
@@ -3412,7 +3523,8 @@
             {
               "name": "Jean Grey",
               "nameIsSpoiler": true,
-              "thisFilm": "Jean Grey is a foster child driven entirely by what Damage Control did to her older sister Sara, who the agency took and experimented on when they were children. Sara died in their custody, and the last thing she did was send Jean a telepathic message. V-Max, the term Jean has been hunting through their files, turns out to be a weathered Vent Max label on an air vent, the last thing Sara ever saw. Peter reaches her by showing her a memory of May Parker telling him to accept what made him different. She leaves New York on a bus at the end."
+              "thisFilm": "Jean Grey is a foster child driven entirely by what Damage Control did to her older sister Sara, who the agency took and experimented on when they were children. Sara died in their custody, and the last thing she did was send Jean a telepathic message. V-Max, the term Jean has been hunting through their files, turns out to be a weathered Vent Max label on an air vent, the last thing Sara ever saw. Peter reaches her by showing her a memory of May Parker telling him to accept what made him different. She leaves New York on a bus at the end.",
+              "characterId": "jean-grey"
             },
             {
               "name": "The post-credits scene",

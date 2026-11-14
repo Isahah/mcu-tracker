@@ -117,6 +117,8 @@ Each `watchFor` item has two payloads. **Plot & context** (brass panel) holds th
 
 The chip row under "People & things to watch for" is inside **Before you watch**, so it carries the same no-spoilers contract as the rest of that panel: a name printed there is a promise that the name alone gives nothing away. When it does, set `nameIsSpoiler: true` rather than dropping the item. The payoff still gets written down, just behind a toggle.
 
+**So is `optionalViewing.note`, and that one is easy to forget.** It reads like neutral scaffolding about watch order, so it gets written carelessly, and it renders in the open half where the context does. On 14 November 2026 the assistant put "the moment Hydra surfaces" into that field on Captain America: The Winter Soldier, which hands over the film's entire twist, and "the Battle of Sokovia" into it on Avengers: Age of Ultron. Both were caught by reading the rendered open half in the browser rather than by any check. **After writing any entry, open it and read everything above the first toggle as though you had not seen the film.**
+
 ### Character database (`public/data/characters.json`)
 
 `{ characters: [ { id, name, type?, description, titles, image?, imagePosition?, phases } ] }`, in curated display order (roughly heroes → supporting → antagonists), with the places and organisations appended after the people.
@@ -152,6 +154,8 @@ Episodes have checkboxes (`.ep-check`) so you can tick them without leaving; `.s
 
 Tags render as links to `#/character/<id>` when they resolve. Order: an explicit `characterId` always wins; otherwise any `/`-segment of the name (parentheticals stripped, case-insensitive) matching a character's name. Unmatched names (concepts like "The Tesseract") stay plain chips on purpose.
 
+**Linking only happens in the chip row.** The card headings inside the brass and crimson panels are plain text, so a card carrying `nameIsSpoiler: true` never renders a link at all and its `characterId` is documentation only. It still earns its place, because `npm run check` uses it to enforce that the character lists the title in `titles`. A reader who opens the spoiler panel and reads about Mephisto or Zeke Stane cannot click through to their files, which is a few lines in `deepDivePanelHtml` if that is ever wanted.
+
 ## Writing style
 
 This applies to every bit of text that ships in `public/data/*.json`. It does not apply to chat messages.
@@ -180,7 +184,7 @@ The user is rewriting the whole tracker by hand because the original text was ob
 - No intensifiers: absolutely, totally, completely, incredibly, extremely, utterly, truly, deeply.
 - No bold, italics or emoji inside data text.
 - Straight quotes and apostrophes only. No curly ones.
-- **British spellings**, which is what both data files already use (recognise 13 and recognize 0, organisation 34 and organization 1, realise 7 and realize 0). Accented characters are fine; both files carry them already.
+- **American spellings and American vocabulary. The user is American.** Recorded 9 November 2026, after they noticed the assistant had been writing British and asked for it undone. The original AI pass wrote British throughout and nobody caught it for months, so the backlog is real: about 200 instances across both data files, led by organisation 34, armour 27, programme 15, recognise 13, neighbour 9, centre 8, defence 7, realise 7. Vocabulary counts too, so apartment and not flat, fries and not chips, on Sunday and not on the Sunday. Watch the false positives before any sweep, because Jean Grey, Sara Grey, the Human Torch and The Guardians of the Galaxy Holiday Special all match a naive find and replace and none of them may change. Accented characters are fine; both files carry them already.
 - Spell out full titles on first mention in a field. "Spider-Man: Homecoming", not "Homecoming".
 
 ### What the user deletes on sight
@@ -248,6 +252,7 @@ The user went back through entries, including ones already marked done, and foun
    **The user's answer when this diagnosis was put to them, 7 November 2026.** They said it made them want to delete the script, and that it must not be used as a crutch. The 32-word flag was never their instruction. What they had complained about was that every card in one spoiler section was long when it did not need to be, which is a point about content and not about length. Their rule is to cut information the card does not need, as long as the cut cannot cause a misunderstanding and does not wreck the sentence, and to leave a sentence long when the information is that important. Two checks catch it before the user has to:
    - **Every sentence names its own subject.** If a sentence leans on a noun the reader has to carry in from the sentence before, or from the card's chip name, write the noun again. "Ross unveils it as adamantium" leaned on the chip; "Ross unveils the element found inside Celestial Island as adamantium" does not.
    - **A bare "the" where "this", "that" or a name belongs.** "the right opener for the phase" should be "this phase", "the team has not existed since Endgame" should be "that team", "three years into the job" should name the job. The article is the smallest version of the same habit, reaching for the least specific word that is still true, and the user flags it as an AI tell on its own.
+   - **A bare "the" where a possessive belongs, which is the most common form of it.** Raised again on 9 November 2026 after the rule above failed to stop it. "a device on his wrist and the arm in a sling" should be "his arm", and "he says he has dealt with the rage" should be "his rage". The owner is already named in the sentence, so dropping the possessive buys nothing and reads a half-step more formal, which is exactly the detached register the user keeps cutting. 33 instances were in four entries that had already been through a writing pass. Leave the article where the thing is genuinely shared or already definite ("the shield", "the name She-Hulk", "punches him in the face"), and use the possessive wherever the noun belongs to somebody in that sentence.
 6. **Sentences and clauses that end on "it", "them" or "that".** The same vagueness, in its most common shape. Ending on the pronoun is what makes the reader do the work, and it is almost always avoidable, so name the thing instead. The Eternals pass had eleven of these in one entry. "sends a team of Eternals to guard the life growing on it" became "to guard the life on the surface", "Arishem made these too" became "Arishem built the Deviants as well", "a voice off screen asks whether he is ready for it" became "asks whether he is really ready", and "Ego tells Peter Quill that he is one" became "Ego introduces himself to Peter Quill as a Celestial". A pronoun whose subject is named in the same sentence is fine, so "the Mesopotamians make a god of him" stays. There are millions of ways to structure a sentence, and the structure does not have to be that one.
 7. **Critic vocabulary.** Words about how the franchise is built, instead of what happens in it. The reader wants the story, not the engineering.
    - Avoid: the run (as in "the best villain in the run"), thread, lands (as in "the series lands on"), leans on, stands as, deliberate or deliberately, fresh (as in "worth having fresh"), runs with.
@@ -325,13 +330,15 @@ Run the `writing-check` skill on every field you wrote or changed. Its mechanica
 ### State
 
 - **Phase One** is finished.
-- **Phase Two** is finished apart from **Captain America: The Winter Soldier** and **Avengers: Age of Ultron**.
+- **Phase Two** is finished.
 - **Phase Three** has had a real pass on **Infinity War, Captain Marvel and Endgame** only, and those were early enough that the user wants to re-read them.
 - **Phase Four** is finished, including Shang-Chi, which moved in from Phase Five.
-- **Phase Five** is finished apart from **Ironheart**, **The Guardians of the Galaxy Holiday Special** and **Guardians of the Galaxy Vol. 3**. Moon Knight, Eternals, She-Hulk, Wakanda Forever, Love and Thunder, Ms. Marvel, Secret Invasion and The Marvels have all had their pass.
+- **Phase Five** is finished, all eleven, and was re-sequenced on 9 November 2026 into Eternals, She-Hulk, Love and Thunder, the Holiday Special, Guardians Vol. 3, Moon Knight, Wakanda Forever, Ironheart, Ms. Marvel, Secret Invasion, The Marvels. That move cost nothing in `characters.json`, because the two blocks that swapped have almost disjoint casts, so zero `titles` arrays and zero phase-5 paragraph line orders broke. Only one `orderNote` needed fixing. **Guardians Vol. 3 is set in 2026 and sits ahead of four entries set in 2025**, which the user chose deliberately; the phase list prints the release year so it never shows there.
 - **Phase Six** has had **The Fantastic Four: First Steps**, **Captain America: Brave New World**, **Thunderbolts\*** and **Spider-Man: Brand New Day**. VisionQuest, Avengers: Doomsday and Avengers: Secret Wars have not, and the last two are unreleased.
 
-Every entry in Phase Three, the three left in Phase Five, and VisionQuest already carry a `plot`, `significance`, `context` and a `watchFor` list, so a completeness check will not find the gap. The older text is from the original AI pass and has been through neither the user nor the house style. Judge an entry by whether it reads like the reference entries named in the Writing style section, not by whether its fields are populated. `npm run check` reports the em dash count per phase, and the three Phase Five entries hold all eight of that phase's remaining em-dash fields (Ironheart 4, the Holiday Special 2, Vol. 3 2). Phase Six is em-dash free.
+Every entry in Phase Three and VisionQuest already carries a `plot`, `significance`, `context` and a `watchFor` list, so a completeness check will not find the gap. The older text is from the original AI pass and has been through neither the user nor the house style. Judge an entry by whether it reads like the reference entries named in the Writing style section, not by whether its fields are populated.
+
+**There are no em dashes left in any field the site renders.** The one survivor in `movies.json` sits in a `postCredit.timing` field, which stopped rendering when counts and timing were cut from the design, and the two en dashes are both date ranges.
 
 A cheap way to spot an untouched entry is its shape. The original pass wrote a `plot` of 70 to 110 words, a `significance` of around 30, and two or three `watchFor` cards. A rewritten entry runs 300 to 380, 140 to 215, and seven to twelve cards.
 
@@ -339,10 +346,12 @@ A cheap way to spot an untouched entry is its shape. The original pass wrote a `
 
 Settled 6 November 2026, replacing the earlier "newest first" plan:
 
-1. **Phase Six**, all of it.
-2. **The three Phase Five entries left**, which are Ironheart, the Guardians Holiday Special and Guardians of the Galaxy Vol. 3.
-3. **The Phase Two and Phase Three entries that never got a pass**, ending with Winter Soldier and Age of Ultron.
-4. **The final run-through.**
+1. ~~Phase Six~~, apart from VisionQuest, Avengers: Doomsday and Avengers: Secret Wars.
+2. ~~The Phase Five entries left.~~ Done 9 and 10 November 2026.
+3. ~~Phase Two.~~ Winter Soldier and Age of Ultron were done 14 November 2026.
+4. **The Phase Three entries that never got a pass.** This is where the work is now.
+5. **VisionQuest, Avengers: Doomsday and Avengers: Secret Wars.**
+6. **The final run-through.**
 
 The user is publishing around VisionQuest and expects arrivals to check the recent titles, which is why the recent phases still lead. The target is to finish before Avengers: Doomsday, or close to it. Work forward through a phase instead of cherry-picking.
 
@@ -362,7 +371,7 @@ The user writes or corrects the content. The assistant does the structural pass,
 - **Phase One in-universe years** are Iron Man 2009, The Incredible Hulk 2010, Iron Man 2 2010, Thor 2010, The Avengers May 2012. This is the user's scheme, it is internally consistent, and it runs a year ahead of Marvel's own timeline book. Do not "fix" it back.
 - **Secret Invasion sits before The Marvels.** Secret Invasion ends with Fury going back to space, and The Marvels has him already stationed there. Talos does not appear alive in The Marvels because Gravik kills him in Secret Invasion, so Secret Invasion has to come first.
 - **Quantumania's `orderNote` is deliberately provisional.** The user may re-order some of Phase Four once the rest of it is written, so it states the Loki-either-side reasoning and nothing more.
-- **What If...? is threaded through `optionalViewing` one season at a time**, so a reader is never pointed at a season that spoils films they have not reached. S1 on Quantumania, S2 on Multiverse of Madness, S3 on Ironheart.
+- **What If...? is threaded through `optionalViewing` one season at a time**, so a reader is never pointed at a season that spoils films they have not reached. S1 on Quantumania, S2 on Multiverse of Madness, S3 on Ms. Marvel. Marvel Zombies sits beside S3 there, because it is a spin-off of the Season One zombie episode and Iman Vellani leads it as Kamala Khan. S3 was on Ironheart until 9 November 2026, which had a real argument behind it, since its sixth episode is an alternate-universe Parker Robbins with the Hood's cloak. The user moved it anyway.
 
 ### Content rules that are settled
 

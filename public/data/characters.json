@@ -50,7 +50,7 @@
         "phase-3": "Thor: Ragnarok: the Quinjet came down on Sakaar, and by the time Thor finds him in the arena he has been Hulk without a break for two years.\nAvengers: Infinity War: Thanos beats the Hulk in the opening scene, and the Hulk will not come out again for the rest of the film.\nAvengers: Endgame: eighteen months in a gamma lab merged the two of them into one person, and it is that version who puts on the gauntlet and brings everyone back, at the cost of his arm.",
         "phase-4": "Shang-Chi and the Legend of the Ten Rings: the post-credits, back in human form with his arm in a sling, sitting in while Wong examines the Ten Rings.",
         "phase-5": "She-Hulk: Attorney at Law: a car crash puts his blood into his cousin Jennifer and gives her the same condition, and he spends the opening stretch of the series trying to train her out of it. He leaves for Sakaar partway through and comes back with a son, Skaar.",
-        "phase-6": "Spider-Man: Brand New Day: a professor at Empire State University, still wearing the inhibitor that keeps him in human form, who tells Peter Parker the same technology could suppress a mutating gene. Jean Grey takes him over and destroys the device, and the Hulk who comes back is bigger and angrier than before. He is taken into custody once the fight is over."
+        "phase-6": "Spider-Man: Brand New Day: a professor at Empire State University, still wearing his inhibitor to stay in human form, who tells Peter Parker the same technology could suppress a mutating gene. Jean Grey takes him over and destroys the inhibitor, and the Hulk who comes back is bigger and angrier than before. He is taken into custody once the fight is over."
       }
     },
     {
@@ -395,12 +395,12 @@
       "id": "yelena-belova",
       "name": "Yelena Belova",
       "description": "Natasha's younger 'sister' from her spy days. Funnier, arguably deadlier, and finished being used.",
-      "titles": ["black-widow", "hawkeye", "thunderbolts"],
+      "titles": ["black-widow", "hawkeye", "thunderbolts", "spiderman-4"],
       "image": "/img/characters/yelena-belova.jpg",
       "phases": {
         "phase-3": "Black Widow: the other daughter from the fake family in Ohio, raised into the Red Room's chemically controlled generation of Widows. The antidote frees her, and she frees the rest of them. The credits scene jumps forward to Yelena at Natasha's grave, being pointed at Clint Barton by Valentina.",
         "phase-4": "Hawkeye: she spends Christmas week stalking Clint to avenge Natasha, and stops when he whistles the signal the two sisters used and she understands he loved her too.",
-        "phase-6": "Thunderbolts*: hollowed out and doing Valentina's disposal work on her own, until she is dropped into a containment room with the rest of the deniable assets. She walks into Bob's Void to pull him out of it, dragging her own worst memory behind her, and comes out the closest thing the New Avengers have to a centre."
+        "phase-6": "Thunderbolts*: hollowed out and doing Valentina's disposal work on her own, until she is dropped into a containment room with the rest of the deniable assets. She walks into Bob's Void to pull him out of it, dragging her own worst memory behind her, and comes out the closest thing the New Avengers have to a centre.\nSpider-Man: Brand New Day: two scenes, and both of them matter. She tells Peter that what he is chasing is possession and gives him the name V-Max, and she is the one who calls him afterwards with what Bill Metzger lied about."
       }
     },
     {
@@ -482,7 +482,16 @@
       "image": "/img/characters/riri-williams.webp",
       "imagePosition": "top",
       "phases": {
-        "phase-5": "Black Panther: Wakanda Forever: a student whose classroom-project vibranium detector paints a target on her, and both Wakanda and Talokan come for her. She builds her Mark II in Shuri's lab and flies it in the final battle, then goes home with the design in her head rather than her hands.\nIronheart: back in Chicago and building the suit properly this time, on no budget and with the wrong sort of funding."
+        "phase-5": "Black Panther: Wakanda Forever: a student whose classroom-project vibranium detector paints a target on her, and both Wakanda and Talokan come for her. She builds her Mark II in Shuri's lab and flies it in the final battle, then goes home with the design in her head and none of the hardware.\nIronheart: back in Chicago with no money and no school, taking work from Parker Robbins' crew to pay for the armor. She builds an AI of her dead best friend Natalie by accident, wipes it to finish her last suit, and then takes a deal from Mephisto that brings Natalie back for real."
+      }
+    },
+    {
+      "id": "zelma-stanton",
+      "name": "Zelma Stanton",
+      "description": "A self-taught magic user who works behind the counter of her mother's sweet shop in Chicago.",
+      "titles": ["ironheart"],
+      "phases": {
+        "phase-5": "Ironheart: Riri Williams brings her a piece of the Hood's cloak to identify, and Zelma teleports the whole group into a room she keeps on another plane of existence to look at it. Her mother Madeline shuts that conversation down, but Zelma stays in. She is the one who puts the spell on Riri's last suit that lets it fight the Hood, and the one Parker Robbins walks in on at the end of the series, asking where a man can get some heavy-duty magic."
       }
     },
     {
@@ -891,34 +900,37 @@
       "id": "mj",
       "name": "Michelle \"MJ\" Jones",
       "description": "Peter Parker's sardonic classmate, and far too observant for anyone's good.",
-      "titles": ["spiderman-1", "spiderman-2", "spiderman-3"],
+      "titles": ["spiderman-1", "spiderman-2", "spiderman-3", "spiderman-4"],
       "image": "/img/characters/mj.jpeg",
       "phases": {
         "phase-3": "Spider-Man: Homecoming: deadpan, in the background of most of it, and reading a book at every decathlon meet.",
-        "phase-4": "Spider-Man: Far From Home: she has already worked out who he is by watching him, and their first real moment together is him confirming it.\nSpider-Man: No Way Home: his anchor through the whole mess, and the one who catches the detail everybody else misses. Then the spell takes him from her, and Peter decides not to introduce himself again."
+        "phase-4": "Spider-Man: Far From Home: she has already worked out who he is by watching him, and their first real moment together is him confirming it.\nSpider-Man: No Way Home: his anchor through the whole mess, and the one who catches the detail everybody else misses. Then the spell takes him from her, and Peter decides not to introduce himself again.",
+        "phase-6": "Spider-Man: Brand New Day: Jean Grey throws her off a roof and Peter catches her. She ends up at Frank Castle's base and finds out there who Peter is, though she still remembers none of their life together, and she helps him build the inhibitors. She calls him Peter in front of Ned without thinking."
       }
     },
     {
       "id": "ned-leeds",
       "name": "Ned Leeds",
       "description": "Peter's best friend and dedicated \"guy in the chair.\"",
-      "titles": ["spiderman-1", "spiderman-2", "spiderman-3"],
+      "titles": ["spiderman-1", "spiderman-2", "spiderman-3", "spiderman-4"],
       "image": "/img/characters/ned-leeds.webp",
       "imagePosition": "top",
       "phases": {
         "phase-3": "Spider-Man: Homecoming: he finds Spider-Man in his bedroom halfway through a LEGO Death Star, and appoints himself mission control.",
-        "phase-4": "Spider-Man: Far From Home: a summer romance with Betty Brant conducted entirely at superhero-plot-adjacent volume.\nSpider-Man: No Way Home: it turns out he can use a sling ring first try. He pulls two other Peter Parkers out of the multiverse by accident, makes them promise the best-friend-betrays-you thing is not going to happen to him, and then forgets Peter ever existed."
+        "phase-4": "Spider-Man: Far From Home: a summer romance with Betty Brant conducted entirely at superhero-plot-adjacent volume.\nSpider-Man: No Way Home: it turns out he can use a sling ring first try. He pulls two other Peter Parkers out of the multiverse by accident, makes them promise the best-friend-betrays-you thing is not going to happen to him, and then forgets Peter ever existed.",
+        "phase-6": "Spider-Man: Brand New Day: he and MJ graduate from MIT and come back to New York without Peter, who neither of them remembers. Jean Grey uses his posts to find MJ. He gets the last scene of the film, when a stranger walks up to him, introduces himself as Peter and offers a handshake that Ned's hands already know."
       }
     },
     {
       "id": "may-parker",
       "name": "May Parker",
       "description": "Peter's aunt, guardian, and moral compass.",
-      "titles": ["cap-3", "spiderman-1", "spiderman-2", "spiderman-3"],
+      "titles": ["cap-3", "spiderman-1", "spiderman-2", "spiderman-3", "spiderman-4"],
       "image": "/img/characters/may-parker.webp",
       "phases": {
         "phase-3": "Captain America: Civil War: Tony turns up in her flat to recruit Peter, and she has no idea what she is being lied to about.\nSpider-Man: Homecoming: it ends on her walking in on the suit.",
-        "phase-4": "Spider-Man: Far From Home: running a charity for people displaced by the Blip, in on the secret at last, and flirting with Happy.\nSpider-Man: No Way Home: she is the conscience of the film. Curing the villains rather than sending them back to die is her call, the Green Goblin kills her for it, and she gives Peter the line about power and responsibility before she goes."
+        "phase-4": "Spider-Man: Far From Home: running a charity for people displaced by the Blip, in on the secret at last, and flirting with Happy.\nSpider-Man: No Way Home: she is the conscience of the film. Curing the villains rather than sending them back to die is her call, the Green Goblin kills her for it, and she gives Peter the line about power and responsibility before she goes.",
+        "phase-6": "Spider-Man: Brand New Day: she died in Spider-Man: No Way Home and does not appear alive here, but Peter reaches Jean Grey by showing her a memory of May telling him he is loved for who he is and not for being special."
       }
     },
     {
@@ -957,6 +969,16 @@
         "phase-3": "Captain Marvel: the sinister shapeshifting general turns out to be a refugee commander looking for his hidden family and Mar-Vell's engine. The Skrulls were the ones being hunted the whole time.",
         "phase-4": "Spider-Man: Far From Home: the tag reveals he spent the entire film being Nick Fury, glasses and growl included, while the real one was off-world.",
         "phase-5": "Secret Invasion: thirty years of promises later, the Skrulls who gave up waiting follow Gravik instead. Talos stays loyal to both species and Gravik kills him for it. His daughter G'iah inherits the fight."
+      }
+    },
+    {
+      "id": "giah",
+      "name": "G'iah",
+      "description": "Talos and Soren's daughter, a Skrull who grew up on Earth with no world of her own to go back to.",
+      "titles": ["captain-marvel", "secret-invasion"],
+      "phases": {
+        "phase-3": "Captain Marvel: Talos' daughter, among the Skrull refugees he is reunited with, and she is not named in the film.",
+        "phase-5": "Secret Invasion: working for Gravik's resistance when the series opens, and the only one of them who does not know that Gravik killed her mother Soren. Talos tells her, and she starts to turn. She carries the Harvest to Gravik disguised as Nick Fury, and because she is standing in the machine when he uses it she gets the same upgrade he does. She kills him with Carol Danvers' powers and stays on Earth to look after her own people."
       }
     },
     {
@@ -1575,7 +1597,7 @@
       "description": "A Marine veteran whose wife and two children were killed in a mass shooting in Central Park. He kills criminals for a living, and he does not kill innocents.",
       "titles": ["spiderman-4"],
       "phases": {
-        "phase-6": "Spider-Man: Brand New Day: already working the same case when Spider-Man crosses his path, and the two of them see it through together. He decides Jean Grey has to die and fires on her from a distance, Peter takes the bullet, and Castle gets him to Metro-General and then wears the suit himself so Peter can leave unnoticed."
+        "phase-6": "Spider-Man: Brand New Day: already working the same case when Spider-Man crosses his path, and the two of them see it through together. He decides Jean Grey has to die and fires on her from a distance, Peter takes the bullet, and Castle gets him to Metro-General and then wears Peter\u0027s suit himself so Peter can leave unnoticed."
       }
     },
     {
@@ -1596,7 +1618,34 @@
       "titles": ["ironheart"],
       "image": "/img/characters/parker-robbins.webp",
       "phases": {
-        "phase-5": "Ironheart: he recruits Riri into his crew and offers her the funding the armour needs, and turns out to be powered by a cloak whose bargain runs on something a great deal older than technology. He offers her everything she says she wants, at a price she keeps agreeing to."
+        "phase-5": "Ironheart: he recruits Riri into his crew and pays for the armor she cannot otherwise afford. The cloak he wears came from Mephisto, who stopped him after a failed heist and offered to make him more powerful than the father who walked out on him. Every job the crew pulls is aimed at taking ArtWorks Technology Company off that father. Riri beats him at the end and takes the cloak, and he goes to Zelma Stanton looking for a replacement."
+      }
+    },
+    {
+      "id": "ezekiel-stane",
+      "name": "Ezekiel Stane",
+      "description": "Obadiah Stane's son, a tech ethicist who deals in black-market hardware under the name Joe McGillicuddy.",
+      "titles": ["ironheart"],
+      "phases": {
+        "phase-5": "Ironheart: Riri Williams blackmails him into selling her parts, and then finds his father's ashes in his house, which is how she learns who he is. He went into bionics instead of weapons and had spent years staying out of the weapons business entirely. Evidence Riri leaves behind at a heist gets him arrested, Parker Robbins takes him out of jail and has his body rebuilt with the controls wired to Robbins, and he gets one chance to kill Riri and does not take it. He hates her anyway."
+      }
+    },
+    {
+      "id": "mephisto",
+      "name": "Mephisto",
+      "description": "A demon who visits Earth and makes bargains with people who want something badly enough to pay for it.",
+      "titles": ["ironheart"],
+      "phases": {
+        "phase-5": "Ironheart: the cloak Parker Robbins wears is his. He stopped Robbins after a heist went wrong and offered to make him more powerful than his father, and the cloak was the deal. He only appears in person in the last episode, as an ordinary man in a restaurant who freezes everybody else mid-sentence to prove he can, and who says he is more powerful than Dormammu. Riri Williams asks him for the AI she deleted, and he brings the real Natalie Washington back to life instead."
+      }
+    },
+    {
+      "id": "jean-grey",
+      "name": "Jean Grey",
+      "description": "A young mutant with powerful telepathic and telekinetic abilities, raised in foster care.",
+      "titles": ["spiderman-4"],
+      "phases": {
+        "phase-6": "Spider-Man: Brand New Day: she moves from one body to the next across New York, hunting through Department of Damage Control files for something called V-Max. Everything she does is about her older sister Sara, who the agency took and experimented on when they were children, and who died in their custody. V-Max turns out to be a weathered Vent Max label on an air vent, the last thing Sara ever saw. Peter Parker reaches her by showing her a memory of May Parker, and Frank Castle shoots him while trying to kill her. She keeps Peter breathing telepathically, and she leaves New York on a bus."
       }
     },
     {
@@ -2027,10 +2076,11 @@
       "name": "Mutants",
       "type": "org",
       "description": "People born carrying a gene nobody gave them, which activates somewhere in the course of their lives and leaves them with abilities or a changed body.",
-      "titles": ["deadpool-wolverine", "doctor-strange-2", "black-panther-2", "ms-marvel", "the-marvels"],
+      "titles": ["deadpool-wolverine", "doctor-strange-2", "black-panther-2", "ms-marvel", "the-marvels", "spiderman-4"],
       "phases": {
         "phase-4": "Deadpool & Wolverine: most of the Void's population turns out to be mutant. Laura, Elektra, Gambit and Blade are all down there, put there by the TVA, and Cassandra Nova running the place is Charles Xavier's twin sister.\nDoctor Strange in the Multiverse of Madness: Charles Xavier sits on the Illuminati of Earth-838 as that universe's representative for mutants.",
-        "phase-5": "Black Panther: Wakanda Forever: Namor uses the word about himself, which is the first time anyone in the main timeline does.\nMs. Marvel: Bruno tells Kamala that her genes carry a mutation the rest of her family does not have, and the X-Men theme plays underneath the line.\nThe Marvels: the post-credits scene puts Monica Rambeau in a universe that is not hers, with Beast standing over her."
+        "phase-5": "Black Panther: Wakanda Forever: Namor uses the word about himself, which is the first time anyone in the main timeline does.\nMs. Marvel: Bruno tells Kamala that her genes carry a mutation the rest of her family does not have, and the X-Men theme plays underneath the line.\nThe Marvels: the post-credits scene puts Monica Rambeau in a universe that is not hers, with Beast standing over her.",
+        "phase-6": "Spider-Man: Brand New Day: the Department of Damage Control are hunting mutants by 2028, and Jean Grey is the first mutant with an X-Men name to appear in the main timeline. Everyone before her was a visitor from another universe."
       }
     },
     {
