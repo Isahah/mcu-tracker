@@ -1302,6 +1302,15 @@
       }
     },
     {
+      "id": "grandmaster",
+      "name": "Grandmaster",
+      "description": "The ruler of Sakaar, who runs a gladiator contest for his own entertainment and stocks it with whoever his scrappers catch.",
+      "titles": ["thor-3"],
+      "phases": {
+        "phase-3": "Thor: Ragnarok: En Dwi Gast, who was stranded on Sakaar himself and then took the planet over, keeping everyone distracted with the Contest of Champions. Valkyrie sells him Thor for the bounty, and because the Hulk is the champion he already has, he rigs the fight to keep him. Korg's uprising costs him the planet while Thor escapes, and he is still trying to talk the crowd round in the post-credits scene."
+      }
+    },
+    {
       "id": "red-skull",
       "name": "Red Skull",
       "description": "Head of HYDRA, the Nazi deep-science division, and the first super-soldier experiment gone wrong.",
@@ -1811,6 +1820,16 @@
       }
     },
     {
+      "id": "rick-mason",
+      "name": "Rick Mason",
+      "description": "A former soldier turned international smuggler who calls himself a private contractor. He is who Natasha Romanoff calls when she needs to move without being seen.",
+      "titles": ["black-widow", "secret-invasion"],
+      "phases": {
+        "phase-3": "Black Widow: Natasha's fixer for the whole film, while she is a fugitive after Civil War. He meets her at the Norway safehouse with a campervan and supplies, finds her a decommissioned helicopter when she asks for a jet, and two weeks after the Red Room comes down he produces a salvaged Quinjet so she can go and free the imprisoned Avengers. He owes her for getting him out of a prison in Cambodia, and he is still carrying around a box of her old S.H.I.E.L.D. belongings.",
+        "phase-5": "Secret Invasion: he is back years later, flying Nick Fury to Finland in a private jet while Fury is on Interpol's red notice list, and handing him a set of fake identification documents on the way. He jokes that he could not get hold of a Helicarrier."
+      }
+    },
+    {
       "id": "shield",
       "name": "S.H.I.E.L.D.",
       "type": "org",
@@ -2145,6 +2164,18 @@
       "titles": ["thunderbolts"],
       "phases": {
         "phase-6": "Thunderbolts*: Valentina Allegra de Fontaine already had a press conference booked by the time the fighting in New York stopped, and she used it to present the group as a team she had been assembling all along. Yelena Belova, Bucky Barnes, Alexei Shostakov, Ava Starr and John Walker walk out on stage and go along with it, and Yelena tells Val to her face that they own her now. They take the Watchtower as a headquarters and get matching uniforms and a place on a cereal box, and Bob Reynolds stays with them without going out on the work.\nFourteen months later Sam Wilson is assembling an Avengers team of his own and has filed for the copyright on the name, which leaves this one arguing about which of them counts as the real thing while a ship nobody recognises comes down over the city."
+      }
+    },
+    {
+      "id": "dora-milaje",
+      "name": "The Dora Milaje",
+      "type": "org",
+      "description": "The all-female special forces of Wakanda, who guard the throne and act as the Black Panther's personal bodyguards. Their name means the Adored Ones.",
+      "titles": ["cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "black-panther-2"],
+      "phases": {
+        "phase-3": "Captain America: Civil War: Ayo escorts T'Challa through Vienna after King T'Chaka is killed, and when Natasha Romanoff steps into their path she is told to move or be moved.\nBlack Panther: Okoye is their general. They stand guard at the coronation, and at Killmonger's challenge they are bound to serve whoever wins, so they stand behind him once he takes the throne. Okoye turns on him at the Battle of Mount Bashenga when he refuses to yield.\nAvengers: Infinity War: they ride out in hover tanks to the edge of the Wakandan force field and hold the line against the Outriders, and they are still standing on that field when half the army turns to dust.\nAvengers: Endgame: the Masters of the Mystic Arts open a portal and bring them to the Battle of Earth, where Okoye leads them in alongside Shuri and T'Challa.",
+        "phase-4": "The Falcon and the Winter Soldier: Ayo, Yama and Nomble travel to Riga to take Helmut Zemo back into custody after he escapes prison. Ayo gives Bucky Barnes eight hours to find him first, and when the time runs out they fight John Walker and Lemar Hoskins over him. They catch up with Zemo in Sokovia in the end and deliver him to the Raft.",
+        "phase-5": "Black Panther: Wakanda Forever: Okoye loses her rank as general after Shuri is taken on her watch, and Ayo takes over the Dora Milaje. Shuri later builds Okoye and Aneka a pair of Midnight Angel suits, and the two of them fight the Talokanil in them."
       }
     }
   ]
