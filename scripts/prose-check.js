@@ -76,6 +76,11 @@ const TRAILING = new RegExp(
 // vague clause instead of the end, so it needs its own pattern.
 const NOBODY = /\b(?:nobody|no one)\b[^.;"]{0,34}(?=[.;"]|$)/gi;
 
+// "the one who" / "the man who" used as a label for a person instead of naming
+// them (added 29 Nov 2026). Counting a single thing is fine, so "the one thing
+// that works" never matches, but "the one that matters" does. Needs a human.
+const THE_ONE = /\bthe (one|man|woman|person|guy|girl|version|variant)\s+(who|that)\s+\w+/gi;
+
 // Banned words that are also somebody's name. Matched lowercase only, or the
 // scan fires on every mention of Jane Foster.
 const CASED = new Set(['foster']);
@@ -168,6 +173,12 @@ function scan(value) {
     return (s ? '...' : '') + value.slice(s, m.index + m[0].length);
   });
   if (nb.length) issues.push(['NOBODY', nb.join('  |  ')]);
+
+  const lbl = [...value.matchAll(THE_ONE)].map(m => {
+    const s = Math.max(0, m.index - 40);
+    return (s ? '...' : '') + value.slice(s, m.index + m[0].length);
+  });
+  if (lbl.length) issues.push(['THE-ONE', lbl.join('  |  ')]);
 
   return issues;
 }

@@ -1078,6 +1078,15 @@
       }
     },
     {
+      "id": "ouroboros",
+      "name": "Ouroboros / OB",
+      "description": "The TVA's repairs technician, working alone in a basement workshop full of temporal machinery. He wrote the Time Variance Authority Official Handbook that sits on every desk in the building.",
+      "titles": ["loki-s2"],
+      "phases": {
+        "phase-4": "Loki: Season 2: the technician in Repairs and Advancement, alone down there for centuries, running diagnostics on the Temporal Loom every few hundred years and fixing whatever the rest of the TVA breaks. He builds the temporal aura extractor that pulls Loki out of his time-slipping in the first episode, and his understanding of the Loom is better than anyone else's in the building. The handbook he keeps bragging about is a loop, because he wrote it from Victor Timely's designs and Ravonna Renslayer had given Timely that same handbook as a child. He dies with the rest of the TVA when the Loom goes critical, and then Loki comes back to him again and again across centuries of repeated loops, learning temporal mechanics one lesson at a time until he can take the Loom apart himself. Afterwards OB is still in the basement, and he reboots Miss Minutes for the new TVA."
+      }
+    },
+    {
       "id": "isaiah-bradley",
       "name": "Isaiah Bradley",
       "description": "A Black super-soldier from the Korean War era, erased from history.",
