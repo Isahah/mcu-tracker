@@ -2991,7 +2991,7 @@
           "summary": "After stealing the Tesseract during the Avengers' 2012 time heist, a variant of the God of Mischief is arrested by the Time Variance Authority.",
           "beforeWatch": {
             "context": "Loki was killed by Thanos in the opening scene of Avengers: Infinity War, and that has not been undone. He is still permanently dead. This series is not about him. Instead, it follows the 2012 version of Loki from The Avengers, who grabbed the dropped Tesseract and vanished into thin air during the time heist in Avengers: Endgame. Remember that during that exact same sequence, right before the Ancient One handed the Time Stone over to Bruce Banner, she explained that removing a stone splits off an alternate branch timeline instead of simply rewriting the past. While you watch, pay close attention to what the Time Variance Authority (TVA) actually does and the strict rules they lay out for the Sacred Timeline, as both concepts matter a great deal to every phase that follows.",
-            "watchFirst": ["avengers-1","avengers-4"]
+            "watchFirst": ["avengers-4"]
           },
           "inUniverseSetting": "Outside time",
           "deepDive": {
@@ -3376,26 +3376,58 @@
           "summary": "Recruited by the TVA to help save his own universe from being erased, a reluctant Deadpool drags a jaded variant of Wolverine along on a chaotic, foul-mouthed multiversal detour.",
           "beforeWatch": {
             "context": "Because Disney bought Fox, this is the first Deadpool film that is officially part of the MCU. The two before it were made by Fox and are not, and they are set in a separate reality entirely, Earth-10005, which is where Wade is from. At the end of Deadpool 2 he steals Cable's time-travel device to stop Vanessa from being killed, then keeps going and undoes a bunch of other things he did not like, putting branches through his own timeline as he goes. Logan is set in that same universe. In it, Charles Xavier has an uncontrolled seizure that kills the X-Men, Logan spends what is left of his life keeping him hidden, and he dies trying to save Laura, the girl grown from his own genes. That Logan has lived through every one of the earlier X-Men films. The other thing to carry in is the TVA, who after the second season of Loki are still there and still managing the timelines.",
-            "watchFirst": ["Deadpool (2016)", "Logan (2017)", "Deadpool 2 (2018)", "loki-s2"]
+            "watchFirst": ["Deadpool (2016)","Logan (2017)","Deadpool 2 (2018)","loki-s2"]
           },
-          "optionalViewing": ["(Blade: Trinity, 2004)", "(Elektra, 2005)", "(Fantastic Four, 2005)", "X-Men: First Class (2011)", "X-Men Origins: Wolverine (2009)", "X-Men (2000)", "X2: X-Men United (2003)", "X-Men: The Last Stand (2006)", "The Wolverine (2013)", "X-Men: Days of Future Past (2014, timeline reset)", "X-Men: Apocalypse (2016)", "Dark Phoenix (2019)", "The New Mutants (2020)"],
+          "optionalViewing": ["(Blade: Trinity, 2004)","(Elektra, 2005)","(Fantastic Four, 2005)","X-Men: First Class (2011)","X-Men Origins: Wolverine (2009)","X-Men (2000)","X2: X-Men United (2003)","X-Men: The Last Stand (2006)","The Wolverine (2013)","X-Men: Days of Future Past (2014, timeline reset)","X-Men: Apocalypse (2016)","Dark Phoenix (2019)","The New Mutants (2020)"],
           "inUniverseSetting": "Outside time",
           "deepDive": {
-            "plot": "Wade Wilson gave up being Deadpool after failing his Avengers audition, and he sells used cars now. He does still have Cable's time-travel device, and the film opens with him using it to go forward to 2029 and dig up Logan's grave, nearly a decade ahead of his own present. TVA agents are waiting for him there. An executive called Paradox tells him his universe is dying, because its anchor being was Wolverine and Wolverine is dead. Paradox offers to move Wade to a surviving timeline and let the rest of Earth-10005 go. Wade would rather save everyone he knows, so he steals a TemPad and goes looking for a replacement, working through Logan variant after Logan variant until he finds one who was too late to save his own X-Men and has been drinking about it ever since. Paradox prunes them both to the Void, the dumping ground at the end of time where everything the TVA deletes ends up, still patrolled by Alioth. The Void is run by Cassandra Nova, Charles Xavier's twin sister, who was never let out into the world. Wade and Logan fall in with a resistance made up of other discarded characters, Elektra, Blade, Gambit and Laura among them, and the deal they cut with Nova goes wrong. Paradox has built a machine that can unmake a timeline from the outside, Nova takes it off him, and she starts with Wade's. Wade and Logan grab hold of it together, which should kill either of them alone, and between the two of them they survive it. Nova is finished, the TVA arrive to arrest Paradox, and Earth-10005 holds. Logan has nothing to go back to, so he goes home with Wade, to a point in that timeline where everyone Wade knows is still alive.",
-            "significance": "The first MCU film released with an R rating. It is less a film that moves the larger plot along and more a send-off for the Fox era. Wesley Snipes plays Blade again, Chris Evans reprises his role as Johnny Storm, and Channing Tatum finally gets to play the Gambit he was cast as years before that film was cancelled. It also introduces the idea of an anchor being, one person so central to a universe that the whole thing comes apart without them. At the end Wade brings Logan home to Earth-10005 to live among his friends. That is the same universe Fox's X-Men belong to, and the point Wade returns to sits nearly a decade before 2029, so all of them are still alive.",
-            "orderNote": "Set outside time, and placed after both seasons of Loki, because the TVA is what starts the plot and this is the version of the organisation that comes out of the second season."
+            "plot": "Wade Wilson gave up being Deadpool after failing his Avengers audition, and he sells used cars now. He does still have Cable's time-travel device, and the film opens with him using it to go forward to 2029 and dig up Logan's grave, nearly a decade ahead of his own present. TVA agents are waiting for him there. An executive called Paradox tells him his universe is dying, because its anchor being was Wolverine and Wolverine is dead. Paradox offers to move Wade to a surviving timeline and let the rest of Earth-10005 go. Wade would rather save everyone he knows, so he steals a TemPad and goes looking for a replacement, working through Logan variant after Logan variant until he finds a Logan who was too late to save his own X-Men and has been drinking about it for years. Paradox prunes them both to the Void, the dumping ground at the end of time where everything the TVA deletes ends up, still patrolled by Alioth. The Void is run by Cassandra Nova, Charles Xavier's twin sister, who was never let out into the world. Wade and Logan fall in with a resistance made up of other discarded characters, Elektra, Blade, Gambit and Laura among them, and the deal they cut with Nova goes wrong. Paradox has built a machine that can unmake a timeline from the outside, Nova takes it off him, and she starts with Wade's. Wade and Logan grab hold of it together, which should kill either of them alone, and between the two of them they survive it. Nova is finished, the TVA arrive to arrest Paradox, and Earth-10005 holds. Logan has nothing to go back to, so he goes home with Wade, to a point in that timeline where everyone Wade knows is still alive.",
+            "significance": "The first MCU film released with an R rating. It is less a film that moves the larger plot along and more a send-off for the Fox era. Wesley Snipes plays Blade again, Chris Evans reprises his role as Johnny Storm, and Channing Tatum finally gets to play the Gambit he was cast as years before that film was canceled. It also introduces the idea of an anchor being, one person so central to a universe that the whole thing comes apart without them. At the end Wade brings Logan home to Earth-10005 to live among his friends. That is the same universe Fox's X-Men belong to, and the point Wade returns to sits nearly a decade before 2029, so all of them are still alive.",
+            "orderNote": "Set outside time, and placed after both seasons of Loki, because the TVA is what starts the plot and this is the version of the organization that the second season leaves behind."
           },
           "watchFor": [
-            { "name": "TVA", "thisFilm": "Still pruning, still convinced it knows best. The one Wade has to deal with is Paradox, a senior figure inside the organisation rather than the man in charge of it, who would rather hurry a dying universe along than wait for it to run out on its own.", "future": "The organisation has an important part to play in Avengers: Doomsday.", "spoils": "Avengers: Doomsday" },
-            { "name": "Anchor beings", "thisFilm": "The film's rule is that some universes are held together by one person, and when that person dies the universe unravels. Wade's anchor was his Logan, and his Logan is dead when the film opens." },
-            { "name": "Logan", "characterId": "logan", "thisFilm": "Not the Logan from the Fox films' ending. A variant who was too late to save his X-Men and has been drinking about it since, wearing the yellow suit for the first time on screen. He arrives certain that he ruins everything he touches, and he ends the film having saved a universe that was never his and having taken a hit that should have killed him. There is nothing left for him at home, so he goes back with Wade and stays on Earth-10005." },
-            { "name": "Cassandra Nova", "characterId": "cassandra-nova", "thisFilm": "Charles Xavier's twin sister, exiled to the Void as a child, running it by the time they arrive. She is by some distance the most frightening thing in the film." },
-            { "name": "The Void", "thisFilm": "Where the TVA dumps whatever it prunes, and therefore where every discarded Fox-era character has ended up. It's the same Void from Loki, and Alioth is still out there grazing on it. That's the joke and the plot at the same time." },
-            { "name": "Who turns up in the Void", "thisFilm": "Elektra, Blade, Gambit and X-23 make up the resistance, and the cameos elsewhere run deeper than that. Nothing is explained.", "nameIsSpoiler": true },
-            { "name": "Gambit", "thisFilm": "Channing Tatum, at last, in the part he was cast for years before that film was cancelled. Watch the end of the fight with Cassandra Nova: there's a portal starting to open in the reflection in his eyes, which suggests he isn't finished.", "future": "He comes back on Earth-10005 in Avengers: Doomsday.", "spoils": "Avengers: Doomsday", "nameIsSpoiler": true },
-            { "name": "What actually changes", "thisFilm": "Earth-10005 is not folded into the main MCU. It is saved and left where it is, and Wade goes home to it. What the MCU gets out of this is a door rather than a cast list, and the first person to walk back through it is Logan.", "nameIsSpoiler": true }
+            {
+              "name": "TVA",
+              "thisFilm": "Still actively pruning rogue threats. Wade's problem is Mr. Paradox, a rogue senior bureaucrat inside the organization who would rather use a Time Ripper to hurry a dying timeline along than wait a couple of thousand years for it to fade out naturally.",
+              "future": "The organization has an important part to play in Avengers: Doomsday.",
+              "spoils": "Avengers: Doomsday"
+            },
+            {
+              "name": "Anchor beings",
+              "thisFilm": "The film introduces the rule that a universe can be held together by one person, and when that person dies the whole world slowly withers out of existence. Wade's anchor being was his world's Logan, and because that Logan died at the end of Logan (2017)."
+            },
+            {
+              "name": "Logan",
+              "characterId": "logan",
+              "thisFilm": "This is not the Logan from the end of the Fox films. He is a bitter multiversal variant who failed to save his X-Men and has been drowning his guilt in alcohol, and he wears the yellow and blue suit for the first time on screen. He arrives convinced that he ruins everything he touches, and he ends the film having helped save a reality. With nothing left for him back home, he goes back with Wade and stays on Earth-10005."
+            },
+            {
+              "name": "Cassandra Nova",
+              "characterId": "cassandra-nova",
+              "thisFilm": "Charles Xavier's ruthless, telepathic twin sister. The TVA sent her to the Void before she could walk, and by the time Wade and Logan arrive she runs the place. She is by far the most frightening thing in the film."
+            },
+            {
+              "name": "The Void",
+              "thisFilm": "The desolate dumping ground at the end of time where the TVA sends whatever it prunes, which means every discarded, forgotten Fox-era Marvel character has ended up trapped down there. It is the exact same Void from Loki, and the massive cloud monster Alioth is still out there grazing."
+            },
+            {
+              "name": "Who you find in the Void",
+              "thisFilm": "Elektra, Blade, Gambit and X-23 make up the core resistance fighting Cassandra Nova, with X-23 leading them. Around that core is a wave of cameos from the Fox-made Marvel films.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Gambit",
+              "thisFilm": "Channing Tatum plays him at last, in the part he was originally cast for years before his solo film was canceled, complete with a thick Cajun accent. His payoff is in the credits scene, and it is very easy to miss. While Wade watches the Johnny Storm footage at the TVA, one of the monitors behind him shows a portal opening in Gambit's eyes. It was almost impossible to see in a theater, so Ryan Reynolds posted a clearer version online afterwards under the title 'whispers marvel sparkle circle'.",
+              "future": "He comes back on Earth-10005 in Avengers: Doomsday.",
+              "spoils": "Avengers: Doomsday",
+              "nameIsSpoiler": true
+            }
           ],
-          "postCredit": { "count": 1, "type": "mid", "skipNote": "This film is a continuation of the Fox Deadpool movies, and it is built on top of two decades of Fox X-Men films all the way up to Logan, plus a few smaller titles. Watching them first is strongly recommended, and at the very least watch Logan and the two Deadpool films. The context below contains spoilers for those films. Both lists below are in the order that makes the most narrative sense to watch them in, which is not release order. In Helps, but optional, anything wrapped in brackets is barely touched on by this film and is the easiest to skip. One note on the order below: Logan is listed before Deadpool 2, because Deadpool 2 spoils the ending of Logan when Wade breaks the fourth wall about it, even though Deadpool 2 happens more than ten years earlier. If you don't mind the spoiler, swap them back." }
+          "postCredit": {
+            "count": 1,
+            "type": "mid",
+            "skipNote": "This film is a continuation of the Fox Deadpool movies, and it is built on top of two decades of Fox X-Men films all the way up to Logan, plus a few smaller titles. Watching them first is strongly recommended, and at the very least watch Logan and the two Deadpool films. The context below contains spoilers for those films. Both lists below are in the order that makes the most narrative sense to watch them in, which is not release order. In Helps, but optional, anything wrapped in brackets is barely touched on by this film and is the easiest to skip. Logan is listed before Deadpool 2, because Deadpool 2 spoils the ending of Logan when Wade breaks the fourth wall about it, even though Deadpool 2 happens more than ten years earlier. If you don't mind the spoiler, swap them back."
+          }
         },
         {
           "id": "shang-chi",
@@ -3405,21 +3437,17 @@
           "releaseOrder": 28,
           "type": "movie",
           "art": { "tmdbId": 566525, "poster": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg", "backdrop": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg" },
-          "summary": "A valet in San Francisco is attacked on his morning bus by men working for his father, who runs an organisation called the Ten Rings.",
+          "summary": "A valet in San Francisco is attacked on his morning bus by men working for his father, who runs an organization called the Ten Rings.",
           "beforeWatch": {
-            "context": "Nearly everything in this film is new, including the characters, the setting and the mythology. The one name you will already know is the Ten Rings, the organisation that kidnapped Tony Stark in the first Iron Man film, and it comes up again across that trilogy. Iron Man 3 matters most of the three, because a character from it appears here. A few other familiar faces turn up in small parts. The story happens a few months after the Blip, with everyone still adjusting to half the population coming back.",
+            "context": "Nearly everything in this film is new, including the characters, the setting and the mythology. The one name you will already know is the Ten Rings, the organization that kidnapped Tony Stark in the first Iron Man film, and it comes up again across that trilogy. Iron Man 3 matters most of the three, because a character from it appears here. A few other familiar faces appear in small parts. The story happens a few months after the Blip, with everyone still adjusting to half the population coming back.",
             "watchFirst": []
           },
-          "optionalViewing": [
-            "iron-man-1",
-            "iron-man-3",
-            "doctor-strange-1"
-          ],
+          "optionalViewing": ["iron-man-1","iron-man-3","doctor-strange-1"],
           "inUniverseSetting": "Spring 2024",
           "deepDive": {
-            "plot": "A thousand years ago Xu Wenwu finds ten mystical rings that make him immortal and close to unbeatable, and he founds the Ten Rings organisation. In 1996 he goes looking for Ta Lo, a hidden village of mythical creatures, and its guardian Ying Li stops him at the entrance and beats him in a fight. The two of them fall for each other, and Wenwu puts the rings away to raise two children with her, Shang-Chi and Xialing. One of his old enemies, the Iron Gang, murders Li. Wenwu puts the rings back on and trains his son into an assassin. As a teenager Shang-Chi is sent to kill the man who ordered his mother's death. He goes through with it, then runs to San Francisco and spends ten years parking cars under the name Shaun. In the present day the Ten Rings attack him on a bus and take the pendant Li gave him. He and his best friend Katy fly to Macau to warn his sister Xialing, who has built her own underground fight club and does not want saving. Wenwu brings all three of them home. He tells them he can hear Li's voice calling from behind the gates of Ta Lo, and that he intends to open the gates and burn the village down for holding her. The three of them escape with a captive actor called Trevor Slattery and reach Ta Lo first. Li's sister Ying Nan explains what is really behind the gate. It is the Dweller-in-Darkness, a soul-eating creature sealed there long ago, and it lures people in by imitating the voices of their dead. Wenwu attacks the seal anyway. The seal breaks, the Dweller takes his soul, and he passes the rings to his son before he dies. Shang-Chi, Xialing and a dragon called the Great Protector kill the Dweller together. Xialing takes over the Ten Rings organisation, and Wong brings Shang-Chi to Kamar-Taj to work out what the rings actually are.",
-            "significance": "Shang-Chi is introduced here, along with the leader of the Ten Rings, the organisation that kidnapped Tony Stark in the first Iron Man film. Xu Wenwu is the real Mandarin, the man Aldrich Killian was imitating when he invented a fake one in Iron Man 3. Trevor Slattery, the actor Killian hired to play that fake, comes back and is as oblivious as ever. Ta Lo is a new corner of the world, a separate dimension full of creatures from Chinese myth and protected by a dragon called the Great Protector. Wong and Abomination both appear, and the mid-credits scene brings back Carol Danvers and Bruce Banner. Banner is in human form, which is a change from the Smart Hulk of Endgame, because he has built a device to hold that form while his damaged arm heals.",
-            "orderNote": "This is set in early 2024, a couple of months after the Blip. Tonally it has nothing in common with the films on either side of it. Putting it earlier would leave it too far from the films that reference it, and putting it later does not work, because characters from it appear in what comes next. Wong is the clearest example, since he shows up here and then holds Kamar-Taj against Wanda in Doctor Strange in the Multiverse of Madness. This spot felt like the safest compromise."
+            "plot": "A thousand years ago Xu Wenwu finds ten mystical rings that make him immortal and close to unbeatable, and he founds the Ten Rings organization. In 1996 he goes looking for Ta Lo, a hidden village of mythical creatures, and its guardian Ying Li stops him at the entrance and beats him in a fight. The two of them fall for each other, and Wenwu puts the rings away to raise two children with her, Shang-Chi and Xialing. One of his old enemies, the Iron Gang, murders Li. Wenwu puts the rings back on and trains his son into an assassin. As a teenager Shang-Chi is sent to kill the man responsible for his mother's death. He goes through with it, then runs to San Francisco and spends ten years parking cars under the name Shaun. In the present day the Ten Rings attack him on a bus and take the pendant Li gave him. He and his best friend Katy fly to Macau to warn his sister Xialing, who has built her own underground fight club and does not want saving. Wenwu brings all three of them home. He tells them he can hear Li's voice calling from behind the gates of Ta Lo, and that he intends to open the gates and burn the village down for holding her. The three of them escape with a captive actor called Trevor Slattery and reach Ta Lo first. Li's sister Ying Nan explains what is really behind the gate. It is the Dweller-in-Darkness, a soul-eating creature sealed there long ago, and it lures people in by imitating the voices of their dead. Wenwu attacks the seal anyway. The seal breaks, the Dweller takes his soul, and he passes the rings to his son before he dies. Shang-Chi, Xialing and a dragon called the Great Protector kill the Dweller together. Xialing takes over the Ten Rings organization, and Wong brings Shang-Chi to Kamar-Taj to work out what the rings actually are.",
+            "significance": "Shang-Chi is introduced here, along with the leader of the Ten Rings, the organization that kidnapped Tony Stark in the first Iron Man film. Xu Wenwu is the real Mandarin. Iron Man 3 had a fake one, invented by Aldrich Killian and played by an actor called Trevor Slattery, and Slattery comes back here as oblivious as ever. Ta Lo is a new corner of the world, a separate dimension full of creatures from Chinese myth and protected by a dragon called the Great Protector. Wong and Abomination both appear, and the mid-credits scene brings back Carol Danvers and Bruce Banner. Banner is in human form, which is a change from the Smart Hulk of Avengers: Endgame.",
+            "orderNote": "This is set in early 2024, a couple of months after the Blip. Tonally it has nothing in common with the films before or after it. Putting it earlier would leave it too far from the films that reference it, and putting it later does not work, because characters from it appear in what comes next. This spot felt like the safest compromise."
           },
           "watchFor": [
             {
@@ -3440,7 +3468,9 @@
             {
               "name": "Xialing",
               "characterId": "xu-xialing",
-              "thisFilm": "Shang-Chi's sister. Their father shut her out of his training because she was not a son, so she trained herself, then built her own underground fight club in Macau. She fights for Ta Lo, buries her father, and takes over the Ten Rings organisation at the end."
+              "thisFilm": "Shang-Chi's sister. Their father shut her out of his training because she was not a son, so she trained herself, then built her own underground fight club in Macau. She fights for Ta Lo, buries her father, and takes over the Ten Rings organization at the end.",
+              "future": "The Ten Rings appear again in VisionQuest. By then the organization has moved into the adamantium trade, selling armor and bullets to a bounty hunter called Paladin. Raza is back as well, the Ten Rings lieutenant who kidnapped Tony Stark in the first Iron Man film, and this time his target is Vision.",
+              "spoils": "VisionQuest"
             },
             {
               "name": "Trevor Slattery",
@@ -3464,7 +3494,7 @@
             },
             {
               "name": "The rings themselves",
-              "thisFilm": "Wong brings Shang-Chi and Katy to Kamar-Taj to work out what the rings are. Carol Danvers and Bruce Banner join the meeting, and neither of them recognises the rings or can say where they came from. The examination turns up a beacon. The rings seems to be sending a message to something.",
+              "thisFilm": "Wong brings Shang-Chi and Katy to Kamar-Taj to work out what the rings are. Carol Danvers and Bruce Banner join the meeting, and neither of them recognizes the rings or can say where they came from. The examination finds a beacon. The rings seem to be sending a message to something.",
               "nameIsSpoiler": true
             }
           ],
@@ -3483,29 +3513,80 @@
           "art": { "tmdbId": 453395, "poster": "/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg", "backdrop": "/lv3TXqhpaIxkclIHbhN2MRMOemQ.jpg" },
           "summary": "Doctor Strange journeys into the dangerous and mind-bending multiverse with the help of a young woman who can travel between realities, while a powerful force hunts her for her abilities.",
           "beforeWatch": {
-            "context": "This picks up not long after the fight at the Statue of Liberty in No Way Home. Strange has just cast a reality-warping spell that went badly wrong, torn a hole in the sky and then closed it again, and he has not really answered for any of that. The other thing you need is WandaVision. Wanda built a fake reality over the town of Westview so she could live in it with Vision and the two sons the Hex gave her, and that show's post-credit scene left her alone somewhere remote, reading the Darkhold. One side note, not required at all: What If...? Seasons 1 and 2 makes a good primer, and you may recognise a face or two here from it, though the versions you meet may not have the exact same backstory. If you would rather not watch a whole season, episodes 1 and 4 from season 1 are the two worth your time first.",
+            "context": "This story picks up not long after the chaotic battle at the Statue of Liberty in Spider-Man: No Way Home. Doctor Strange just cast a reality-warping spell that went badly wrong, tore a massive hole in the sky, and barely managed to close it again. The other essential piece you need is WandaVision. Wanda built a fake sitcom reality over the town of Westview so she could live with Vision and the two sons she created in the Hex. Also remember the Darkhold, which was previously shown to be owned by Agatha Harkness. Agatha mentions that the Darkhold contains an entire chapter dedicated to the Scarlet Witch. After defeating Agatha, Wanda is shown isolated in a remote cabin, studying the Darkhold while hearing her twin sons calling for help.",
             "watchFirst": ["spiderman-3","wandavision"]
           },
-          "optionalViewing": ["What If...? Season 2 (Disney+, 2023)"],
+          "optionalViewing": {
+            "note": "Not required at all. What If...? Seasons 1 and 2 make a great primer, and you may recognize a face or two here from them, though the versions you meet may not have the exact same backstory. If you would rather not watch a whole season, Episodes 1 and 4 from Season 1 may be worth your time first.",
+            "items": [
+              "What If...? Season 1 (Disney+, 2021)",
+              "What If...? Season 2 (Disney+, 2023)"
+            ]
+          },
           "inUniverseSetting": "2024",
           "timeSkip": "Soon after No Way Home",
           "deepDive": {
-            "plot": "America Chavez arrives in Strange's universe being chased by a demon, and she cannot control the power that got her there. She punches star-shaped holes between realities when she is frightened, and she has never once done it on purpose. Strange takes her to Wanda Maximoff for help and finds out Wanda is the one hunting her. Wanda has been reading the Darkhold since the end of WandaVision, and it has convinced her that if she takes America's power she can cross to a universe where Billy and Tommy are real and be their mother again. She destroys Kamar-Taj to get at her. America's panic throws her and Strange across the multiverse and they land on Earth-838, where the ruling council have already executed their own Strange for causing an incursion. Wanda dreamwalks into the body of her 838 variant and kills that council one by one. Strange gets out with the help of that world's Christine Palmer, dreamwalks into the corpse of a dead Strange to make it back, and reaches Wanda's last stand at Mount Wundagore. What stops her is not Strange. America opens a portal and lets Wanda see Billy and Tommy backing away from her in terror in their own universe. Wanda brings the mountain down on herself, and every copy of the Darkhold in every universe burns with it.",
-            "significance": "Introduces many rules the rest of the Multiverse Saga runs on. The biggest is the incursion: a catastrophic event where the boundary between two realities erodes, they collide, and one or both is destroyed. Travelling between realities does it, dreamwalking does it, and so does tearing a hole in spacetime the way No Way Home did. It also puts Patrick Stewart's Charles Xavier in an MCU film for the first time. He is not the Earth-616 version, but it is a step closer to the X-Men existing on this Earth. Strange finishes the film with a third eye, which is what meddling with the Darkhold costs him, and the mid-credits scene introduces Clea, who walks him through a portal that looks a great deal like the Dark Dimension. The Scarlet Witch dies at Wundagore, and every version of the Darkhold across the multiverse is destroyed with her.",
+            "plot": "Doctor Strange dreams that he and a girl are running through the space between universes, chased by a demon and trying to reach a book. In the dream he tries to take the girl's power to save them both, knowing it will kill her, and the demon kills him first. He wakes and goes to Christine Palmer's wedding, where a giant invisible creature called Gargantos tears up the street outside. The girl from the dream is there, running from it. She is America Chavez, she punches star-shaped holes between universes when she is frightened, and she has never once done it on purpose. Strange and Wong kill Gargantos, and then America shows them the body of the Strange from his dream. He was watching another version of himself die in another universe. The runes on the creature lead Strange to Wanda Maximoff, whose farm turns out to be an illusion. Wanda has been reading the Darkhold since the end of WandaVision, and it has convinced her that taking America's power will let her cross to a universe where Billy and Tommy are real. She tears Kamar-Taj apart to get at her, and America panics and throws herself and Strange across the multiverse. They land on Earth-838, where Baron Mordo is Sorcerer Supreme. He drugs them both and hands Strange to the Illuminati, the council that runs that world. They explain that their own Strange used the Darkhold to beat Thanos, caused an incursion along the way, and was executed by this same council. Back home a sorcerer burns Wanda's Darkhold, so she forces Wong to admit it was only a copy and to take her to Mount Wundagore, where the original is carved into the walls. From there she dreamwalks into the body of her 838 variant and kills Peggy Carter, Black Bolt, Maria Rambeau and Reed Richards, then snaps Charles Xavier's neck when he tries to free her mind. That world's Christine Palmer gets Strange and America out. Strange reaches the Book of Vishanti in the Gap Junction, and Wanda destroys it in front of him. She throws Strange and Palmer into a dying universe, where they find a Strange corrupted by his own copy of the Darkhold, third eye and all, and Strange kills him to take the book. He dreamwalks into a corpse to reach Wundagore, loses the fight there, and talks America into using her power on purpose for the first time. She drops Wanda in front of the 838 Billy and Tommy, who are terrified of her. Wanda brings the mountain down on herself, and every copy of the Darkhold in every universe is destroyed at the same moment.",
+            "significance": "This film lays down the concrete rules of the multiverse. Dreams are windows into alternate lives, the main timeline is confirmed as Earth-616, and an incursion is a catastrophic event where the boundary between two realities erodes until they collide, and one or both universes is destroyed. Traveling between realities, dreamwalking, and tearing holes in spacetime the way Spider-Man: No Way Home did all risk triggering one. The story introduces America Chavez, a young woman with the unique power to travel between universes without causing incursions. It also brings characters from Marvel comics and older film studios into an MCU film for the first time, including Sir Patrick Stewart's Charles Xavier. This Xavier belongs to another universe, and his arrival still brings the franchise a step closer to the X-Men existing on the main Earth. We also get much deeper into the lore of the Darkhold and meet its pure light counterpart, the Book of Vishanti. By the end, the Scarlet Witch dies when she brings Mount Wundagore down on herself, and every version of the Darkhold across the entire multiverse is destroyed at once. Meddling with the Darkhold costs Strange dearly, and he is left with a third eye on his forehead. The mid-credits scene introduces Clea, who pulls him through a portal that looks like the Dark Dimension to fix an incursion he caused.",
             "orderNote": "Technically this is only a few weeks after the multiversal incident in No Way Home. It sits after both seasons of Loki instead, so that the foundations of the Multiverse Saga are laid down. From here we can assume that Loki is already the God of Stories and that the TVA has stopped trying to hold a single Sacred Timeline together, which fits a film where incursions and multiversal travel are happening without the TVA interfering."
           },
           "watchFor": [
-            { "name": "Incursions", "thisFilm": "When two universes are pushed too close together, the boundary between them erodes, they collide, and one or both is destroyed. Strange sees the aftermath of one while falling through the multiverse, and Earth-838 executed their own Strange for causing another. Multiversal travel causes them, dreamwalking causes them, and so does tearing a hole in spacetime.", "future": "Incursions are a big part of Avengers: Doomsday, which brings Earth-616, Earth-828 and Earth-10005 together.", "spoils": "Avengers: Doomsday" },
-            { "name": "The names of the different Earths", "thisFilm": "The film says the numbers out loud. Home is Earth-616. The universe Strange and America land in is Earth-838. Beck used the same numbering in Far From Home, back when it was a lie." },
-            { "name": "Different variants" },
-            { "name": "Multiversal rules", "thisFilm": "Dreamwalking lets a sorcerer pilot the body of one of their own variants in another universe, and it is exactly as bad an idea as it sounds. The Darkhold is what teaches it, and it takes a price every time. Travelling between realities at all is what wears the boundaries thin in the first place." },
-            { "name": "America Chavez", "characterId": "america-chavez", "thisFilm": "Can punch star-shaped holes between universes, has been falling through them since she was a child, and has never done it deliberately. By the end she can, and she stays on at Kamar-Taj training as a sorcerer with the other students." },
-            { "name": "The Illuminati of Earth-838", "thisFilm": "The council that rules Earth-838 is made up of variants of people you know: Peggy Carter as Captain Carter, Maria Rambeau as Captain Marvel, Charles Xavier, Reed Richards and Black Bolt. The What If...? versions of Peggy Carter and the Doctor Strange from episode 4 are very similar to the ones we see in this movie.", "future": "Another version of Maria Rambeau turns up in the post-credit scene of The Marvels, operating as Binary.", "spoils": "The Marvels", "nameIsSpoiler": true },
-            { "name": "Strange's third eye", "thisFilm": "Dreamwalking into the corpse of a dead variant is Darkhold magic, and it leaves a mark. He walks out of the film with a third eye in his forehead.", "nameIsSpoiler": true },
-            { "name": "Clea (mid-credit)", "thisFilm": "Turns up in the mid-credits to tell Strange that what he did in this film has caused an incursion, and that he is going to help her fix it. They step through a portal that looks a great deal like the Dark Dimension.", "nameIsSpoiler": true },
-            { "name": "The death of the Scarlet Witch", "thisFilm": "Wanda brings Mount Wundagore down on herself, and every copy of the Darkhold in every universe is destroyed at the same moment.", "future": "The spell outlives her. Agatha All Along opens with it still holding, and breaking it is what starts that series.", "spoils": "Agatha All Along", "nameIsSpoiler": true }
+            {
+              "name": "Incursions",
+              "thisFilm": "When two universes are pushed too close together, the boundary between them erodes, they collide, and one or both realities is obliterated. Strange witnesses the ruined aftermath of one while falling through the multiverse, and Earth-838 had already executed their own Strange for accidentally causing another. Multiversal travel, dreamwalking, and tearing holes in spacetime all trigger them.",
+              "future": "Incursions are a big part of Avengers: Doomsday, which brings Earth-616, Earth-828 and Earth-10005 together.",
+              "spoils": "Avengers: Doomsday"
+            },
+            {
+              "name": "The names of the different Earths",
+              "thisFilm": "The film confirms out loud that the Sacred Timeline is Earth-616, a number Mysterio had already used in Spider-Man: Far From Home as part of a story he made up. The alternate reality Strange and America land in is Earth-838."
+            },
+            {
+              "name": "Multiversal rules",
+              "thisFilm": "The film establishes that dreams are literal windows into the lives of your multiversal variants, so whenever you dream you are seeing what another version of you is doing. Dreamwalking is a forbidden Darkhold spell that lets a sorcerer pilot the body of a variant in another universe, and it destabilizes reality badly enough to cause incursions."
+            },
+            {
+              "name": "The Darkhold",
+              "thisFilm": "The Darkhold was first seen in WandaVision, in Agatha Harkness's possession. It is a transcription of dark spells that the elder demon Chthon carved into the stone walls of the throne room at Mount Wundagore, and he built that temple for the Scarlet Witch he had prophesied. Reading it corrupts the user's mind and leaves physical marks, including blackened fingertips and a third eye. Every copy across the multiverse survives until Wanda destroys the temple."
+            },
+            {
+              "name": "The Book of Vishanti",
+              "thisFilm": "The Book of Vishanti is the direct opposite of the Darkhold, a book of pure light magic that gives a sorcerer whatever power or spell they need to beat an enemy. The Darkhold exists across every universe. This book sits outside all of them, in the Gap Junction between realities, which is why the Masters of the Mystic Arts had always treated it as a myth."
+            },
+            {
+              "name": "America Chavez",
+              "characterId": "america-chavez",
+              "thisFilm": "America Chavez is a teenager who can punch star-shaped portals between universes. She has been falling through realities uncontrollably since she was a child and has never done it deliberately until the climax, after which she stays at Kamar-Taj to train as a sorcerer alongside the other students."
+            },
+            {
+              "name": "The Illuminati of Earth-838",
+              "thisFilm": "The secret council that governs Earth-838 is made up of variants of familiar faces. Peggy Carter as Captain Carter, Maria Rambeau as Captain Marvel, Charles Xavier, Reed Richards and Black Bolt, with Karl Mordo alongside them. The What If...? versions of Peggy Carter and the corrupted Doctor Strange from Season 1, Episode 4 are very similar in concept to the variants seen in this film.",
+              "future": "Another version of Maria Rambeau appears in the post-credit scene of The Marvels, where she goes by Binary.",
+              "spoils": "The Marvels",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Strange's third eye",
+              "thisFilm": "Using Darkhold magic to dreamwalk into the corpse of a dead variant leaves a permanent physical mark on the caster. Strange walks out of the film with a third eye opening in the center of his forehead.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "Clea (mid-credit)",
+              "thisFilm": "She steps out of a rift in New York during the mid-credits scene to tell Strange that his actions caused an incursion and that he needs to come and help her fix it. She leads him through a portal that looks just like the Dark Dimension.",
+              "nameIsSpoiler": true
+            },
+            {
+              "name": "The death of the Scarlet Witch",
+              "thisFilm": "Wanda realizes what she has become. She turns her power inward and brings Mount Wundagore crashing down on top of herself, and every single copy of the Darkhold in every universe is destroyed at the same moment.",
+              "future": "The spell outlives her. Agatha All Along opens with it still holding, and breaking it is what starts that series.",
+              "spoils": "Agatha All Along",
+              "nameIsSpoiler": true
+            }
           ],
-          "postCredit": { "count": 2, "type": "mid+post" }
+          "postCredit": {
+            "count": 2,
+            "type": "mid+post"
+          }
         },
         {
           "id": "agatha-all-along",
