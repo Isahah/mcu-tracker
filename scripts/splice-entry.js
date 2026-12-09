@@ -4,6 +4,7 @@
  * without reformatting the rest of the file.
  *
  *   node scripts/splice-entry.js <entry.json> [...]
+ *   node scripts/splice-entry.js --before <existing-id> <new-entry.json>
  *
  * Each argument is a file holding one complete entry object, including its
  * "id". The entry with that id is found by brace-matching and swapped out.
@@ -18,7 +19,7 @@
  * 2. Writing the whole file back with JSON.stringify reformats every line of
  *    it. A 30-line content change arrives as a 2000-line diff, and real
  *    mistakes hide in the noise. An `art` block and the short string arrays
- *    (`watchFirst`, `titles`, `optionalViewing`) are kept on one line in most
+ *    (`watchFirst`, `titles`, `optionalViewing`, `aliases`) are kept on one line in most
  *    of the file, and JSON.stringify explodes all of them, so this script
  *    re-collapses them after serialising.
  *
@@ -67,7 +68,7 @@ function findBlock(src, id) {
 
 const STR = '"(?:[^"\\\\]|\\\\.)*"';
 const ONE_LINE_ARRAYS = new RegExp(
-  '"(watchFirst|titles|optionalViewing)": \\[\\n((?:[ \\t]*' + STR + ',?\\n)+)[ \\t]*\\]', 'g');
+  '"(watchFirst|titles|optionalViewing|aliases)": \\[\\n((?:[ \\t]*' + STR + ',?\\n)+)[ \\t]*\\]', 'g');
 
 function render(entry, indent) {
   let out = JSON.stringify(entry, null, 2)
@@ -92,7 +93,40 @@ const countEntries = o => o.phases.reduce((a, p) => a + p.movies.length, 0);
 let src = fs.readFileSync(FILE, 'utf8');
 const before = countEntries(JSON.parse(src));
 
-for (const input of inputs) {
+// `--before <id> <entry.json>` inserts a NEW entry immediately ahead of an
+// existing one, in the same phase and at the same indentation. Everything else
+// on the command line is a replacement, as before. Added 8 December 2026 for
+// the Daredevil: Born Again and Wonder Man placeholders.
+const jobs = [];
+for (let i = 0; i < inputs.length; i++) {
+  if (inputs[i] === '--before') {
+    if (!inputs[i + 1] || !inputs[i + 2]) throw new Error('usage: --before <existing-id> <new-entry.json>');
+    jobs.push({ anchor: inputs[i + 1], file: inputs[i + 2] });
+    i += 2;
+  } else {
+    jobs.push({ file: inputs[i] });
+  }
+}
+
+let added = 0;
+for (const job of jobs.filter(j => j.anchor)) {
+  const entry = JSON.parse(fs.readFileSync(job.file, 'utf8'));
+  if (!entry.id) throw new Error('no id in ' + job.file);
+  if (src.includes('"id": "' + entry.id + '"')) throw new Error('id already exists, use a plain splice: ' + entry.id);
+  const anchor = findBlock(src, job.anchor);
+  const lineStart = src.lastIndexOf('\n', anchor.start) + 1;
+  const indent = anchor.start - lineStart;
+  const eol = src.includes('\r\n') ? '\r\n' : '\n';
+  const text = render(entry, indent).split('\n').join(eol);
+  const next = src.slice(0, anchor.start) + text + ',' + eol + ' '.repeat(indent) + src.slice(anchor.start);
+  const parsed = JSON.parse(next);
+  added++;
+  if (countEntries(parsed) !== before + added) throw new Error('entry count wrong after inserting ' + entry.id);
+  src = next;
+  console.log('inserted ' + entry.id + ' before ' + job.anchor);
+}
+
+for (const input of jobs.filter(j => !j.anchor).map(j => j.file)) {
   const entry = JSON.parse(fs.readFileSync(input, 'utf8'));
   if (!entry.id) throw new Error('no id in ' + input);
   const block = findBlock(src, entry.id);
@@ -101,7 +135,7 @@ for (const input of inputs) {
   const indent = block.start - lineStart;
   const next = src.slice(0, block.start) + render(entry, indent) + src.slice(block.end);
   const parsed = JSON.parse(next);
-  if (countEntries(parsed) !== before) throw new Error('entry count changed on ' + entry.id);
+  if (countEntries(parsed) !== before + added) throw new Error('entry count changed on ' + entry.id);
   src = next;
   console.log('spliced ' + entry.id + ': ' + block.text.length + ' chars in, ' +
     (next.length - src.length + render(entry, indent).length) + ' out');

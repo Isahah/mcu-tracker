@@ -24,8 +24,8 @@
   display: inline-flex; align-items: center; gap: 5px;
   margin-left: auto; padding: 4px 10px 3px;
   border: 1px solid var(--line-hi); border-radius: var(--r-pill);
-  font-family: var(--font-mono); font-size: 9.5px; font-weight: 700;
-  letter-spacing: 0.13em; text-transform: uppercase; color: var(--fg-faint);
+  font-family: var(--font-body); font-size: 11.5px; font-weight: 600;
+  letter-spacing: 0; text-transform: none; color: var(--fg-faint);
   cursor: pointer;
   transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
@@ -45,8 +45,8 @@
 .save-utility {
   display: flex; align-items: baseline; gap: var(--s2); flex-wrap: wrap;
   margin-top: var(--s6);
-  font-family: var(--font-mono); font-size: 10px; font-weight: 500;
-  letter-spacing: 0.10em; text-transform: uppercase; color: var(--fg-faint);
+  font-family: var(--font-body); font-size: 12px; font-weight: 500;
+  letter-spacing: 0; text-transform: none; color: var(--fg-faint);
 }
 .save-utility__label { font-weight: 700; }
 .save-utility__sep { opacity: 0.5; }
@@ -84,13 +84,169 @@
    the intended treatment rather than a gap, and "no photo on file" the wrong
    caption for it. Reuse the strip to name the type instead, which doubles as
    the only type marker the grid needs. */
-.no-photo--org::after { content: "organisation"; }
+.no-photo--org::after { content: "organization"; }
 .no-photo--place::after { content: "location"; }
 
-/* A note above the "Helps, but optional" chips. The heading reads as
-   before-you-watch by default, so an entry whose optional viewing comes *after*
-   the film needs a line saying so before the chips make sense. */
+/* A note above the "Additional viewing" chips, usually saying whether they come
+   before or after the title. */
 .bw-note {
   margin: 6px 0 10px;
   font-size: 14px; line-height: 1.55; color: var(--fg-dim);
+}
+
+/* The More / Less button at the end of a collapsed "Full plot". Gold, to match
+   the gold names in the same panel (it was crimson for two rounds on
+   8 December 2026). */
+.plot-more {
+  padding: 0; border: 0; background: none;
+  font: inherit; font-weight: 600; color: var(--brass-soft);
+  cursor: pointer;
+}
+.plot-more:hover { color: #eac887; text-decoration: underline; text-underline-offset: 3px; }
+.plot-more:focus-visible { outline: 2px solid var(--brass-soft); outline-offset: 2px; border-radius: 2px; }
+
+/* Names in both spoiler panels ("Who and what matters" and "Spoilers for
+   future films") read "Name: text" with the name in gold. Settled
+   8 December 2026, after a round with each name on its own line in crimson
+   and one in gold; the user went back to the inline form. */
+.detail-list .term--gold { color: var(--brass-soft); }
+
+/* Plain chips in Before you watch (titles outside the tracker in Watch these
+   first and Additional viewing, and names with no database file in People &
+   things to watch for) read white. Linked chips stay gold. */
+.before-watch .chip:not(a) { color: var(--fg); }
+
+/* Previous / Next at the foot of every title page (movie, special, episode,
+   WIP), walking the whole watch order across phases. Added 8 December 2026. */
+.title-pager {
+  display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3);
+  margin-top: var(--s4);
+}
+.pager-link {
+  display: flex; flex-direction: column; gap: 4px; min-width: 0;
+  padding: var(--s3) var(--s4);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-row);
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.pager-link--next { align-items: flex-end; text-align: right; }
+.pager-link:hover { background: var(--surface-hi); border-color: var(--line-hi); text-decoration: none; }
+.pager-kicker { font-family: var(--font-body); font-size: 12.5px; font-weight: 600; color: var(--fg-dim); }
+.pager-title {
+  font-family: var(--font-body); font-size: 15px; font-weight: 650; line-height: 1.3;
+  color: var(--fg-strong);
+  transition: color var(--dur) var(--ease);
+}
+.pager-link:hover .pager-title { color: var(--brass); }
+.pager-link.is-empty { visibility: hidden; }
+@media (max-width: 480px) {
+  .title-pager { gap: var(--s2); }
+  .pager-link { padding: var(--s3); }
+  .pager-title { font-size: 14px; }
+}
+
+/* "Back to <title>" on a character file opened from a name chip */
+.nav-btn--return { color: var(--brass-soft); }
+
+/* ---------- Title search in the top bar (8 December 2026) ----------
+   Sits between the wordmark and the count. Results are titles only, with no
+   summaries, so search can never spoil anything. On a phone it folds into an
+   icon that opens the box over the wordmark. */
+.app-search {
+  position: relative;
+  flex: 0 1 380px; min-width: 0;
+  margin-left: auto;
+}
+.app-search__toggle,
+.app-search__close { display: none; }
+.app-search__field { position: relative; display: flex; align-items: center; }
+.app-search__icon {
+  position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+  color: var(--fg-faint); pointer-events: none;
+}
+#search-input {
+  width: 100%; height: 36px; padding: 0 14px 0 37px;
+  background: var(--surface-lo); border: 1px solid var(--line); border-radius: var(--r-pill);
+  font-family: var(--font-body); font-size: 14px; color: var(--fg-strong);
+  -webkit-appearance: none; appearance: none;
+  transition: border-color var(--dur) var(--ease), background var(--dur) var(--ease);
+}
+#search-input::placeholder { color: var(--fg-faint); }
+#search-input:hover { border-color: var(--line-hi); }
+#search-input:focus { outline: none; border-color: rgba(210, 164, 76, 0.55); background: var(--surface); }
+#search-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+
+.search-results {
+  position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+  min-width: 380px;
+  max-height: calc(100vh - 76px); overflow-y: auto;
+  padding: 6px;
+  background: var(--surface); border: 1px solid var(--line-hi); border-radius: var(--r-row);
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.85);
+}
+.search-results[hidden] { display: none; }
+.search-result {
+  display: grid; grid-template-columns: 34px minmax(0, 1fr) auto;
+  align-items: center; column-gap: 12px;
+  padding: 7px 10px; border-radius: var(--r-ctl);
+  color: var(--fg);
+}
+.search-result + .search-result { margin-top: 2px; }
+.search-result:hover,
+.search-result.is-active { background: var(--surface-hi); text-decoration: none; }
+.search-result .art { width: 34px; border-radius: 4px; }
+.search-result__text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.search-result__title {
+  font-size: 14.5px; font-weight: 650; line-height: 1.3; color: var(--fg-strong);
+}
+.search-result__title mark { background: none; color: var(--brass); }
+.search-result__meta {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+  font-size: 12px; color: var(--fg-faint);
+}
+.search-result__meta .badge { padding: 2px 7px 1px; font-size: 9px; }
+.search-status { font-size: 12px; font-weight: 600; white-space: nowrap; }
+.search-status--watched  { color: var(--brass-soft); }
+.search-status--watching { color: var(--crimson-soft); }
+.search-status--soon     { color: var(--fg-faint); font-weight: 500; }
+.search-empty { margin: 0; padding: 12px; font-size: 13px; color: var(--fg-faint); }
+
+@media (max-width: 600px) {
+  .app-search { flex: 0 0 auto; }
+  .app-bar__sub { margin-left: var(--s2); }
+  .app-search__toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 38px; height: 38px; padding: 0;
+    background: transparent; border: 1px solid var(--line); border-radius: 50%;
+    color: var(--fg-dim); cursor: pointer;
+  }
+  .app-search__toggle:hover { color: var(--fg-strong); background: var(--surface); }
+  .app-search__field { display: none; }
+  .app-bar.is-searching .app-bar__mark,
+  .app-bar.is-searching .app-bar__sub,
+  .app-bar.is-searching .app-search__toggle { display: none; }
+  .app-bar.is-searching .app-search { flex: 1 1 auto; margin-left: 0; }
+  .app-bar.is-searching .app-search__field { display: flex; }
+  .app-bar.is-searching #search-input { padding-right: 40px; font-size: 16px; }
+  .app-bar.is-searching .app-search__close {
+    display: inline-flex; align-items: center; justify-content: center;
+    position: absolute; right: 4px; width: 30px; height: 30px; padding: 0;
+    background: none; border: 0; border-radius: 50%;
+    font-size: 20px; line-height: 1; color: var(--fg-dim); cursor: pointer;
+  }
+  .search-results { min-width: 0; }
+}
+
+/* ---------- Is the future-spoilers panel safe for this reader? ----------
+   A count on the right of the closed bar, worked out from the reader's own
+   watch history. Crimson when it mentions titles they have not seen, brass
+   when they have seen them all. Titles are never named here. */
+.deep-panel .spoiler-toggle--head { flex-wrap: wrap; row-gap: 2px; }
+.spoil-safety {
+  margin-left: auto; padding-left: var(--s3);
+  font-size: 12.5px; font-weight: 600; letter-spacing: 0; text-align: right;
+}
+.spoil-safety--unseen { color: var(--crimson-soft); }
+.spoil-safety--safe   { color: var(--brass-soft); }
+@media (max-width: 480px) {
+  .spoil-safety { flex-basis: 100%; margin-left: 0; padding-left: 1.3em; text-align: left; font-weight: 500; }
 }

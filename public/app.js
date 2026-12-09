@@ -92,6 +92,8 @@ async function init() {
   el('char-search').addEventListener('input', renderCharacters);
   bindTitleBrowse();
   bindSaveData();
+  bindSearch();
+  bindTitleArrows();
 
   // The close button lives inside #modal-content, which is re-rendered on every
   // open — so listen on the backdrop instead of binding the button directly
@@ -118,7 +120,7 @@ function flatUnitIds() {
   const ids = [];
   phasesData.forEach(phase => {
     [...phase.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder).forEach(entry => {
-      if (entry.released === false) return;
+      if (isWip(entry)) return;
       if (entry.type === 'series' && entry.seasons) {
         entry.seasons.forEach(s => s.episodes.forEach(ep => ids.push(ep.id)));
       } else {
@@ -127,6 +129,48 @@ function flatUnitIds() {
     });
   });
   return ids;
+}
+
+// Every page the detail screen can show, in global narrative order across all
+// phases: each movie and special, each episode of a series, and each WIP title
+// (which has a page of its own and no episodes yet). The pager at the foot of
+// a title page walks this list.
+function pageSequence() {
+  const ids = [];
+  phasesData.forEach(phase => {
+    [...phase.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder).forEach(entry => {
+      if (entry.type === 'series' && !isWip(entry) && entry.seasons) {
+        entry.seasons.forEach(s => s.episodes.forEach(ep => ids.push(ep.id)));
+      } else {
+        ids.push(entry.id);
+      }
+    });
+  });
+  return ids;
+}
+
+// The name a page goes by in the pager and on the character file's return
+// link: the title, or "She-Hulk: Attorney at Law, Episode 2" for an episode.
+function pageLabel(found) {
+  return found.series
+    ? `${found.series.title}, Episode ${found.item.episodeNumber}`
+    : found.item.title;
+}
+
+// Previous and Next at the foot of every title page. Crossing into another
+// phase says so in the small label, so the reader knows the page changed phase.
+function titlePagerHtml(found) {
+  const ids = pageSequence();
+  const i = ids.indexOf(found.item.id);
+  const side = (id, dir) => {
+    if (!id) return '<span class="pager-link is-empty" aria-hidden="true"></span>';
+    const to = findItem(id);
+    const crossing = to.phase.id !== found.phase.id ? ` &middot; ${to.phase.name}` : '';
+    const label = dir === 'prev' ? `&larr; Previous${crossing}` : `Next${crossing} &rarr;`;
+    return `<a class="pager-link pager-link--${dir}" href="#/watch/${id}">`
+      + `<span class="pager-kicker">${label}</span><span class="pager-title">${pageLabel(to)}</span></a>`;
+  };
+  return side(ids[i - 1], 'prev') + side(ids[i + 1], 'next');
 }
 
 function nextUnwatchedAfter(id) {
@@ -166,12 +210,15 @@ function watchingLabel(found) {
     : found.item.title;
 }
 
-// Fixed corner dock, visible on every screen; chips link to the flagged unit's page.
-// The label is dropped when two units are flagged so both chips fit the pill.
+// Fixed corner dock; chips link to the flagged unit's page. The label is dropped
+// when two units are flagged so both chips fit the pill. It stays off the menu,
+// which already shows the same flags as full-size resume cards, so showScreen()
+// re-runs this on every screen change.
 function renderNowWatching() {
   const dock = el('now-watching-dock');
   const found = watching.map(id => ({ id, hit: findItem(id) })).filter(w => w.hit);
-  if (!found.length) { dock.hidden = true; dock.innerHTML = ''; return; }
+  const onMenu = !el('screen-menu').hidden;
+  if (!found.length || onMenu) { dock.hidden = true; dock.innerHTML = ''; return; }
   dock.hidden = false;
   const label = found.length > 1 ? '' : '<span class="dock-label">Now watching</span>';
   dock.innerHTML = label + found.map(w =>
@@ -181,8 +228,16 @@ function renderNowWatching() {
 
 let lastRouteParts = [];
 
+// Where a character file's "Back to …" link goes: the title page or series
+// pop-up the reader followed a name from. Null when they came from the database.
+let charReturn = null;
+
 function route() {
+  // Note which series pop-up was open before closing it, so a character file
+  // opened from one of its name chips can link straight back to it
+  const modalWasOpen = el('modal-backdrop').classList.contains('open') ? modalSeriesId : null;
   closeModal(); // e.g. following a watchFor character link from inside the series modal
+  resetSearch();
   const hash = location.hash.replace(/^#\/?/, '');
   const parts = hash.split('/').filter(Boolean);
   const prev = lastRouteParts;
@@ -193,7 +248,7 @@ function route() {
     const found = findItem(parts[1]);
     // A series has no detail page of its own — send it to its phase list and
     // pop the episode picker, so "watch these first" chips work for shows too
-    if (found && !found.series && found.item.type === 'series' && found.item.released !== false) {
+    if (found && !found.series && found.item.type === 'series' && !isWip(found.item)) {
       activePhaseId = found.phase.id;
       showScreen('phase');
       renderPhase();
@@ -226,6 +281,14 @@ function route() {
   if (parts[0] === 'character' && parts[1]) {
     const character = charactersData.find(c => c.id === parts[1]);
     if (character) {
+      const fromTitle = prev[0] === 'watch' && prev[1] ? findItem(prev[1]) : null;
+      if (modalWasOpen && findItem(modalWasOpen)) {
+        charReturn = { hash: `watch/${modalWasOpen}`, label: findItem(modalWasOpen).item.title };
+      } else if (fromTitle) {
+        charReturn = { hash: `watch/${prev[1]}`, label: pageLabel(fromTitle) };
+      } else if (prev[0] !== 'character') {
+        charReturn = null;
+      }
       showScreen('character');
       renderCharacter(character);
       window.scrollTo(0, 0);
@@ -245,6 +308,17 @@ function route() {
       pendingSeriesModal = null;
       if (series) openEpisodeModal(series);
     }
+    // Coming back from a title page (the Back button or the browser's) puts
+    // that title's row in view instead of the top of the list. An episode page
+    // counts as its series' row. A row hidden by the current filter falls back
+    // to the top.
+    const from = prev[0] === 'watch' && prev[1] ? findItem(prev[1]) : null;
+    const rowId = from && from.phase.id === phase.id ? (from.series ? from.series.id : from.item.id) : null;
+    const row = rowId ? el('case-files').querySelector(`[data-entry-id="${rowId}"]`) : null;
+    if (row) {
+      row.scrollIntoView({ block: 'center' });
+      return;
+    }
   } else {
     activePhaseId = null;
     showScreen('menu');
@@ -259,6 +333,7 @@ function showScreen(name) {
   el('screen-detail').hidden = name !== 'detail';
   el('screen-characters').hidden = name !== 'characters';
   el('screen-character').hidden = name !== 'character';
+  renderNowWatching();
 }
 
 // Finds a movie or episode by id anywhere in the data, along with its parent phase
@@ -321,9 +396,18 @@ function watchForTagHtml(w) {
   return `<a class="chip" href="#/character/${charId}">${w.name}</a>`;
 }
 
+// A WIP title is listed but not open for tracking: it shows a WIP badge, cannot
+// be marked or flagged, and stays out of every count and of the flag's
+// auto-advance. Two data flags lead here. `released: false` is a title that is
+// not out yet (Avengers: Doomsday), and `wip: true` is one that is out but whose
+// entry has not been written (Daredevil: Born Again, Wonder Man).
+function isWip(entry) {
+  return entry.released === false || entry.wip === true;
+}
+
 // A "unit" is a movie, or one episode of a series — used for progress counts
 function unitCounts(entry) {
-  if (entry.released === false) return { watched: 0, total: 0 };
+  if (isWip(entry)) return { watched: 0, total: 0 };
   if (entry.type === 'series') {
     const episodes = seriesEpisodes(entry);
     const watched = episodes.reduce((n, ep) => n + (progress[ep.id]?.watched ? 1 : 0), 0);
@@ -332,9 +416,22 @@ function unitCounts(entry) {
   return { watched: progress[entry.id]?.watched ? 1 : 0, total: 1 };
 }
 
+// A "title" is one line in the phase list, so a movie, a special, or a whole
+// series however many episodes it holds. The menu and the phase header count
+// titles, because counting episodes put 119 under a tracker holding 51 things
+// to watch. unitCounts is still the episode-level count and still what the
+// "3 of 6 eps" label, the series pop-up and the resume card need, so the two
+// have to stay side by side.
+function titleCounts(entry) {
+  if (isWip(entry)) return { watched: 0, total: 0 };
+  const units = unitCounts(entry);
+  const done = units.total > 0 && units.watched === units.total;
+  return { watched: done ? 1 : 0, total: 1 };
+}
+
 function phaseCounts(phase) {
   return phase.movies.reduce((acc, entry) => {
-    const { watched, total } = unitCounts(entry);
+    const { watched, total } = titleCounts(entry);
     acc.watched += watched;
     acc.total += total;
     return acc;
@@ -377,6 +474,27 @@ function backdropSize() {
   return window.innerWidth > 1024 ? 'w1280' : 'w780';
 }
 
+// A phase carries its own `art: { backdrop }` in movies.json, pointing at the
+// film that is the main event of that phase. The cards are small, so w780 is
+// plenty even on a wide screen.
+// The same backdrop also sits behind the header on that phase's own list,
+// which is wider, so it asks for w1280.
+function phaseWashHtml(phase, size = 'w780') {
+  const path = phase.art && phase.art.backdrop;
+  return path ? washHtml(path, size) : '';
+}
+
+function washHtml(path, size) {
+  return `<span class="phase-wash"><img src="${TMDB_IMG}${size}${path}" alt=""`
+    + ` loading="lazy" decoding="async" onload="this.classList.add('is-loaded')"></span>`;
+}
+
+// The Database card on the menu. It is not a title, so the backdrop lives here
+// and not in movies.json. Both are Avengers: Endgame backdrops the user picked;
+// the colour lineup is on trial first, and the grey statue wall is the other.
+// const DATABASE_BACKDROP = '/wMFad1v8SwyVvrKXmsIkLhSxCEC.jpg';
+const DATABASE_BACKDROP = '/AsEbST0ArvAJQu4nfmlup9qxxR3.jpg';
+
 // 10c "card wash": the backdrop becomes a card-level layer that fades out
 // behind the content. Must be the FIRST child of the .dossier / #modal-content,
 // which must in turn carry `has-wash`.
@@ -390,11 +508,15 @@ function cardWashHtml(entry) {
 // The hero carries the poster and the title. Inside a washed card the hero
 // drops its own background, so no .title-hero__bg here — the wash does that job.
 // `artEntry` is the title the artwork belongs to (a series, for an episode).
-function titleHeroHtml(artEntry, titleText, kickerText, titleSize) {
+// `withFacts` adds the setting and time-skip chips. Movie pages and the series
+// pop-up leave them off, because "When this happens" in Before you watch says
+// the same thing two inches lower. Episode pages keep them, because an episode
+// has no setting of its own and its Before you watch never mentions the series'.
+function titleHeroHtml(artEntry, titleText, kickerText, titleSize, withFacts) {
   const chips = [];
-  if (artEntry.inUniverseSetting) chips.push(`<span class="chip chip--fact">Set: ${artEntry.inUniverseSetting}</span>`);
-  // long time-skip notes read badly as a chip; they're still in "When this happens"
-  if (artEntry.timeSkip && artEntry.timeSkip.length <= 60) {
+  if (withFacts && artEntry.inUniverseSetting) chips.push(`<span class="chip chip--fact">Set: ${artEntry.inUniverseSetting}</span>`);
+  // long time-skip notes read badly as a chip
+  if (withFacts && artEntry.timeSkip && artEntry.timeSkip.length <= 60) {
     chips.push(`<span class="chip chip--fact">${artEntry.timeSkip}</span>`);
   }
   return `
@@ -608,6 +730,260 @@ function resumeCardHtml(id) {
 }
 
 // The app bar is fixed to the top of every screen, so it refreshes on each route
+// --- Title search (top bar) ---
+// Searches titles only, never characters or episodes, and a result carries no
+// summary, so a search can never spoil anything. Every word typed has to match
+// the start of a word in the title or in one of the entry's `aliases`
+// ("gotg", "nwh"). An exact match comes first, then titles that start with the
+// search text, then the rest, each group in narrative order. Added 8 December 2026.
+
+const SEARCH_MAX = 8;
+const SEARCH_WORD = /[^\s\-–—:&\/,!?()]+/g;     // a word, split at hyphens
+const SEARCH_COMPOUND = /[^\s:&\/,!?()]+/g;     // a hyphenated name kept whole
+let searchIndexCache = null;
+let searchHits = [];
+let searchActive = -1;
+
+function searchNorm(text) {
+  return text.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+}
+
+function escapeHtml(text) {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// The words of a title with their positions, so a match can be highlighted in
+// the original text. A hyphenated name also counts as one joined word, so
+// "spiderman" finds Spider-Man as well as "spider man" does.
+function searchTokens(text) {
+  const tokens = [];
+  for (const m of text.matchAll(SEARCH_WORD)) {
+    const norm = searchNorm(m[0]);
+    if (norm) tokens.push({ start: m.index, norm });
+  }
+  for (const m of text.matchAll(SEARCH_COMPOUND)) {
+    if (!/[-–]/.test(m[0])) continue;
+    const norm = searchNorm(m[0]);
+    if (norm) tokens.push({ start: m.index, norm });
+  }
+  return tokens;
+}
+
+// The title as one plain string, for the "starts with" test. A leading "The"
+// is optional, so "avengers" ranks The Avengers with the other Avengers films.
+function searchFlats(text) {
+  const flat = t => [...t.matchAll(SEARCH_WORD)].map(m => searchNorm(m[0])).filter(Boolean).join(' ');
+  const a = flat(text);
+  const b = flat(text.replace(/[-–]/g, ''));
+  return [...new Set([a, b, a.replace(/^the /, ''), b.replace(/^the /, '')])];
+}
+
+function searchWords(query) {
+  return query.split(/[\s\-–—]+/).map(searchNorm).filter(Boolean);
+}
+
+function searchIndex() {
+  if (searchIndexCache) return searchIndexCache;
+  searchIndexCache = [];
+  let order = 0;
+  phasesData.forEach(phase => {
+    [...phase.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder).forEach(entry => {
+      const aliases = entry.aliases || [];
+      searchIndexCache.push({
+        entry, phase, order: order++,
+        tokens: searchTokens(entry.title),
+        aliasTokens: aliases.flatMap(searchTokens),
+        flats: [entry.title, ...aliases].flatMap(searchFlats)
+      });
+    });
+  });
+  return searchIndexCache;
+}
+
+function searchTitles(query) {
+  const words = searchWords(query);
+  if (!words.length) return [];
+  const flatQuery = words.join(' ');
+  const hits = [];
+  searchIndex().forEach(it => {
+    const all = it.tokens.concat(it.aliasTokens);
+    if (!words.every(w => all.some(t => t.norm.startsWith(w)))) return;
+    hits.push({
+      it, words,
+      exact: it.flats.some(f => f === flatQuery),
+      starts: it.flats.some(f => f.startsWith(flatQuery))
+    });
+  });
+  // An exact title or alias match leads, so "ff" puts The Fantastic Four
+  // ahead of Far From Home ("ffh")
+  hits.sort((a, b) => (b.exact - a.exact) || (b.starts - a.starts) || (a.it.order - b.it.order));
+  return hits.slice(0, SEARCH_MAX);
+}
+
+// The title with each typed word's matching start wrapped in <mark>
+function searchHighlight(title, tokens, words) {
+  const marks = new Array(title.length).fill(false);
+  words.forEach(w => tokens.forEach(t => {
+    if (!t.norm.startsWith(w)) return;
+    let i = t.start;
+    let n = 0;
+    while (i < title.length && n < w.length) {
+      if (searchNorm(title[i])) n++;
+      marks[i++] = true;
+    }
+  }));
+  let out = '';
+  let open = false;
+  for (let i = 0; i < title.length; i++) {
+    if (marks[i] !== open) { out += marks[i] ? '<mark>' : '</mark>'; open = marks[i]; }
+    out += escapeHtml(title[i]);
+  }
+  return open ? out + '</mark>' : out;
+}
+
+// Whether a whole title is watched: a series counts only when every episode is
+// ticked, and an unreleased or unwritten title never does
+function entryWatched(entry) {
+  const { watched, total } = unitCounts(entry);
+  return total > 0 && watched === total;
+}
+
+function entryFlagged(entry) {
+  if (watching.includes(entry.id)) return true;
+  return entry.type === 'series' && !isWip(entry) && seriesEpisodes(entry).some(ep => watching.includes(ep.id));
+}
+
+function searchStatusHtml(entry) {
+  if (entry.released === false) return '<span class="search-status search-status--soon">Coming soon</span>';
+  if (entryFlagged(entry)) return '<span class="search-status search-status--watching">&#9654; Watching</span>';
+  if (entryWatched(entry)) return '<span class="search-status search-status--watched">&#10003; Watched</span>';
+  return '';
+}
+
+function renderSearch() {
+  const input = el('search-input');
+  const list = el('search-results');
+  if (!searchWords(input.value).length) { closeSearchList(); return; }
+  searchHits = searchTitles(input.value);
+  searchActive = searchHits.length ? 0 : -1;
+  list.innerHTML = searchHits.length
+    ? searchHits.map(({ it, words }, i) => {
+      const e = it.entry;
+      const badge = e.type === 'series' ? '<span class="badge">Series</span>'
+        : (e.type === 'special' ? '<span class="badge">Special</span>' : '');
+      return `<a class="search-result" id="search-opt-${i}" role="option" href="#/watch/${e.id}" data-index="${i}">
+          ${posterHtml(e, 'w92', 34, 51, 'search-result__art')}
+          <span class="search-result__text">
+            <span class="search-result__title">${searchHighlight(e.title, it.tokens, words)}</span>
+            <span class="search-result__meta">${it.phase.name}${badge}</span>
+          </span>
+          ${searchStatusHtml(e)}
+        </a>`;
+    }).join('')
+    : '<p class="search-empty">No titles match</p>';
+  list.hidden = false;
+  input.setAttribute('aria-expanded', 'true');
+  markSearchActive();
+}
+
+function markSearchActive() {
+  const input = el('search-input');
+  el('search-results').querySelectorAll('.search-result').forEach((a, i) => {
+    const on = i === searchActive;
+    a.classList.toggle('is-active', on);
+    a.setAttribute('aria-selected', String(on));
+    if (on) a.scrollIntoView({ block: 'nearest' });
+  });
+  if (searchActive >= 0) input.setAttribute('aria-activedescendant', `search-opt-${searchActive}`);
+  else input.removeAttribute('aria-activedescendant');
+}
+
+function searchOpen() {
+  return !el('search-results').hidden;
+}
+
+function closeSearchList() {
+  const list = el('search-results');
+  list.hidden = true;
+  list.innerHTML = '';
+  searchHits = [];
+  searchActive = -1;
+  el('search-input').setAttribute('aria-expanded', 'false');
+  el('search-input').removeAttribute('aria-activedescendant');
+}
+
+// Clears the box and, on a phone, folds it back into the icon
+function resetSearch() {
+  el('search-input').value = '';
+  closeSearchList();
+  el('app-bar').classList.remove('is-searching');
+}
+
+function bindSearch() {
+  const input = el('search-input');
+  input.addEventListener('input', renderSearch);
+  input.addEventListener('focus', () => { if (input.value) renderSearch(); });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      if (searchOpen()) closeSearchList();
+      else { resetSearch(); input.blur(); }
+      return;
+    }
+    if (!searchOpen() || !searchHits.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      const n = searchHits.length;
+      searchActive = (searchActive + (e.key === 'ArrowDown' ? 1 : n - 1)) % n;
+      markSearchActive();
+    } else if (e.key === 'Enter' && searchActive >= 0) {
+      e.preventDefault();
+      const id = searchHits[searchActive].it.entry.id;
+      resetSearch();
+      input.blur();
+      location.hash = `#/watch/${id}`;
+    }
+  });
+  // Following a result: the hash change does the navigating
+  el('search-results').addEventListener('click', (e) => {
+    if (e.target.closest('.search-result')) { resetSearch(); input.blur(); }
+  });
+  el('search-results').addEventListener('mousemove', (e) => {
+    const a = e.target.closest('.search-result');
+    if (a && Number(a.dataset.index) !== searchActive) { searchActive = Number(a.dataset.index); markSearchActive(); }
+  });
+  // Phones: the icon opens the box over the wordmark, and the cross folds it away
+  el('search-toggle').addEventListener('click', () => {
+    el('app-bar').classList.add('is-searching');
+    input.focus();
+  });
+  el('search-close').addEventListener('click', resetSearch);
+  // Clicking anywhere else closes the dropdown (and folds the phone box)
+  document.addEventListener('pointerdown', (e) => {
+    if (el('app-search').contains(e.target)) return;
+    if (searchOpen()) closeSearchList();
+    if (!input.value) el('app-bar').classList.remove('is-searching');
+  });
+}
+
+// Left and right arrows on a title page do what the Previous and Next cards
+// at its foot do. Ignored while typing, with a modifier held, or with the
+// series pop-up or the search dropdown open.
+function bindTitleArrows() {
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (el('screen-detail').hidden) return;
+    const t = e.target;
+    if (t && t.closest && (t.closest('input, textarea, select') || t.isContentEditable)) return;
+    if (el('modal-backdrop').classList.contains('open') || searchOpen()) return;
+    const link = el('title-pager').querySelector(e.key === 'ArrowLeft' ? '.pager-link--prev' : '.pager-link--next');
+    if (!link) return;
+    e.preventDefault();
+    location.hash = link.getAttribute('href');
+  });
+}
+
 function renderAppBar() {
   const overall = overallCounts();
   el('app-bar-sub').textContent = `Narrative order · ${overall.watched} / ${overall.total}`;
@@ -618,7 +994,6 @@ function renderMenu() {
 
   el('overall-fill').style.width = `${pct(overall.watched, overall.total)}%`;
   el('overall-count').textContent = `${overall.watched} / ${overall.total} watched`;
-  el('menu-kicker').textContent = `${phasesData.length} phases · ${overall.total} titles in story order`;
 
   el('resume-slot').innerHTML = watching.map(resumeCardHtml).join('');
 
@@ -629,10 +1004,13 @@ function renderMenu() {
     const { watched, total } = phaseCounts(phase);
     const isComplete = total > 0 && watched === total;
 
+    const wash = phaseWashHtml(phase);
+
     const card = document.createElement('a');
-    card.className = 'phase-card' + (isComplete ? ' is-complete' : '');
+    card.className = 'phase-card' + (isComplete ? ' is-complete' : '') + (wash ? ' has-wash' : '');
     card.href = `#/${phase.id}`;
     card.innerHTML = `
+      ${wash}
       <span class="phase-index">${ROMAN[i] || i + 1}</span>
       <span class="phase-name">${phase.name}</span>
       <p class="phase-sub">${phase.label}</p>
@@ -645,6 +1023,12 @@ function renderMenu() {
   });
 
   el('menu-character-count').textContent = `${charactersData.length} files`;
+
+  const dbCard = document.querySelector('.db-link');
+  if (dbCard && !dbCard.querySelector('.phase-wash')) {
+    dbCard.insertAdjacentHTML('afterbegin', washHtml(DATABASE_BACKDROP, 'w1280'));
+    dbCard.classList.add('has-wash');
+  }
 }
 
 // Monogram fallback for characters with no photo yet. The tint is hashed from the
@@ -725,7 +1109,7 @@ function firstPhaseIndex(c) {
 // Every released title, in narrative order, for the datalist
 function browsableTitles() {
   return phasesData.flatMap(p =>
-    [...p.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder).filter(m => m.released !== false)
+    [...p.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder).filter(m => !isWip(m))
   );
 }
 
@@ -872,6 +1256,15 @@ function renderCharacters() {
 // the list itself reveals nothing. Each row's state is driven by the *user's* progress:
 // brass where they've finished the phase, crimson "NOT SEEN" where they haven't.
 function renderCharacter(c) {
+  // "Back to Loki: Season 1" ahead of "Database", when the reader came here
+  // from a name chip on a title page or in a series pop-up
+  const nav = el('character-nav');
+  nav.querySelectorAll('.nav-btn').forEach(n => n.remove());
+  if (charReturn) {
+    nav.insertAdjacentHTML('afterbegin',
+      `<a class="nav-btn nav-btn--return" href="#/${charReturn.hash}">&larr; Back to ${charReturn.label}</a>`);
+  }
+
   el('character-content').innerHTML = `
     <div class="char-head">
       <div class="portrait-frame">${portraitInnerHtml(c, 'font-size:52px')}</div>
@@ -932,7 +1325,7 @@ let phaseFilter = 'all';
 
 const PHASE_FILTERS = [
   { id: 'all', label: 'All', test: () => true },
-  { id: 'unwatched', label: 'Unwatched', test: e => e.released !== false && entryCounts(e).watched < entryCounts(e).total },
+  { id: 'unwatched', label: 'Unwatched', test: e => !isWip(e) && entryCounts(e).watched < entryCounts(e).total },
   { id: 'watched', label: 'Watched', test: e => { const c = entryCounts(e); return c.total > 0 && c.watched === c.total; } },
   { id: 'series', label: 'Series', test: e => e.type === 'series' }
 ];
@@ -941,15 +1334,41 @@ function entryCounts(entry) {
   return unitCounts(entry);
 }
 
-// "2021 · series · 3 of 6 eps"
-function caseMetaText(entry) {
-  const kind = entry.type === 'series' ? 'series' : (entry.type === 'special' ? 'special' : 'film');
-  const bits = [entry.year, kind];
-  if (entry.type === 'series' && entry.released !== false) {
-    const { watched, total } = unitCounts(entry);
-    bits.push(`${watched} of ${total} eps`);
+// The line under a title in the phase list. Only a series has one, "3 of 9
+// episodes"; the kind already shows as the SERIES / SPECIAL badge beside the
+// title, and the release year was taken off on 8 December 2026.
+function caseMetaHtml(entry) {
+  if (entry.type !== 'series' || isWip(entry)) return '';
+  const { watched, total } = unitCounts(entry);
+  return `<span class="case-meta">${watched} of ${total} episode${total === 1 ? '' : 's'}</span>`;
+}
+
+// Inline icons for the two round buttons on each phase-list row. currentColor,
+// so the on/off colours come from CSS.
+const ICON_FLAG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/><path d="M4.3 2.2h8.4l-2 3.3 2 3.3H4.3z" fill="currentColor"/></svg>';
+const ICON_CHECK = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>';
+
+// Marks every episode of a series watched (or unwatched) from the phase list,
+// then moves the flag along the same way a single title does: a flag sitting on
+// any of its episodes jumps to whatever comes after the series, and with no
+// flags at all, one is started there.
+async function setSeriesWatched(series, nowWatched) {
+  const eps = seriesEpisodes(series);
+  for (const ep of eps) {
+    if (!!progress[ep.id]?.watched !== nowWatched) {
+      progress[ep.id] = await updateProgress(ep.id, { watched: nowWatched });
+    }
   }
-  return bits.join(' · ');
+  if (!nowWatched || !eps.length) return;
+  const next = nextUnwatchedAfter(eps[eps.length - 1].id);
+  const flagged = watching.filter(id => eps.some(ep => ep.id === id));
+  if (flagged.length) {
+    await setWatching(watching
+      .map(w => (w === flagged[0] ? next : (flagged.includes(w) ? null : w)))
+      .filter(Boolean).slice(0, 2));
+  } else if (!watching.length && next) {
+    await setWatching([next]);
+  }
 }
 
 function phaseNavHtml(phase) {
@@ -995,6 +1414,13 @@ function renderPhase() {
   el('phase-kicker').textContent = phase.name;
   el('phase-title').textContent = phase.label;
 
+  // The phase's home-card backdrop, behind the header
+  const head = el('phase-head');
+  head.querySelectorAll('.phase-wash').forEach(w => w.remove());
+  const headWash = phaseWashHtml(phase, 'w1280');
+  head.classList.toggle('has-wash', !!headWash);
+  if (headWash) head.insertAdjacentHTML('afterbegin', headWash);
+
   // Phase-to-phase nav sits after the (statically bound) back button
   const nav = el('phase-nav');
   nav.querySelectorAll('.nav-btn').forEach(n => n.remove());
@@ -1006,9 +1432,10 @@ function renderPhase() {
 
   const entries = [...phase.movies].sort((a, b) => a.narrativeOrder - b.narrativeOrder);
 
-  // Phase progress always reflects the whole phase, not the current filter
+  // Phase progress always reflects the whole phase, not the current filter, and
+  // counts titles so the header matches the number on the phase card that led here
   const totals = entries.reduce((acc, e) => {
-    const { watched, total } = unitCounts(e);
+    const { watched, total } = titleCounts(e);
     acc.watched += watched;
     acc.total += total;
     return acc;
@@ -1032,13 +1459,13 @@ function renderPhase() {
 
   shown.forEach(entry => {
     const isSeries = entry.type === 'series';
-    const isUnreleased = entry.released === false;
+    const isUnreleased = isWip(entry);
     const { watched, total } = unitCounts(entry);
     const isWatched = total > 0 && watched === total;
     const isCurrent = !isUnreleased && isCurrentlyWatching(entry);
-    const p = progress[entry.id] || {};
 
     const card = document.createElement('a');
+    card.dataset.entryId = entry.id; // route() scrolls back to this row
     card.className = 'case-card'
       + (isUnreleased ? ' is-unreleased' : '')
       + (isCurrent ? ' is-watching' : (isWatched ? ' is-watched' : ''));
@@ -1051,39 +1478,42 @@ function renderPhase() {
     }
 
     let typeBadge = '';
-    if (isUnreleased) typeBadge = '<span class="badge badge--muted">Not yet released</span>';
+    if (isUnreleased) typeBadge = '<span class="badge badge--muted">WIP</span>';
     else if (isSeries) typeBadge = '<span class="badge">Series</span>';
     else if (entry.type === 'special') typeBadge = '<span class="badge">Special</span>';
 
-    const rating = p.rating ? `<span class="case-rating">${formatRating(p.rating)}</span>` : '';
-    let statusHtml;
-    if (isUnreleased) statusHtml = '';
-    else if (isCurrent) statusHtml = `<span class="badge badge--crimson">&#9654; Watching</span>${rating}`;
-    else if (isWatched) statusHtml = `<span class="stamp">Watched</span>${rating}`;
-    else statusHtml = rating || '<span class="case-dash">&mdash;</span>';
+    // Two round buttons on the right, each with its label underneath, and the
+    // rating (when there is one) to the left of them. They replaced the Watched
+    // stamp and the small flag pin on 8 December 2026. A WIP row gets none.
+    const rating = progress[entry.id]?.rating;
+    const actionsHtml = isUnreleased ? '' : `
+      <span class="case-actions">
+        ${rating ? `<span class="case-rating" title="Your rating">${formatRating(rating)}</span>` : ''}
+        <button class="row-act row-act--flag${isCurrent ? ' is-on' : ''}" type="button" data-act="flag"
+          aria-pressed="${isCurrent}" aria-label="${isCurrent ? 'Stop watching' : 'Flag as currently watching'}">
+          <span class="row-act__icon">${ICON_FLAG}</span><span class="row-act__label">Watching</span>
+        </button>
+        <button class="row-act row-act--check${isWatched ? ' is-on' : ''}" type="button" data-act="check"
+          aria-pressed="${isWatched}" aria-label="${isWatched ? 'Mark as not watched' : 'Mark as watched'}">
+          <span class="row-act__icon">${ICON_CHECK}</span><span class="row-act__label">${isWatched ? 'Watched' : 'Mark watched'}</span>
+        </button>
+      </span>`;
 
     card.innerHTML = `
       <span class="case-num">${entry.narrativeOrder}</span>
       ${posterHtml(entry, 'w92', 52, 78)}
       <span class="case-main">
         <span class="case-titleline"><span class="case-title">${entry.title}</span>${typeBadge}</span>
-        <span class="case-meta">${caseMetaText(entry)}</span>
+        ${caseMetaHtml(entry)}
       </span>
-      <span class="case-status">${statusHtml}</span>
+      ${actionsHtml}
     `;
 
-    // Pin toggle: flag/unflag straight from the list without opening the page.
-    // For a series, "flag" means its first unwatched episode; "unflag" clears
-    // any flagged episode it contains.
-    if (isUnreleased) {
-      card.insertAdjacentHTML('beforeend', '<span class="pin-btn" aria-hidden="true"></span>');
-    } else {
-      const pin = document.createElement('button');
-      pin.type = 'button';
-      pin.className = 'pin-btn' + (isCurrent ? ' is-active' : '');
-      pin.setAttribute('aria-label', isCurrent ? 'Unflag currently watching' : 'Flag as currently watching');
-      pin.textContent = '⚑';
-      pin.addEventListener('click', async (e) => {
+    if (!isUnreleased) {
+      // Flag: straight from the list without opening the page. For a series,
+      // "flag" means its first unwatched episode; "unflag" clears any flagged
+      // episode it contains.
+      card.querySelector('[data-act="flag"]').addEventListener('click', async (e) => {
         e.preventDefault();
         e.stopPropagation();
         if (isSeries) {
@@ -1099,7 +1529,16 @@ function renderPhase() {
         }
         renderPhase();
       });
-      card.appendChild(pin);
+
+      // Check: a series ticks (or unticks) every episode at once.
+      card.querySelector('[data-act="check"]').addEventListener('click', async (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (isSeries) await setSeriesWatched(entry, !isWatched);
+        else await setWatchedWithFlagAdvance(entry.id, !isWatched);
+        renderAppBar();
+        renderPhase();
+      });
     }
 
     container.appendChild(card);
@@ -1122,8 +1561,6 @@ function whenText(entry) {
 
 // The spoiler-free orientation panel. Its "No spoilers" label is a contract —
 // only put things in here that can't reveal an event from the title itself.
-// "Watch these first" chips — each is an entry id from movies.json, so the label
-// and link come straight from the referenced title
 // "Watch these first" chips. Same rule as the optional row below: an entry id
 // links to that title, anything else (Logan, the Deadpool films) is a hard
 // prerequisite that simply isn't in this tracker, so it renders as a plain chip.
@@ -1133,7 +1570,7 @@ function prereqChipHtml(id) {
   return `<span class="chip chip--fact">${id}</span>`;
 }
 
-// "Helps, but optional" chips. An item that matches an entry id links to that
+// "Additional viewing" chips. An item that matches an entry id links to that
 // title; anything else (films outside this tracker) renders as a plain chip.
 function optionalChipHtml(value) {
   const found = findItem(value);
@@ -1141,15 +1578,45 @@ function optionalChipHtml(value) {
   return `<span class="chip chip--fact">${value}</span>`;
 }
 
+// Three accepted shapes. An array renders as chips (the usual case); a plain
+// string still renders as prose; { note, items, after } puts a line of prose
+// above the chips, and `after: true` says the viewing comes after this title.
+function additionalViewingHtml(ov) {
+  let body;
+  if (Array.isArray(ov)) {
+    body = `<div class="bw-prereq">${ov.map(optionalChipHtml).join('')}</div>`;
+  } else if (typeof ov === 'object') {
+    body = (ov.note ? `<p class="bw-note">${ov.note}</p>` : '')
+      + `<div class="bw-prereq">${(ov.items || []).map(optionalChipHtml).join('')}</div>`;
+  } else {
+    body = `<p style="margin-top:8px">${ov}</p>`;
+  }
+  return `<div><p class="kicker">Additional viewing</p>${body}</div>`;
+}
+
+// Order, settled 8 December 2026: When this happens always leads, then what to
+// watch beforehand, then the context, and anything watched afterwards sits at
+// the very end. Additional viewing goes second (under Watch these first) by
+// default and at the bottom when it carries `after: true` (Black Panther's Eyes
+// of Wakanda, the Agents of S.H.I.E.L.D. runs).
 function beforeWatchHtml(entry) {
   const blocks = [];
   const bw = entry.beforeWatch || {};
+  const ov = entry.optionalViewing;
+  const ovAfter = !!(ov && typeof ov === 'object' && !Array.isArray(ov) && ov.after);
   const when = whenText(entry);
   if (when) {
     blocks.push(`<div><p class="kicker">When this happens</p><p style="margin-top:8px">${when}</p></div>`);
   }
+  if (bw.watchFirst && bw.watchFirst.length) {
+    blocks.push(`<div><p class="kicker">Watch these first</p>
+      <div class="bw-prereq">${bw.watchFirst.map(prereqChipHtml).join('')}</div></div>`);
+  }
+  if (ov && !ovAfter) blocks.push(additionalViewingHtml(ov));
   if (bw.context) {
-    blocks.push(`<div><p class="kicker">What you need to know going in</p><p style="margin-top:8px">${bw.context}</p></div>`);
+    // "Context". It was "What you need to know going in", then briefly "Where
+    // things stand", both on 8 December 2026.
+    blocks.push(`<div><p class="kicker">Context</p><p style="margin-top:8px">${bw.context}</p></div>`);
   }
   // The chip row sits inside "Before you watch", so it's bound by the same
   // no-spoilers contract as everything else in here: naming someone can itself
@@ -1160,27 +1627,7 @@ function beforeWatchHtml(entry) {
     blocks.push(`<div><p class="kicker">People &amp; things to watch for</p>
       <div class="chip-row" style="margin-top:10px">${namable.map(watchForTagHtml).join('')}</div></div>`);
   }
-  if (bw.watchFirst && bw.watchFirst.length) {
-    blocks.push(`<div><p class="kicker">Watch these first</p>
-      <div class="bw-prereq">${bw.watchFirst.map(prereqChipHtml).join('')}</div></div>`);
-  }
-  if (entry.optionalViewing) {
-    // Three accepted shapes. An array renders as chips (the usual case); a plain
-    // string still renders as prose; { note, items } puts a line of prose above
-    // the chips, which is how an entry says these are watched *after* this film
-    // rather than before it — the default reading of the heading.
-    const ov = entry.optionalViewing;
-    let body;
-    if (Array.isArray(ov)) {
-      body = `<div class="bw-prereq">${ov.map(optionalChipHtml).join('')}</div>`;
-    } else if (typeof ov === 'object') {
-      body = (ov.note ? `<p class="bw-note">${ov.note}</p>` : '')
-        + `<div class="bw-prereq">${(ov.items || []).map(optionalChipHtml).join('')}</div>`;
-    } else {
-      body = `<p style="margin-top:8px">${ov}</p>`;
-    }
-    blocks.push(`<div><p class="kicker">Helps, but optional</p>${body}</div>`);
-  }
+  if (ov && ovAfter) blocks.push(additionalViewingHtml(ov));
   if (!blocks.length) return '';
   return `
     <section class="before-watch">
@@ -1195,13 +1642,14 @@ function beforeWatchHtml(entry) {
 
 // A collapsed disclosure panel. The body is always in the DOM but hidden, so the
 // button is never left at aria-expanded="true" with nothing beneath it.
-function revealPanelHtml(kind, uid, label, bodyHtml) {
+// extraHtml sits at the right-hand end of the bar (the spoiler-safety note)
+function revealPanelHtml(kind, uid, label, bodyHtml, extraHtml = '') {
   if (!bodyHtml) return '';
   const btnCls = kind === 'spoiler' ? 'spoiler-toggle spoiler-toggle--head' : 'deepdive-toggle deepdive-toggle--head';
   const panelCls = kind === 'spoiler' ? 'reveal-panel reveal-panel--spoiler' : 'reveal-panel';
   return `
     <section class="deep-panel">
-      <button class="${btnCls}" type="button" aria-expanded="false" data-reveal="${uid}" data-label="${label}">&#9654; ${label}</button>
+      <button class="${btnCls}" type="button" aria-expanded="false" data-reveal="${uid}" data-label="${label}"><span class="reveal-label">&#9654; ${label}</span>${extraHtml}</button>
       <div class="${panelCls}" data-reveal-body="${uid}" hidden>${bodyHtml}</div>
     </section>
   `;
@@ -1214,9 +1662,50 @@ function bindReveals(container) {
       const isOpen = btn.getAttribute('aria-expanded') === 'true';
       btn.setAttribute('aria-expanded', String(!isOpen));
       body.hidden = isOpen;
-      btn.innerHTML = `${isOpen ? '&#9654;' : '&#9660;'} ${btn.dataset.label}`;
+      (btn.querySelector('.reveal-label') || btn).innerHTML = `${isOpen ? '&#9654;' : '&#9660;'} ${btn.dataset.label}`;
     });
   });
+  container.querySelectorAll('[data-more]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const rest = container.querySelector(`[data-more-body="${btn.dataset.more}"]`);
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      rest.hidden = isOpen;
+      btn.textContent = isOpen ? 'More' : 'Less';
+    });
+  });
+}
+
+// Splits a plot after its first `keep` sentences. A full stop only ends a
+// sentence when the next word starts with a capital, and never after a title
+// abbreviation (Ms. Marvel, Dr. Strange, Vol. 3) or a dotted acronym
+// (S.H.I.E.L.D., U.S.). Missing a real boundary only makes the preview a
+// sentence longer, so the rules lean towards not cutting.
+const PLOT_ABBREV = /\b(?:Dr|Mr|Mrs|Ms|St|Jr|Sr|Vol|vs|Lt|Col|Gen|Sgt|Capt|Prof|Mt|No)\.$/;
+const PLOT_ACRONYM = /(?:^|[^A-Za-z])(?:[A-Z]\.)+$/;
+function splitPlot(text, keep) {
+  const re = /[.!?]["')\]]?\s+(?=["'(A-Z0-9])/g;
+  let count = 0;
+  let m;
+  while ((m = re.exec(text))) {
+    const upToStop = text.slice(0, m.index + 1);
+    if (PLOT_ABBREV.test(upToStop) || PLOT_ACRONYM.test(upToStop)) continue;
+    if (++count === keep) {
+      const cut = m.index + m[0].length;
+      return [text.slice(0, cut).trimEnd(), text.slice(cut)];
+    }
+  }
+  return [text, ''];
+}
+
+// "Full plot" opens on its first two sentences with a More button for the
+// rest, which stays in the DOM behind `hidden` and continues the same paragraph.
+// A plot only a little longer than the preview is shown whole.
+function plotHtml(plot, uid) {
+  const [lead, rest] = splitPlot(plot, 2);
+  if (rest.length < 120) return `<p style="margin-top:6px">${plot}</p>`;
+  return `<p style="margin-top:6px">${lead}<span class="plot-rest" data-more-body="${uid}" hidden> ${rest}</span>`
+    + ` <button class="plot-more" type="button" aria-expanded="false" data-more="${uid}">More</button></p>`;
 }
 
 // Tier one of the spoiler system: everything that happens *in this title*.
@@ -1225,13 +1714,44 @@ function deepDivePanelHtml(entry, noun) {
   const dd = entry.deepDive || {};
   const inTitle = (entry.watchFor || []).filter(w => w.thisFilm);
   const parts = [
-    dd.plot ? `<div><p class="kicker">The full plot</p><p style="margin-top:6px">${dd.plot}</p></div>` : '',
+    dd.plot ? `<div><p class="kicker">Full plot</p>${plotHtml(dd.plot, `plot-${entry.id}`)}</div>` : '',
     dd.significance ? `<div><p class="kicker">Why it matters</p><p style="margin-top:6px">${dd.significance}</p></div>` : '',
     dd.orderNote ? `<div><p class="kicker">Why this order</p><p style="margin-top:6px">${dd.orderNote}</p></div>` : '',
-    inTitle.length ? `<div><p class="kicker">What to watch for, in this ${noun}</p>
-      <ul class="detail-list">${inTitle.map(w => `<li><span class="term">${w.name}:</span> ${w.thisFilm}</li>`).join('')}</ul></div>` : ''
+    inTitle.length ? `<div><p class="kicker">Who and what matters</p>
+      <ul class="detail-list">${inTitle.map(w => `<li><span class="term term--gold">${w.name}:</span> ${w.thisFilm}</li>`).join('')}</ul></div>` : ''
   ].join('');
   return revealPanelHtml('deepdive', `dd-${entry.id}`, `Plot &amp; context: spoilers for this ${noun}`, parts);
+}
+
+// --- Is "Spoilers for future films" safe for this reader? ---
+// "Loki" in a spoils tag means both seasons. Every other part of a tag is an
+// exact entry title, which npm run check enforces.
+const SPOILS_SHORTHAND = { Loki: ['loki', 'loki-s2'] };
+
+function spoilsEntries(part) {
+  if (SPOILS_SHORTHAND[part]) {
+    return SPOILS_SHORTHAND[part].map(id => findItem(id)).filter(Boolean).map(f => f.item);
+  }
+  return phasesData.flatMap(p => p.movies.filter(e => e.title === part));
+}
+
+// The note on the closed bar. It gives a count only, never the titles,
+// because the list itself could hint at what the panel says.
+function spoilerSafetyHtml(ownerId, items) {
+  const mentioned = new Map();
+  items.forEach(w => (w.spoils || '').split('/').map(s => s.trim()).filter(Boolean).forEach(part => {
+    const found = spoilsEntries(part);
+    if (!found.length) {
+      console.warn(`${ownerId}: spoils tag "${part}" matches no title, so it is left out of the count`);
+      return;
+    }
+    found.forEach(e => mentioned.set(e.id, e));
+  }));
+  if (!mentioned.size) return '';
+  const unseen = [...mentioned.values()].filter(e => !entryWatched(e)).length;
+  return unseen
+    ? `<span class="spoil-safety spoil-safety--unseen">Mentions ${unseen} title${unseen === 1 ? '' : 's'} you haven't seen</span>`
+    : `<span class="spoil-safety spoil-safety--safe">Safe for you, you've seen everything this mentions</span>`;
 }
 
 // Tier two: what these people and things mean for titles you haven't reached yet.
@@ -1239,9 +1759,10 @@ function futureSpoilersPanelHtml(entry) {
   const items = (entry.watchFor || []).filter(w => w.future);
   if (!items.length) return '';
   const body = `<ul class="detail-list">${items.map(w =>
-    `<li><span class="term">${w.name}:</span> ${w.future}${w.spoils ? ` <span class="spoils-tag">Spoils: ${w.spoils}</span>` : ''}</li>`
+    `<li><span class="term term--gold">${w.name}:</span> ${w.future}${w.spoils ? ` <span class="spoils-tag">Spoils: ${w.spoils}</span>` : ''}</li>`
   ).join('')}</ul>`;
-  return revealPanelHtml('spoiler', `sp-${entry.id}`, 'Spoilers for future films', body);
+  return revealPanelHtml('spoiler', `sp-${entry.id}`, 'Spoilers for future films', body,
+    spoilerSafetyHtml(entry.id, items));
 }
 
 // Static warning for the rare title whose credit scene reveals something from a later
@@ -1301,8 +1822,11 @@ async function setWatchedWithFlagAdvance(id, nowWatched) {
 // Set when navigating back from an episode page, so the phase list reopens the
 // series pop-up the episode came from instead of dumping you on the bare list.
 let pendingSeriesModal = null;
+// The series the pop-up is showing, read by route() before it closes the pop-up
+let modalSeriesId = null;
 
 function openEpisodeModal(series, openSeasons) {
+  modalSeriesId = series.id;
   const content = el('modal-content');
   const sp = progress[series.id] || {};
   const eps = seriesEpisodes(series);
@@ -1322,7 +1846,7 @@ function openEpisodeModal(series, openSeasons) {
     ${cardWashHtml(series)}
     <button id="modal-close" type="button" aria-label="Close">&#10005;</button>
 
-    ${titleHeroHtml(series, series.title, seasonLabel, 30)}
+    ${titleHeroHtml(series, series.title, seasonLabel, 30, false)}
 
     <div class="progress progress--sm">
       <span class="progress-track"><span class="progress-fill" style="width:${pct(watchedCount, eps.length)}%"></span></span>
@@ -1494,7 +2018,7 @@ function detailNav(backLabel, backAction, extraHtml) {
 function renderDetail(found) {
   const { item, phase, series, season } = found;
   const p = progress[item.id] || {};
-  const isUnreleased = item.released === false;
+  const isUnreleased = isWip(item);
   const isFlagged = watching.includes(item.id);
   const rerender = () => renderDetail(found);
 
@@ -1517,10 +2041,10 @@ function renderDetail(found) {
   // the season now lives in the series title, so don't repeat it here
   const kindLabel = series
     ? `${series.title} &middot; Episode ${item.episodeNumber}`
-    : `${item.type === 'special' ? 'Special' : 'Movie'} &middot; ${item.year}`;
+    : `${item.type === 'special' ? 'Special' : (item.type === 'series' ? 'Series' : 'Movie')} &middot; ${item.year}`;
 
   const controlsHtml = isUnreleased
-    ? `<div class="note note--muted"><span class="note__label">Not yet released</span>${item.expectedRelease ? `Expected ${item.expectedRelease}. ` : ''}Check back after it premieres to log it here.</div>`
+    ? `<div class="note note--muted"><span class="note__label">WIP</span>${item.released === false && item.expectedRelease ? `Expected ${item.expectedRelease}. ` : ''}This entry is still being written.</div>`
     : `
       <div class="controls-row">
         <button class="btn btn--primary${p.watched ? ' is-active' : ''}" id="watch-toggle-btn" type="button">
@@ -1542,7 +2066,7 @@ function renderDetail(found) {
   card.insertAdjacentHTML('afterbegin', cardWashHtml(artEntry));
 
   el('detail-content').innerHTML = `
-    ${titleHeroHtml(artEntry, item.title, kindLabel, series ? 30 : 34)}
+    ${titleHeroHtml(artEntry, item.title, kindLabel, series ? 30 : 34, !!series)}
 
     ${summaryBlockHtml(item)}
     ${beforeWatchHtml(item)}
@@ -1551,6 +2075,8 @@ function renderDetail(found) {
 
     ${controlsHtml}
   `;
+
+  el('title-pager').innerHTML = titlePagerHtml(found);
 
   const content = el('detail-content');
   bindReveals(content);

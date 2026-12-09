@@ -14,8 +14,20 @@
 </head>
 <body>
 
-<div class="app-bar">
+<div class="app-bar" id="app-bar">
   <a class="app-bar__mark" href="#/">MCU Field Log</a>
+  <div class="app-search" id="app-search">
+    <button class="app-search__toggle" id="search-toggle" type="button" aria-label="Search titles">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+    </button>
+    <div class="app-search__field">
+      <svg class="app-search__icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="search-input" type="search" placeholder="Search titles" autocomplete="off" spellcheck="false" enterkeyhint="go"
+        role="combobox" aria-label="Search titles" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+      <button class="app-search__close" id="search-close" type="button" aria-label="Close search">&times;</button>
+    </div>
+    <div class="search-results" id="search-results" role="listbox" aria-label="Matching titles" hidden></div>
+  </div>
   <span class="app-bar__sub" id="app-bar-sub"></span>
 </div>
 
@@ -26,7 +38,7 @@
       <div class="screen-inner">
         <header class="masthead">
           <h1 class="app-title">MCU Field Log</h1>
-          <p class="tagline">Every film and series in the order the story happens. Spoilers stay hidden until you ask for them</p>
+          <p class="tagline">A guide to every Marvel film and series in narrative order. Spoilers stay hidden until you open them.</p>
           <div class="overall">
             <span class="progress-track"><span class="progress-fill" id="overall-fill"></span></span>
             <span class="progress-count" id="overall-count"></span>
@@ -38,7 +50,6 @@
         <div class="menu-block">
           <div class="menu-head">
             <h2 class="section-head">Select a phase</h2>
-            <p class="kicker" id="menu-kicker"></p>
           </div>
           <div id="phase-grid"></div>
         </div>
@@ -71,7 +82,7 @@
           <span class="nav-spacer"></span>
         </div>
 
-        <div class="dossier wide">
+        <div class="dossier wide phase-head" id="phase-head">
           <p class="kicker" id="phase-kicker"></p>
           <h2 id="phase-title" class="section-head" style="margin-top:8px">Loading&hellip;</h2>
           <div class="progress" style="margin-top:20px">
@@ -128,7 +139,9 @@
   <section id="screen-character" hidden>
     <div class="screen">
       <div class="screen-inner">
-        <button id="character-back-btn" type="button">&larr; Database</button>
+        <div class="phase-nav" id="character-nav">
+          <button id="character-back-btn" type="button">&larr; Database</button>
+        </div>
         <div id="character-content" class="dossier wide"></div>
       </div>
     </div>
@@ -144,6 +157,7 @@
         <div class="dossier wide" id="detail-card">
           <div id="detail-content"></div>
         </div>
+        <nav class="title-pager" id="title-pager" aria-label="Watch order"></nav>
       </div>
     </div>
   </section>

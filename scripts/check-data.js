@@ -80,7 +80,8 @@ if (!movies) {
 const ENTRY_KEYS = new Set([
   'id', 'title', 'year', 'narrativeOrder', 'releaseOrder', 'type', 'summary',
   'art', 'beforeWatch', 'optionalViewing', 'inUniverseSetting', 'timeSkip',
-  'deepDive', 'watchFor', 'postCredit', 'released', 'expectedRelease', 'seasons'
+  'deepDive', 'watchFor', 'postCredit', 'released', 'expectedRelease', 'seasons',
+  'wip', 'aliases'
 ]);
 const EPISODE_KEYS = new Set([
   'id', 'episodeNumber', 'title', 'summary', 'watchFor', 'postCredit',
@@ -182,9 +183,29 @@ function resolveWatchFor(w) {
     if (!released && !entry.expectedRelease) {
       warn(at, 'released:false but no expectedRelease.');
     }
+    // wip: true is a title that is out but whose entry has not been written.
+    // It is listed with a WIP badge and is not trackable, so it skips the
+    // series shape check the same way an unreleased title does.
+    if (entry.wip !== undefined && entry.wip !== true) err(at, 'wip must be true, or left out.');
+    // aliases: nicknames the top-bar search also matches ("gotg", "nwh")
+    if (entry.aliases !== undefined) {
+      if (!Array.isArray(entry.aliases) || !entry.aliases.length) {
+        err(at, 'aliases must be a non-empty array of strings, or left out.');
+      } else {
+        const seenAlias = new Set();
+        entry.aliases.forEach(a => {
+          if (typeof a !== 'string' || !a.trim()) return err(at, 'aliases must hold non-empty strings.');
+          const k = a.toLowerCase();
+          if (seenAlias.has(k)) warn(at, `alias "${a}" is listed twice.`);
+          if (k === entry.title.toLowerCase()) warn(at, `alias "${a}" is just the title.`);
+          seenAlias.add(k);
+        });
+      }
+    }
+    const trackable = released && entry.wip !== true;
 
     // series shape
-    if (entry.type === 'series' && released) {
+    if (entry.type === 'series' && trackable) {
       if (!Array.isArray(entry.seasons) || !entry.seasons.length) {
         err(at, 'A released series needs a seasons array (always nested, even for one season).');
       } else {
@@ -248,12 +269,14 @@ function resolveWatchFor(w) {
       } else if (Array.isArray(ov)) {
         checkItems(ov);
       } else if (ov && typeof ov === 'object') {
-        // { note, items } — a line of prose above the chips, for entries whose
-        // optional viewing is watched after this film rather than before it
+        // { note, items, after } — a line of prose above the chips, and `after`
+        // for viewing that comes after this title, which moves the block from the
+        // top of Before you watch to the bottom
         Object.keys(ov).forEach(k => {
-          if (k !== 'note' && k !== 'items') warn(at, `optionalViewing has unrecognised key "${k}" — expected "note" and "items".`);
+          if (k !== 'note' && k !== 'items' && k !== 'after') warn(at, `optionalViewing has unrecognised key "${k}" — expected "note", "items" and "after".`);
         });
         if (ov.note !== undefined && typeof ov.note !== 'string') err(at, 'optionalViewing.note must be a string.');
+        if (ov.after !== undefined && ov.after !== true) err(at, 'optionalViewing.after must be true, or left out.');
         if (!Array.isArray(ov.items)) err(at, 'optionalViewing.items must be an array.');
         else checkItems(ov.items);
       } else {
@@ -360,8 +383,8 @@ if (chars) {
       // convention: unreleased titles are excluded from the cast filter
       c.titles.forEach(t => {
         const found = entries.find(e => e.entry.id === t);
-        if (found && found.entry.released === false) {
-          warn(at, `titles includes "${t}", which is unreleased — convention is to leave those out.`);
+        if (found && (found.entry.released === false || found.entry.wip === true)) {
+          warn(at, `titles includes "${t}", which is unreleased or WIP — convention is to leave those out.`);
         }
       });
     } else if (c.titles !== undefined) {
@@ -381,6 +404,27 @@ if (chars) {
     }
   });
 }
+
+// --- spoils tags ----------------------------------------------------------
+// Each "/"-separated part of a spoils tag has to be an exact entry title, or
+// the established "Loki" shorthand for both seasons. The future-spoilers bar
+// counts the titles a reader hasn't seen from these, and a part that matches
+// nothing silently drops out of that count.
+const SPOILS_SHORTHAND = new Set(['Loki']);
+const entryTitles = new Set(entries.map(({ entry }) => entry.title));
+entries.forEach(({ entry, phase }) => {
+  const check = (owner, wf) => (wf || []).forEach(w => {
+    if (!w.spoils) return;
+    w.spoils.split('/').map(s => s.trim()).forEach(part => {
+      if (!part) err(`${phase.id}/${owner}`, `"${w.name}" has an empty part in its spoils tag "${w.spoils}".`);
+      else if (!entryTitles.has(part) && !SPOILS_SHORTHAND.has(part)) {
+        err(`${phase.id}/${owner}`, `"${w.name}" spoils "${part}", which is not an entry title. Typo?`);
+      }
+    });
+  });
+  check(entry.id, entry.watchFor);
+  (entry.seasons || []).forEach(s => (s.episodes || []).forEach(ep => check(ep.id, ep.watchFor)));
+});
 
 // --- cross-file: the silent link failures --------------------------------
 // A watchFor tag renders as a link only if it resolves to a character. When it
