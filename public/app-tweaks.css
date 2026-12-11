@@ -250,3 +250,96 @@
 @media (max-width: 480px) {
   .spoil-safety { flex-basis: 100%; margin-left: 0; padding-left: 1.3em; text-align: left; font-weight: 500; }
 }
+
+/* ---------- Importance rating (9 December 2026) ----------
+   Four marks: Essential fills 4, Connected 3, Loosely connected 2,
+   Standalone 1. White and grey only, since brass and crimson already mean
+   watched and watching. The phase list shows the marks alone (label as
+   tooltip); the title page, series pop-up and legend add the word.
+   Three looks, picked by data-importance on <html> (IMPORTANCE_DISPLAY in
+   app.js): "bars" signal bars, "meter" four dashes, "words" the word alone,
+   inline on the title page's kicker line, with no legend. */
+.importance {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 13px; font-weight: 600; color: var(--fg); line-height: 1;
+  white-space: nowrap;
+}
+.importance__marks { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+.importance__marks i { display: block; width: 3px; border-radius: 1px; background: var(--line-hi); }
+.importance__marks i:nth-child(1) { height: 3px; }
+.importance__marks i:nth-child(2) { height: 6px; }
+.importance__marks i:nth-child(3) { height: 9px; }
+.importance__marks i:nth-child(4) { height: 12px; }
+.importance__marks i.on { background: var(--fg-strong); }
+.importance--essential  .importance__word { color: var(--fg-strong); font-weight: 700; }
+.importance--connected  .importance__word { color: var(--fg); }
+.importance--loose      .importance__word { color: var(--fg-dim); font-weight: 500; }
+.importance--standalone .importance__word { color: var(--fg-faint); font-weight: 500; }
+.importance--no-word .importance__word { display: none; }
+
+/* phase list: bars, then "3 of 9 episodes" */
+.case-meta { display: flex; align-items: center; flex-wrap: wrap; column-gap: 10px; row-gap: 2px; }
+.case-meta .importance { cursor: help; }
+
+/* legend under the filter row */
+.importance-legend {
+  display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s5); row-gap: 6px;
+  margin-top: var(--s3);
+}
+.importance-legend[hidden] { display: none; }
+.importance-legend .importance { font-size: 12.5px; }
+
+/* title page and series pop-up: marks and word on their own line under the kicker */
+.title-hero__importance { display: flex; margin-top: var(--s2); }
+.title-hero__importance .importance { font-size: 14px; }
+
+/* meter look: four dashes of equal height */
+[data-importance="meter"] .importance__marks { align-items: center; gap: 3px; height: 13px; }
+[data-importance="meter"] .importance__marks i:nth-child(n) { width: 13px; height: 4px; border-radius: 2px; }
+[data-importance="meter"] .importance { gap: 9px; }
+
+/* words look: no marks, no legend, and on the title page the word joins the
+   kicker line ("Series · 1 season · 2022 · Essential") */
+[data-importance="words"] .importance__marks,
+[data-importance="words"] .importance-legend { display: none; }
+[data-importance="words"] .importance--no-word .importance__word { display: inline; }
+[data-importance="words"] .case-meta .importance + .case-eps::before { content: "\00b7"; margin-right: 10px; color: var(--fg-faint); }
+[data-importance="words"] .title-hero__kicker-row { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 7px; }
+[data-importance="words"] .title-hero__importance { margin-top: 0; }
+[data-importance="words"] .title-hero__importance .importance { font-size: 13px; }
+[data-importance="words"] .title-hero__importance .importance::before { content: "\00b7"; color: var(--fg-dim); font-weight: 600; }
+
+/* ---- Report a mistake (footer link and form) ----
+   The form lives in index.html for Netlify Forms; app.js fills in the page. */
+.site-footer .footer-link {
+  padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; letter-spacing: inherit; color: var(--fg-dim);
+  text-decoration: underline; text-decoration-color: var(--line-hi); text-underline-offset: 3px;
+}
+.site-footer .footer-link:hover { color: var(--brass-soft); text-decoration-color: var(--brass-soft); }
+.report-dialog {
+  width: min(480px, calc(100vw - 32px)); max-height: calc(100vh - 32px);
+  padding: var(--s6); border: 1px solid var(--line-hi); border-radius: var(--r-card);
+  background: var(--surface); color: var(--fg); box-shadow: var(--shadow);
+}
+.report-dialog::backdrop { background: rgba(5, 8, 20, 0.72); }
+.report-title { font-size: 24px; color: var(--fg-strong); }
+.report-where { margin: var(--s2) 0 var(--s5); font-size: 13px; font-weight: 600; color: var(--fg-dim); }
+.report-label { display: block; margin-bottom: var(--s2); font-size: 13px; font-weight: 600; color: var(--fg); }
+.report-optional { font-weight: 500; color: var(--fg-faint); }
+.report-field {
+  display: block; width: 100%; margin-bottom: var(--s4); padding: 10px 12px;
+  border: 1px solid var(--line-hi); border-radius: var(--r-ctl);
+  background: var(--surface-lo); color: var(--fg-strong);
+  font: 400 15px/1.45 var(--font-body);
+}
+textarea.report-field { resize: vertical; min-height: 110px; }
+.report-field:focus { outline: none; border-color: var(--fg-faint); }
+.report-status { margin: 0 0 var(--s4); font-size: 13px; color: var(--fg-dim); }
+.report-status:empty { display: none; }
+.report-status.is-error { color: var(--crimson-soft); }
+.report-actions { display: flex; justify-content: flex-end; gap: var(--s3); }
+/* white, not brass: brass means watched */
+.report-actions .btn--send { background: var(--fg-strong); color: var(--bg); border-color: var(--fg-strong); }
+.report-actions .btn--send:hover { background: #ffffff; }
+.report-actions .btn--send:disabled { opacity: 0.5; cursor: default; }

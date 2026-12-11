@@ -77,11 +77,12 @@ if (!movies) {
 }
 
 // --- index everything ----------------------------------------------------
+const IMPORTANCE_LEVELS = ['essential', 'connected', 'loose', 'standalone'];
 const ENTRY_KEYS = new Set([
   'id', 'title', 'year', 'narrativeOrder', 'releaseOrder', 'type', 'summary',
   'art', 'beforeWatch', 'optionalViewing', 'inUniverseSetting', 'timeSkip',
   'deepDive', 'watchFor', 'postCredit', 'released', 'expectedRelease', 'seasons',
-  'wip', 'aliases'
+  'wip', 'aliases', 'importance'
 ]);
 const EPISODE_KEYS = new Set([
   'id', 'episodeNumber', 'title', 'summary', 'watchFor', 'postCredit',
@@ -187,6 +188,10 @@ function resolveWatchFor(w) {
     // It is listed with a WIP badge and is not trackable, so it skips the
     // series shape check the same way an unreleased title does.
     if (entry.wip !== undefined && entry.wip !== true) err(at, 'wip must be true, or left out.');
+    // importance: how much the title matters to the wider story
+    if (entry.importance !== undefined && !IMPORTANCE_LEVELS.includes(entry.importance)) {
+      err(at, `importance "${entry.importance}" must be one of ${IMPORTANCE_LEVELS.join(', ')}.`);
+    }
     // aliases: nicknames the top-bar search also matches ("gotg", "nwh")
     if (entry.aliases !== undefined) {
       if (!Array.isArray(entry.aliases) || !entry.aliases.length) {
@@ -404,6 +409,18 @@ if (chars) {
     }
   });
 }
+
+// --- importance -----------------------------------------------------------
+// Every movie, series and special carries a rating once any of them does, so a
+// title added later can't silently go without one. Episodes are never rated.
+if (entries.some(({ entry }) => entry.importance !== undefined)) {
+  entries.forEach(({ entry, phase }) => {
+    if (entry.importance === undefined) err(`${phase.id}/${entry.id}`, 'has no importance rating.');
+  });
+}
+entries.forEach(({ entry, phase }) => (entry.seasons || []).forEach(s => (s.episodes || []).forEach(ep => {
+  if (ep.importance !== undefined) err(`${phase.id}/${ep.id}`, 'episodes are not rated. Put importance on the series.');
+})));
 
 // --- spoils tags ----------------------------------------------------------
 // Each "/"-separated part of a spoils tag has to be an exact entry title, or

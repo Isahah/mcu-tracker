@@ -275,9 +275,13 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; font-family: var(--font-type); }
    The * + * gap .dossier would push onto the first real child is taken off. */
 .dossier.has-wash > .phase-wash { z-index: 0; }
 .dossier.has-wash > .phase-wash + * { margin-top: 0; }
-/* dark on the left behind the title and along the bottom behind the bar */
+/* dark on the left behind the title and along the bottom behind the bar.
+   The Database screen's header (.db-head) wears the menu card's backdrop the
+   same way. */
 .phase-head .phase-wash img { object-position: center 30%; }
-.phase-head .phase-wash::after {
+.db-head .phase-wash img { object-position: center 18%; }
+.phase-head .phase-wash::after,
+.db-head .phase-wash::after {
   background-image:
     linear-gradient(to right,
       rgba(16, 20, 37, 0.92) 0%,
@@ -288,8 +292,12 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; font-family: var(--font-type); }
       rgba(16, 20, 37, 0) 70%);
 }
 .phase-head.has-wash .section-head,
-.phase-head.has-wash .kicker { text-shadow: 0 1px 12px rgba(5, 8, 20, 0.9); }
-.phase-head.has-wash .kicker { color: var(--fg); }
+.phase-head.has-wash .kicker,
+.db-head.has-wash .section-head,
+.db-head.has-wash .kicker,
+.db-head.has-wash .lede { text-shadow: 0 1px 12px rgba(5, 8, 20, 0.9); }
+.phase-head.has-wash .kicker,
+.db-head.has-wash .kicker { color: var(--fg); }
 /* the lineup's faces sit in the top third of the image */
 .db-link .phase-wash img { object-position: center 18%; }
 .db-link .phase-wash::after {

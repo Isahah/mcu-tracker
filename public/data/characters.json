@@ -151,7 +151,8 @@
       "name": "Bucky Barnes",
       "description": "Steve Rogers' childhood best friend and WWII brother-in-arms, whose story doesn't end where the history books say it does.",
       "titles": ["cap-1", "cap-2", "ant-man-1", "cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "cap-4", "thunderbolts"],
-      "image": "/img/characters/bucky-barnes.jpg",
+      "image": "/img/characters/bucky-barnes.webp",
+      "imagePosition": "65% center",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Steve's protector since they were boys in Brooklyn, a sergeant in the 107th, rescued by Steve from Zola's lab and then lost off a train in the Alps. The history books stop there.",
         "phase-2": "Captain America: The Winter Soldier: HYDRA had him the whole time. Seventy years as their assassin, kept frozen between jobs, memory wiped each time, no record of him anywhere. Sent to kill Steve, something surfaces late enough that he pulls him out of the Potomac and disappears.",
@@ -178,7 +179,7 @@
       "name": "Wanda Maximoff / Scarlet Witch",
       "description": "A Sokovian orphan who gained telekinetic and mind-warping powers through HYDRA experiments with the Mind Stone.",
       "titles": ["cap-2", "avengers-2", "cap-3", "avengers-3", "avengers-4", "wandavision", "doctor-strange-2"],
-      "image": "/img/characters/wanda-maximoff.jpg",
+      "image": "/img/characters/wanda-maximoff.webp",
       "phases": {
         "phase-2": "Captain America: The Winter Soldier: the post-credits, in a cell in Strucker's HYDRA base with her brother, moving objects without touching them.\nAvengers: Age of Ultron: she and Pietro are Sokovian orphans who volunteered for HYDRA's scepter experiments to get at Stark. She takes the Avengers apart with nightmare visions, switches sides once she reads Ultron's actual plan, and loses Pietro in the same battle.",
         "phase-3": "Captain America: Civil War: the accident in Lagos, where her containment of a blast goes wrong, is what the Accords are written in response to. She ends the film in the Raft and then on the run.\nAvengers: Infinity War: she destroys the Mind Stone in Vision's head at his request, and Thanos rewinds time and takes it out of him anyway, in front of her.\nAvengers: Endgame: back through the portals, and she gets Thanos on his own for about thirty seconds.",
@@ -409,7 +410,7 @@
       "description": "Daughter of Carol Danvers' best friend, who grows up to become a S.W.O.R.D. agent with a bigger role ahead of her.",
       "titles": ["captain-marvel", "wandavision", "the-marvels"],
       "image": "/img/characters/monica-rambeau.webp",
-      "imagePosition": "top",
+      "imagePosition": "20% center",
       "phases": {
         "phase-3": "Captain Marvel: eleven years old, Maria's daughter, and called Lieutenant Trouble. She helps pick the colours for Carol's suit and watches her leave.",
         "phase-4": "WandaVision: first seen inside the sitcom as Geraldine, the neighbour who never quite fits. She is Captain Monica Rambeau of S.W.O.R.D., blipped for five years and back to find her mother died of cancer while she was gone. When she pushes Wanda about Pietro, Wanda throws her out through the barrier. Going back through it a second time rewrites her at a cellular level, which is where the powers come from.",
@@ -432,8 +433,7 @@
       "name": "Jane Foster",
       "description": "The astrophysicist who discovers Thor, and whose story with the hammer is not over.",
       "titles": ["thor-1", "thor-2", "avengers-4", "thor-4"],
-      "image": "/img/characters/jane-foster.jpg",
-      "imagePosition": "top",
+      "image": "/img/characters/jane-foster.webp",
       "phases": {
         "phase-1": "Thor: the scientist who runs into Thor in the New Mexico desert, twice, with a van. Her research into wormholes turns out to be the Bifrost.",
         "phase-2": "Thor: The Dark World: she becomes the Aether's unwilling host, carrying an Infinity Stone in her bloodstream, and it takes her to Asgard, where Frigga dies protecting her.",
@@ -490,6 +490,7 @@
       "name": "Zelma Stanton",
       "description": "A self-taught magic user who works behind the counter of her mother's sweet shop in Chicago.",
       "titles": ["ironheart"],
+      "image": "/img/characters/zelma-stanton.webp",
       "phases": {
         "phase-5": "Ironheart: Riri Williams brings her a piece of the Hood's cloak to identify, and Zelma teleports the whole group into a room she keeps on another plane of existence to look at it. Her mother Madeline shuts that conversation down, but Zelma stays in. She is the one who puts the spell on Riri's last suit that lets it fight the Hood, and the one Parker Robbins walks in on at the end of the series, asking where a man can get some heavy-duty magic."
       }
@@ -500,7 +501,6 @@
       "description": "Scott's daughter, who grows up idolizing her dad and wanting in on the hero business.",
       "titles": ["ant-man-1", "ant-man-2", "avengers-4", "ant-man-3"],
       "image": "/img/characters/cassie-lang.webp",
-      "imagePosition": "top",
       "phases": {
         "phase-3": "Ant-Man: six years old, and the reason Scott is doing any of it. Delighted by the giant ant he leaves in her bedroom.\nAnt-Man and the Wasp: ten, and helping from the back of the van.\nAvengers: Endgame: the Blip skipped her from ten to fifteen, and Scott coming home to a daughter who grew up without him is the quietest thing in the film.",
         "phase-4": "Ant-Man and the Wasp: Quantumania: a teenage activist with an arrest record and a suit of her own. Her Quantum Realm beacon is what drags the whole family down there, and she fights, frees prisoners, and earns the suit properly."
@@ -561,7 +561,7 @@
       "name": "Groot",
       "description": "A walking tree with a three-word vocabulary and a heart bigger than his trunk.",
       "titles": ["guardians-1", "guardians-2", "avengers-3", "avengers-4", "thor-4", "guardians-holiday-special", "guardians-3"],
-      "image": "/img/characters/groot.jpeg",
+      "image": "/img/characters/groot.webp",
       "phases": {
         "phase-2": "Guardians of the Galaxy: muscle and houseplant, who wraps himself around the others when the ship goes down and does not survive it. The twig that gets kept becomes Baby Groot.\nGuardians of the Galaxy Vol. 2: Baby Groot, mostly fetching the wrong thing.",
         "phase-3": "Avengers: Infinity War: teenage, monosyllabic, and the one who gives Thor an arm for Stormbreaker's handle. Dusts at Wakanda.\nAvengers: Endgame: back for the battle.",
@@ -573,8 +573,7 @@
       "name": "Nebula",
       "description": "Thanos' other daughter, part machine, driven by rivalry with Gamora and rage at her father.",
       "titles": ["guardians-1", "guardians-2", "avengers-3", "avengers-4", "thor-4", "guardians-holiday-special", "guardians-3"],
-      "image": "/img/characters/nebula.png",
-      "imagePosition": "top",
+      "image": "/img/characters/nebula.webp",
       "phases": {
         "phase-2": "Guardians of the Galaxy: Ronan's enforcer, and the daughter Thanos replaced a piece of every time Gamora beat her.\nGuardians of the Galaxy Vol. 2: the sisters finally have the argument, and she leaves to go and kill Thanos herself.",
         "phase-3": "Avengers: Infinity War: captured and taken apart while she is still conscious, to make Gamora talk.\nAvengers: Endgame: the heist runs through her twice. Her networked memory is how the 2014 Thanos finds out about it, and she is the one who shoots her own past self.",
@@ -719,6 +718,8 @@
       "name": "Christine Palmer",
       "description": "An emergency surgeon at Metro-General, and Stephen Strange's former colleague and ex.",
       "titles": ["doctor-strange-1", "doctor-strange-2"],
+      "image": "/img/characters/christine-palmer.webp",
+      "imagePosition": "left",
       "phases": {
         "phase-3": "Doctor Strange: the one colleague who keeps showing up after the crash ends his career. She is the surgeon he goes to when nobody else will have him, she operates on him while his own astral form stands over her arguing about it, and she is the only person in the film who treats him as a man rather than as a problem to be solved. She also tells him plainly that he has always had to be the one holding the knife.",
         "phase-4": "Multiverse of Madness: the version from this universe marries someone else, and Strange goes to the wedding and has to sit through it. The one who matters to the plot is the Christine Palmer of Earth-838, a scientist on that world's expedition team, who breaks Strange out of the Illuminati's cells and stays with him through the fight at Wundagore before going home to her own universe."
@@ -754,6 +755,7 @@
       "name": "Axl",
       "description": "Heimdall's son, one of the children of New Asgard, named after the singer of Guns N' Roses.",
       "titles": ["thor-4"],
+      "image": "/img/characters/axl.webp",
       "phases": {
         "phase-5": "Thor: Love and Thunder: one of the children Gorr takes from New Asgard, and the one who works out how to use the sight he inherited from his father. He keeps a link open to Thor from inside the cage, then opens the Bifrost with Stormbreaker at the Gates of Eternity and takes the other children home. Valkyrie puts them all into fighting classes when they get back, and Sif teaches him the sword."
       }
@@ -833,7 +835,7 @@
       "name": "Shuri",
       "description": "T'Challa's little sister and Wakanda's smartest scientist.",
       "titles": ["black-panther", "avengers-3", "avengers-4", "black-panther-2"],
-      "image": "/img/characters/shuri.jpg",
+      "image": "/img/characters/shuri.webp",
       "phases": {
         "phase-3": "Black Panther: sixteen, running the most advanced lab on the planet, and merciless about her brother's sandals. The Bucky she deprograms between films is her work too.\nAvengers: Infinity War: racing to get the Mind Stone out of Vision's head, and very nearly getting there.\nAvengers: Endgame: back for the final battle.",
         "phase-5": "Black Panther: Wakanda Forever: she fails to save T'Challa, loses her mother to Namor's attack, synthesises the heart-shaped herb from a Talokanil flower, and takes the mantle fully intending to use it for revenge. She stops at the edge of it. The last thing she does is burn the funeral robes on a beach in Haiti."
@@ -976,6 +978,8 @@
       "name": "G'iah",
       "description": "Talos and Soren's daughter, a Skrull who grew up on Earth with no world of her own to go back to.",
       "titles": ["captain-marvel", "secret-invasion"],
+      "image": "/img/characters/giah.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-3": "Captain Marvel: Talos' daughter, among the Skrull refugees he is reunited with, and she is not named in the film.",
         "phase-5": "Secret Invasion: working for Gravik's resistance when the series opens, and the only one of them who does not know that Gravik killed her mother Soren. Talos tells her, and she starts to turn. She carries the Harvest to Gravik disguised as Nick Fury, and because she is standing in the machine when he uses it she gets the same upgrade he does. She kills him with Carol Danvers' powers and stays on Earth to look after her own people."
@@ -1032,7 +1036,6 @@
       "description": "An adventurer and archaeologist tangled up in Marc Spector's past.",
       "titles": ["moon-knight"],
       "image": "/img/characters/layla-el-faouly.webp",
-      "imagePosition": "top",
       "phases": {
         "phase-5": "Moon Knight: Marc's estranged wife, who married a man without knowing there were two of him, and whose father's death is the thing between them. In the finale she takes on the goddess Taweret as a temporary avatar, golden wings over Cairo, and a small girl asks her whether she is an Egyptian superhero."
       }
@@ -1064,6 +1067,7 @@
       "name": "Hunter B-15",
       "description": "The TVA hunter who leads the field teams that arrest variants off the timeline.",
       "titles": ["loki", "loki-s2", "deadpool-wolverine"],
+      "image": "/img/characters/hunter-b15.webp",
       "phases": {
         "phase-4": "Loki: Season 1: the hunter who arrests Loki in the Gobi Desert in the first episode, and for most of the season the TVA's blunt instrument. Sylvie enchants her during the hurricane in Alabama, and what B-15 sees inside her own head while it is happening starts the crack. She is the one who takes Loki and Sylvie to the Time-Keepers, and she is standing there when the three rulers of the organisation turn out to be androids with nobody behind them.\nLoki: Season 2: running what is left of the place from the inside, and arguing that the workforce deserve to be told they were all people before they were taken. She comes out of the Loom crisis promoted into one of the senior roles at the TVA.\nDeadpool & Wolverine: she turns up again at the end, when the TVA arrive to arrest Paradox."
       }
@@ -1073,6 +1077,7 @@
       "name": "Ravonna Renslayer",
       "description": "A TVA judge who sentences variants for stepping off the Sacred Timeline, and one of the organisation's true believers.",
       "titles": ["loki", "loki-s2"],
+      "image": "/img/characters/ravonna-renslayer.webp",
       "phases": {
         "phase-4": "Loki: Season 1: the judge who sentences Loki to be reset in the first episode, and the closest thing the TVA has to a true believer. She was a hunter long before she was a judge, and the flashback to Sylvie's arrest as a child on Asgard is her. She prunes Mobius when he starts reading his own file, and she prunes Loki in the Time-Keepers' chamber. Finding out the Time-Keepers are hollow does not break her, it just makes her want to know who is really in charge.\nLoki: Season 2: chasing that answer alongside Miss Minutes and what He Who Remains left behind. Sylvie prunes her, and it ends with her in the Void with Alioth coming."
       }
@@ -1082,6 +1087,7 @@
       "name": "Ouroboros / OB",
       "description": "The TVA's repairs technician, working alone in a basement workshop full of temporal machinery. He wrote the Time Variance Authority Official Handbook that sits on every desk in the building.",
       "titles": ["loki-s2"],
+      "image": "/img/characters/ouroboros.webp",
       "phases": {
         "phase-4": "Loki: Season 2: the technician in Repairs and Advancement, alone down there for centuries, running diagnostics on the Temporal Loom every few hundred years and fixing whatever the rest of the TVA breaks. He builds the temporal aura extractor that pulls Loki out of his time-slipping in the first episode, and his understanding of the Loom is better than anyone else's in the building. The handbook he keeps bragging about is a loop, because he wrote it from Victor Timely's designs and Ravonna Renslayer had given Timely that same handbook as a child. He dies with the rest of the TVA when the Loom goes critical, and then Loki comes back to him again and again across centuries of repeated loops, learning temporal mechanics one lesson at a time until he can take the Loom apart himself. Afterwards OB is still in the basement, and he reboots Miss Minutes for the new TVA."
       }
@@ -1262,6 +1268,7 @@
       "name": "Franklin Richards",
       "description": "The son of Reed Richards and Sue Storm, born during The Fantastic Four: First Steps while his parents' world waits to see whether he has powers of his own.",
       "titles": ["fantastic-four-1"],
+      "image": "/img/characters/franklin-richards.webp",
       "phases": {
         "phase-6": "The Fantastic Four: First Steps: born on board the Excelsior at the edge of a neutron star, with Galactus forcing the birth early because he wants the baby as his successor. Franklin has the Power Cosmic, his parents refuse to hand him over, and most of the planet decides one baby is a fair price for a world. Reed ends up using him as bait. Galactus snatches him off the Baxter Building, and when the last fight kills Sue, Franklin puts his hands on her and brings her back. Four years later he is sitting on the couch with a man in a green cloak who has taken his mask off."
       }
@@ -1315,6 +1322,8 @@
       "name": "Grandmaster",
       "description": "The ruler of Sakaar, who runs a gladiator contest for his own entertainment and stocks it with whoever his scrappers catch.",
       "titles": ["thor-3"],
+      "image": "/img/characters/grandmaster.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-3": "Thor: Ragnarok: En Dwi Gast, who was stranded on Sakaar himself and then took the planet over, keeping everyone distracted with the Contest of Champions. Valkyrie sells him Thor for the bounty, and because the Hulk is the champion he already has, he rigs the fight to keep him. Korg's uprising costs him the planet while Thor escapes, and he is still trying to talk the crowd round in the post-credits scene."
       }
@@ -1325,7 +1334,6 @@
       "description": "Head of HYDRA, the Nazi deep-science division, and the first super-soldier experiment gone wrong.",
       "titles": ["cap-1", "avengers-3", "avengers-4"],
       "image": "/img/characters/red-skull.webp",
-      "imagePosition": "top",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Erskine's formula in an unworthy man. Johann Schmidt takes HYDRA private and sets out to out-do the people he works for. Grabbing the Tesseract bare-handed does not kill him, it relocates him.",
         "phase-3": "Avengers: Infinity War: Vormir answers where to. He is the Soul Stone's keeper, cursed to guide people to a thing he can never hold, and he watches Thanos work out the price.\nAvengers: Endgame: he is still there when Natasha and Clint arrive to have the same argument."
@@ -1337,7 +1345,6 @@
       "description": "A meticulous Sokovian mastermind who despises what super-people cost the world.",
       "titles": ["cap-3", "falcon-winter-soldier"],
       "image": "/img/characters/helmut-zemo.webp",
-      "imagePosition": "top",
       "phases": {
         "phase-3": "Captain America: Civil War: no powers and no army, just patience. A Sokovian colonel who lost his family under Ultron's meteor, he frames Bucky, digs up one buried tape, and splits the Avengers with the truth on it. His plan works exactly as intended.",
         "phase-4": "The Falcon and the Winter Soldier: broken out for the Flag Smasher hunt, and he brings a purple mask, a Sokovian fortune and a dance. He is still convinced super soldiers are a mistake, and the series does not entirely disagree with him. The Dora Milaje take him to the Raft at the end."
@@ -1348,8 +1355,7 @@
       "name": "Erik Killmonger",
       "description": "A black-ops soldier with a righteous grievance and a claim on Wakanda's throne.",
       "titles": ["black-panther", "black-panther-2"],
-      "image": "/img/characters/erik-killmonger.jpg",
-      "imagePosition": "top",
+      "image": "/img/characters/erik-killmonger.webp",
       "phases": {
         "phase-3": "Black Panther: N'Jadaka, the cousin Wakanda left in Oakland after T'Chaka killed his father. He wins the throne fairly under Wakandan law, which is the sting of it, and his plan is his father's dream turned into a weapon: vibranium to every oppressed people on Earth. T'Challa beats the man and keeps the question.",
         "phase-5": "Black Panther: Wakanda Forever: waiting on the ancestral plane when Shuri burns the herb, and asking her whether she intends to be her brother or him."
@@ -1436,6 +1442,7 @@
       "name": "Alioth",
       "description": "A living storm the size of a weather front that grazes at the end of time and consumes whatever it finds there.",
       "titles": ["loki", "deadpool-wolverine"],
+      "image": "/img/characters/alioth.webp",
       "phases": {
         "phase-4": "Loki: Season 1: the thing patrolling the Void, the wasteland where everything the TVA prunes gets dumped rather than destroyed. Sylvie works out it is not a scavenger but a guard, which is the clue that something worth guarding sits behind it, and she and Loki only get through by enchanting it together.\nDeadpool & Wolverine: most of the film takes place in that same Void, where Alioth is still the apex predator and Cassandra Nova uses it to dispose of anyone she has finished with."
       }
@@ -1468,6 +1475,7 @@
       "name": "Darren Cross / Yellowjacket",
       "description": "Hank Pym's former protégé at Pym Technologies, and the man who pushed him out of his own company.",
       "titles": ["ant-man-1", "ant-man-3"],
+      "image": "/img/characters/darren-cross.webp",
       "phases": {
         "phase-3": "Ant-Man: Hank's protégé turned successor, running Pym Technologies after forcing Hank off his own board, and obsessed with recreating the Pym Particle Hank refused to hand over. He gets there eventually and builds the Yellowjacket suit, a weaponised version he intends to sell. The instability he never solved is what finishes him. During the fight with Scott in Cassie's bedroom, Scott gets inside the suit and sabotages the regulator, and Cross shrinks uncontrollably until there is nothing left of him.",
         "phase-4": "Quantumania: he did not die. Shrinking out of control dropped him into the Quantum Realm, where Kang found what was left and rebuilt it into MODOK, a Mechanized Organism Designed Only for Killing, which in practice is Cross's face on an enormous head bolted to a small armoured body. He works as Kang's hunter until Cassie Lang tells him he does not have to be a weapon, and he turns on Kang in the final fight and is killed doing it."
@@ -1529,6 +1537,7 @@
       "name": "P. Cleary",
       "description": "An agent of the Department of Damage Control, and the man the agency puts in charge whenever somebody with powers turns up.",
       "titles": ["spiderman-3", "ms-marvel"],
+      "image": "/img/characters/p-cleary.webp",
       "phases": {
         "phase-4": "Spider-Man: No Way Home: the Damage Control agent who arrests Peter Parker over the London footage, then works through May Parker, Ned Leeds and Michelle Jones in the interrogation rooms. He threatens May with child endangerment for encouraging her nephew, and loses the whole case when Matt Murdock walks in and has the charges dismissed.",
         "phase-5": "Ms. Marvel: he sees the AvengerCon video, tells Agent Deever to bring the enhanced individual in, and sends her to search every temple, community centre and mosque in Jersey City. He is also the one who reins Deever in at the end, when chasing a teenager outside a high school starts looking like bad press."
@@ -1603,7 +1612,6 @@
       "description": "The government's hand-picked replacement Captain America, and a decorated soldier well out of his depth.",
       "titles": ["falcon-winter-soldier", "thunderbolts"],
       "image": "/img/characters/john-walker.webp",
-      "imagePosition": "top",
       "phases": {
         "phase-4": "The Falcon and the Winter Soldier: three Medals of Honor and none of what Erskine was looking for. Handed the shield by committee, he takes the serum under pressure, and after losing his partner he executes a surrendering Flag Smasher with it in a public square, on camera. Stripped of the title, and picked up by Valentina as U.S. Agent before the episode is over.",
         "phase-6": "Thunderbolts*: a mercenary with a failing marriage and a great deal to prove, thrown into Valentina's trap alongside people he would normally be fighting. The Void makes him look at his worst self, and he comes out something like a teammate."
@@ -1614,6 +1622,8 @@
       "name": "Frank Castle / Punisher",
       "description": "A Marine veteran whose wife and two children were killed in a mass shooting in Central Park. He kills criminals for a living, and he does not kill innocents.",
       "titles": ["spiderman-4"],
+      "image": "/img/characters/frank-castle.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-6": "Spider-Man: Brand New Day: already working the same case when Spider-Man crosses his path, and the two of them see it through together. He decides Jean Grey has to die and fires on her from a distance, Peter takes the bullet, and Castle gets him to Metro-General and then wears Peter\u0027s suit himself so Peter can leave unnoticed."
       }
@@ -1644,6 +1654,7 @@
       "name": "Ezekiel Stane",
       "description": "Obadiah Stane's son, a tech ethicist who deals in black-market hardware under the name Joe McGillicuddy.",
       "titles": ["ironheart"],
+      "image": "/img/characters/ezekiel-stane.webp",
       "phases": {
         "phase-5": "Ironheart: Riri Williams blackmails him into selling her parts, and then finds his father's ashes in his house, which is how she learns who he is. He went into bionics instead of weapons and had spent years staying out of the weapons business entirely. Evidence Riri leaves behind at a heist gets him arrested, Parker Robbins takes him out of jail and has his body rebuilt with the controls wired to Robbins, and he gets one chance to kill Riri and does not take it. He hates her anyway."
       }
@@ -1653,6 +1664,7 @@
       "name": "Mephisto",
       "description": "A demon who visits Earth and makes bargains with people who want something badly enough to pay for it.",
       "titles": ["ironheart"],
+      "image": "/img/characters/mephisto.webp",
       "phases": {
         "phase-5": "Ironheart: the cloak Parker Robbins wears is his. He stopped Robbins after a heist went wrong and offered to make him more powerful than his father, and the cloak was the deal. He only appears in person in the last episode, as an ordinary man in a restaurant who freezes everybody else mid-sentence to prove he can, and who says he is more powerful than Dormammu. Riri Williams asks him for the AI she deleted, and he brings the real Natalie Washington back to life instead."
       }
@@ -1662,6 +1674,7 @@
       "name": "Jean Grey",
       "description": "A young mutant with powerful telepathic and telekinetic abilities, raised in foster care.",
       "titles": ["spiderman-4"],
+      "image": "/img/characters/jean-grey.webp",
       "phases": {
         "phase-6": "Spider-Man: Brand New Day: she moves from one body to the next across New York, hunting through Department of Damage Control files for something called V-Max. Everything she does is about her older sister Sara, who the agency took and experimented on when they were children, and who died in their custody. V-Max turns out to be a weathered Vent Max label on an air vent, the last thing Sara ever saw. Peter Parker reaches her by showing her a memory of May Parker, and Frank Castle shoots him while trying to kill her. She keeps Peter breathing telepathically, and she leaves New York on a bus."
       }
@@ -1714,6 +1727,8 @@
       "name": "Dar-Benn",
       "description": "The Kree Supremor, holding together what is left of Hala after a civil war took the planet's air, its water and the light of its sun. She was a Starforce soldier before she took charge.",
       "titles": ["the-marvels"],
+      "image": "/img/characters/dar-benn.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-5": "The Marvels: the Kree Supremor, who was in the building as a Starforce soldier when Carol Danvers destroyed the Supreme Intelligence, and who calls her the Annihilator. She digs one of the Quantum Bands out of a ruined Kree city on MB-418, forces more power through it with an Accuser's Universal Weapon, and opens jump points that siphon other planets into Hala. Tarnax IV loses its atmosphere and Aladna loses its ocean before she goes for Earth's sun. She dies putting both bands on at once, which is what tears the hole Monica Rambeau has to close."
       }
@@ -1765,6 +1780,8 @@
       "name": "Arnim Zola",
       "description": "The scientist who made Hydra work. Softly spoken, entirely without nerve, and considerably harder to be rid of than his employer.",
       "titles": ["cap-1", "cap-2"],
+      "image": "/img/characters/arnim-zola.webp",
+      "imagePosition": "right",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Johann Schmidt's scientist, and the one who turns the Tesseract into something that can be fitted to a weapon. He runs the experiments on the prisoners at Krausberg, Bucky Barnes among them. Steve, Bucky and Gabe Jones take him off the Hydra train in the raid where Bucky falls, and Colonel Phillips works out during the interrogation that Zola is not carrying the cyanide pill every other Hydra agent has, which means he has no intention of dying for any of it. He tells them everything.",
         "phase-2": "Captain America: The Winter Soldier: he never went to prison. The Americans brought him over under Operation Paperclip and put him to work, and he used the position to grow Hydra inside S.H.I.E.L.D. for decades. By 1972 he was dying, so his mind was copied onto banks of computers in a bunker in New Jersey, which is where Steve and Natasha find him. He explains what has been done to the agency, keeps them talking long enough for a missile to arrive, and the algorithm behind Project Insight is his."
@@ -1775,6 +1792,8 @@
       "name": "Abraham Erskine",
       "description": "The scientist behind the super soldier serum, and the only person who ever knew the whole formula.",
       "titles": ["cap-1"],
+      "image": "/img/characters/abraham-erskine.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-1": "Captain America: The First Avenger: a German scientist who built the serum, watched Johann Schmidt take an unfinished version of it, and defected to the Americans afterwards. He chooses Steve Rogers over stronger candidates on the grounds that a weak man knows the value of strength, and he asks Steve to promise to stay who he is rather than become a perfect soldier. A Hydra assassin shoots him in the street hours after the procedure works. He had never written the formula down, and everything anyone tries afterwards is an attempt to rebuild what died with him."
       }
@@ -1784,6 +1803,8 @@
       "name": "Obadiah Stane",
       "description": "Howard Stark's old business partner, and the executive who kept Stark Industries running through all the years Tony was not paying attention to it.",
       "titles": ["iron-man-1"],
+      "image": "/img/characters/obadiah-stane.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-1": "Iron Man: he has run the company from just behind Tony's shoulder since Howard died, and he has been selling Stark weapons to both sides for years. The ambush in Afghanistan was a contract he took out on Tony, and when it fails he moves to take the company by having Tony declared unfit. He buys the wreck of the cave suit back off the Ten Rings, has the arc reactor pulled out of Tony's chest, and builds a far larger version of the armour for himself. Pepper Potts gets the evidence off his computer, and Stane dies over the Stark Industries building when Pepper overloads the arc reactor in the roof during the fight."
       }
@@ -1793,6 +1814,8 @@
       "name": "Betty Ross",
       "description": "A cellular biologist, Bruce Banner's partner in the work that went wrong, and General Ross's daughter.",
       "titles": ["incredible-hulk", "cap-4"],
+      "image": "/img/characters/betty-ross.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-1": "The Incredible Hulk: she was working alongside Bruce on the gamma experiment and was badly hurt when it went wrong. Five years on she has rebuilt a life at Culver University and is seeing someone else, and she still holds the only surviving copy of the original data. She leaves with Bruce the moment he comes back for it, and puts herself between him and her father more than once.",
         "phase-6": "Captain America: Brave New World: she is back in the story, with her father now President of the United States."
@@ -1803,6 +1826,7 @@
       "name": "Samuel Sterns",
       "description": "A cellular biologist who spent years corresponding with Bruce Banner under the name Mr. Blue, and who wanted the gamma research for reasons of his own.",
       "titles": ["incredible-hulk", "cap-4"],
+      "image": "/img/characters/samuel-sterns.webp",
       "phases": {
         "phase-1": "The Incredible Hulk: the scientist Bruce has been emailing as Mr. Blue, and the only person offering him a cure rather than a cage. He produces an antidote and it works. He has also quietly synthesised Banner's blood into a large stock of his own, which he intends to use on other things entirely. Emil Blonsky forces him to administer it, and in the struggle Sterns takes a head wound with that blood in it. The last shot of him is his skull starting to change shape.",
         "phase-6": "Captain America: Brave New World: sixteen years later the film finally picks that up. Sterns is the Leader by now, and he has spent the intervening years in custody being used for what he can work out."
@@ -1813,6 +1837,7 @@
       "name": "Brock Rumlow / Crossbones",
       "description": "A S.H.I.E.L.D. STRIKE team leader who works alongside Captain America, and who keeps turning up long after you would expect him to be finished.",
       "titles": ["cap-2", "cap-3", "avengers-4"],
+      "image": "/img/characters/brock-rumlow.webp",
       "phases": {
         "phase-2": "Captain America: The Winter Soldier: leader of the STRIKE tactical team, working next to Steve Rogers on the Lemurian Star operation and then trying to kill him in a lift about twenty minutes later. He is Hydra, and has been the whole time. He fights Steve again at the Triskelion and is left badly burned when the helicarriers come down on top of him.",
         "phase-3": "Captain America: Civil War: back under the name Crossbones, masked because of the burns, robbing a biological weapons lab in Lagos. Steve stops him, and rather than be taken he sets off a vest. Wanda Maximoff throws the blast upward to save Steve and it takes out several floors of a building full of people, which is the incident the Sokovia Accords are written in response to.\nAvengers: Endgame: he turns up again in the 2012 time heist, in the lift in the Triskelion, still a Hydra agent nobody has noticed yet. Steve gets past him without a fight."
@@ -1823,6 +1848,8 @@
       "name": "Ayesha",
       "description": "High Priestess of the Sovereign, a gold-skinned people who grow their citizens to specification and consider themselves above everyone who does not.",
       "titles": ["guardians-2", "guardians-3"],
+      "image": "/img/characters/ayesha.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-2": "Guardians of the Galaxy Vol. 2: she hires the Guardians to defend the Sovereign's batteries from a monster, and Rocket steals some of the batteries on the way out. She sends a remotely piloted fleet after them for it, loses, and is humiliated in front of her own council for spending so much on a grudge. In the credits she stands in front of a birthing pod holding something she has grown specifically to destroy them, and names him Adam.",
         "phase-5": "Guardians of the Galaxy Vol. 3: still carrying the same grudge, and now working for the High Evolutionary, who created the Sovereign in the first place and treats Ayesha as a failed experiment. She sends Adam Warlock after Rocket before he is ready, which is most of why the film happens. By the end she dies protecting Adam from the Evolutionary."
@@ -1833,6 +1860,8 @@
       "name": "Rick Mason",
       "description": "A former soldier turned international smuggler who calls himself a private contractor. He is who Natasha Romanoff calls when she needs to move without being seen.",
       "titles": ["black-widow", "secret-invasion"],
+      "image": "/img/characters/rick-mason.webp",
+      "imagePosition": "top",
       "phases": {
         "phase-3": "Black Widow: Natasha's fixer for the whole film, while she is a fugitive after Civil War. He meets her at the Norway safehouse with a campervan and supplies, finds her a decommissioned helicopter when she asks for a jet, and two weeks after the Red Room comes down he produces a salvaged Quinjet so she can go and free the imprisoned Avengers. He owes her for getting him out of a prison in Cambodia, and he is still carrying around a box of her old S.H.I.E.L.D. belongings.",
         "phase-5": "Secret Invasion: he is back years later, flying Nick Fury to Finland in a private jet while Fury is on Interpol's red notice list, and handing him a set of fake identification documents on the way. He jokes that he could not get hold of a Helicarrier."
@@ -1844,6 +1873,7 @@
       "type": "org",
       "description": "Strategic Homeland Intervention, Enforcement and Logistics Division. The international security agency that spent decades quietly cleaning up after the extraordinary, then decided to recruit it instead.",
       "titles": ["cap-1", "iron-man-1", "iron-man-2", "thor-1", "avengers-1", "cap-2", "avengers-2", "ant-man-1", "captain-marvel", "avengers-4", "spiderman-2", "secret-invasion"],
+      "image": "/img/characters/shield.webp",
       "phases": {
         "phase-1": "Captain America: The First Avenger: not S.H.I.E.L.D. yet. The Strategic Scientific Reserve is the wartime outfit that runs Project Rebirth, and Peggy Carter and Howard Stark are the two people from it who go on to found the agency.\nIron Man: Agent Coulson spends the film trying to get a meeting, and the post-credits scene is Fury in Tony Stark's living room talking about the Avengers Initiative.\nIron Man 2: they bench Tony, and Natalie Rushman from legal turns out to have been a S.H.I.E.L.D. plant the whole time.\nThor: they seal off the crater in New Mexico, confiscate Jane Foster's research, and the post-credits scene has Erik Selvig handed the Tesseract to study.\nThe Avengers: the agency at its peak, with a flying helicarrier and the authority to pull six people into one room, and a World Security Council sitting above Fury telling him to put a nuclear missile into New York.",
         "phase-2": "Captain America: The Winter Soldier: HYDRA has been growing inside S.H.I.E.L.D. since the 1940s, in the machine Peggy and Howard built. Project Insight is what it was all for, three helicarriers set to kill everyone an algorithm flagged, and Steve Rogers brings the entire agency down rather than let them launch.\nAvengers: Age of Ultron: what is left of it afterwards. Fury turns up at Clint Barton's farm with no organisation behind him, and still produces a helicarrier for the Sokovia evacuation.",
@@ -1858,6 +1888,7 @@
       "type": "org",
       "description": "Founded as the deep science division of the Nazi war machine, and considerably harder to kill than the regime it served.",
       "titles": ["cap-1", "cap-2", "avengers-2", "ant-man-1", "cap-3", "avengers-4"],
+      "image": "/img/characters/hydra.webp",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Johann Schmidt runs it as Hitler's science division and then breaks from the Reich entirely, powering an arsenal with the Tesseract and building a bomber meant for American cities. Arnim Zola is the scientist making the weapons work, and he is taken alive when the war ends.",
         "phase-2": "Captain America: The Winter Soldier: Zola's deal after the war was Operation Paperclip, and he used it to grow HYDRA inside S.H.I.E.L.D. for seventy years. Alexander Pierce is running it from the top of the agency, Project Insight is the payoff, and the Winter Soldier is the asset they have been thawing out for jobs since the 1950s.\nAvengers: Age of Ultron: Baron Strucker holds out in a Sokovian fortress with Loki's sceptre, and the experiments he runs on volunteers there are where Wanda and Pietro Maximoff get their powers.",
@@ -1870,6 +1901,7 @@
       "type": "org",
       "description": "The response team Nick Fury proposed when it became clear the world had started producing problems no single agency could handle.",
       "titles": ["iron-man-1", "iron-man-2", "avengers-1", "avengers-2", "ant-man-1", "cap-3", "spiderman-1", "avengers-3", "avengers-4", "spiderman-2", "hawkeye", "the-marvels", "thunderbolts"],
+      "image": "/img/characters/avengers.webp",
       "phases": {
         "phase-1": "Iron Man: the post-credits scene is the first anyone hears of the Avengers Initiative, with Fury waiting in Tony Stark's living room.\nIron Man 2: Natasha Romanoff's assessment recommends Iron Man as a consultant and Tony Stark not at all.\nThe Avengers: six people who cannot stand each other are put in one room over the Tesseract, and by the end of it they are holding a street in Manhattan against an alien army.",
         "phase-2": "Avengers: Age of Ultron: an established unit by now, working out of Stark Tower and clearing HYDRA holdouts together. Tony Stark and Bruce Banner build Ultron without telling the others, Sokovia is the cost, and the film closes on a completely different roster at an upstate compound: Steve, Natasha, Rhodey, Sam, Wanda and Vision.",
@@ -1885,6 +1917,7 @@
       "type": "place",
       "description": "An East African nation the rest of the world believes is poor farmland, sitting on the only significant vibranium deposit on Earth.",
       "titles": ["avengers-2", "cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "black-panther-2"],
+      "image": "/img/characters/wakanda.webp",
       "phases": {
         "phase-2": "Avengers: Age of Ultron: Ulysses Klaue's ship-breaking yard off the African coast is where Ultron goes for vibranium, and Klaue has a Wakandan brand burned into his neck for stealing it in the first place. This is the first time the country is named.",
         "phase-3": "Captain America: Civil War: the Accords conference in Vienna is bombed, King T'Chaka is killed in the blast, and his son goes after the man he believes did it. Wakanda takes Bucky Barnes in at the end and puts him back under.\nBlack Panther: T'Challa comes home to be crowned, and Killmonger's claim to the throne is built on Wakanda having watched the world from behind a shield and done nothing about it. T'Challa opens the borders at the end.\nAvengers: Infinity War: the shield comes down and the country fights in the open for the first time in its history, and loses.\nAvengers: Endgame: the Wakandan army comes back through the portals for the last fight.",
@@ -1898,6 +1931,7 @@
       "type": "place",
       "description": "Odin's realm and Thor's home, the ruling power among the Nine Realms and considerably older than anywhere else in the story.",
       "titles": ["thor-1", "thor-2", "thor-3", "avengers-3", "avengers-4", "thor-4"],
+      "image": "/img/characters/asgard.webp",
       "phases": {
         "phase-1": "Thor: a golden city with a throne, a weapons vault and a coronation that gets interrupted. Thor is banished for restarting a war with Jotunheim, Odin falls into the Odinsleep, and Loki takes the throne and finds out where he actually came from. Thor destroys the Bifrost to stop him, which leaves Asgard cut off from the other realms.",
         "phase-2": "Thor: The Dark World: Malekith and the Dark Elves attack the city itself, the dungeons are broken open in the fighting, and Frigga is killed defending Jane Foster. The film ends with Loki on the throne wearing Odin's face.",
@@ -1911,6 +1945,7 @@
       "type": "place",
       "description": "A walled compound in Kathmandu where an order of sorcerers has been training and defending the world for centuries, unnoticed by almost everyone.",
       "titles": ["doctor-strange-1", "avengers-4", "spiderman-3", "shang-chi", "doctor-strange-2", "she-hulk"],
+      "image": "/img/characters/kamar-taj.webp",
       "phases": {
         "phase-3": "Doctor Strange: Stephen Strange arrives broke and desperate after spending everything on his hands, and the Ancient One takes him in. He learns the sling ring and the mirror dimension there, and finds out the order maintains three Sanctums that keep the Earth sealed. Kaecilius and the zealots attack the compound after stealing pages from the Book of Cagliostro, and Mordo walks away at the end over what the Ancient One had been doing to stay alive.\nAvengers: Endgame: the portals that bring everyone to the final battle are opened out of Kamar-Taj, with Wong leading the masters through.",
         "phase-4": "Spider-Man: No Way Home: Wong is Sorcerer Supreme by now, and he leaves for Kamar-Taj early on after telling Strange the spell is his own problem to deal with.\nShang-Chi and the Legend of the Ten Rings: the mid-credits scene. Wong brings Shang-Chi and Katy Chen here to work out what the ten rings actually are, with Bruce Banner and Carol Danvers joining by holographic call, and the meeting ends with nobody able to say where the beacon the rings have started sending is going.\nDoctor Strange in the Multiverse of Madness: Wong shows Strange the Darkhold there and explains what Wanda Maximoff has been reading. She then attacks the compound directly to get to America Chavez, and the masters lose badly.",
@@ -1923,6 +1958,7 @@
       "type": "place",
       "description": "A townhouse at 177A Bleecker Street in New York, one of three Sanctums holding the Earth's defences shut, and Doctor Strange's address.",
       "titles": ["doctor-strange-1", "thor-3", "avengers-3", "avengers-4", "spiderman-3", "doctor-strange-2"],
+      "image": "/img/characters/sanctum-sanctorum.webp",
       "phases": {
         "phase-3": "Doctor Strange: the New York Sanctum is one of three, with London and Hong Kong, and together they maintain the shield around the Earth. Kaecilius kills the master of the New York Sanctum, Strange ends up defending it more or less by accident, and that is how he inherits it.\nThor: Ragnarok: Thor and Loki are held there while Strange establishes what they want, and Loki spends a good while falling through a portal for being difficult about it.\nAvengers: Infinity War: Ebony Maw comes for the Time Stone, takes the building apart around Strange and Wong, and lifts Strange off the street outside it.\nAvengers: Endgame: the time heist sends Bruce Banner back to the 2012 Sanctum, where he has to talk the Ancient One into handing over the Time Stone.",
         "phase-4": "Spider-Man: No Way Home: Peter Parker comes to Bleecker Street to ask for a spell that will make the world forget who he is. It is cast in the undercroft beneath the building, Peter talks over it while it is running, and most of the film follows from that.\nDoctor Strange in the Multiverse of Madness: Strange is living there at the start, and America Chavez arrives in the street outside with something chasing her across universes. The Earth-838 version of the building has a statue of that universe's Strange standing outside it and Karl Mordo as its master, and Mordo greets the pair at the door, invites them in and drugs their tea."
@@ -1934,6 +1970,7 @@
       "type": "org",
       "description": "A criminal organisation that turns up under several different guises long before the story gets round to explaining what it actually is.",
       "titles": ["iron-man-1", "iron-man-3", "shang-chi"],
+      "image": "/img/characters/ten-rings.webp",
       "phases": {
         "phase-1": "Iron Man: the cell that ambushes Tony Stark's convoy in Afghanistan and holds him in a cave to build them a missile. Raza is the one giving orders on the ground, the weapons they are carrying are all Stark Industries stock, and the contract that put Tony in that cave was taken out by Obadiah Stane.",
         "phase-2": "Iron Man 3: the Mandarin's broadcasts go out under the Ten Rings name and use its imagery, and the whole thing is staged. Trevor Slattery is an actor hired to read the speeches, and Aldrich Killian is using the campaign as cover for Extremis subjects failing in public.",
@@ -1946,6 +1983,7 @@
       "type": "org",
       "description": "A Soviet programme that took girls, trained them into assassins, and went on turning them out long after the Soviet Union stopped existing.",
       "titles": ["avengers-2", "black-widow", "thunderbolts"],
+      "image": "/img/characters/red-room.webp",
       "phases": {
         "phase-2": "Avengers: Age of Ultron: Wanda Maximoff puts Natasha Romanoff through a vision of it, and that is the first the audience sees of the place. The ballet studio, the shooting drills, and the graduation ceremony at the end of the programme, which is a forced hysterectomy carried out so that nothing can ever compete with the work.",
         "phase-3": "Black Widow: Dreykov is alive, and the Red Room has been moved into a facility that flies, kept in the air over Russia so that nobody can find it. Every Widow is sedated going in and out so none of them can say where it is. They are chemically controlled rather than simply trained, and Melina Vostokoff's antidote is the only thing that breaks it. Natasha, Yelena Belova, Melina and Alexei Shostakov bring the facility down between them, Dreykov dies in it, and the freed Widows scatter with enough antidote to reach the rest.",
@@ -1958,6 +1996,7 @@
       "type": "place",
       "description": "A dimension sitting underneath our own, reached by shrinking past the point where the ordinary laws of physics stop applying.",
       "titles": ["doctor-strange-1", "ant-man-1", "ant-man-2", "avengers-4", "ant-man-3"],
+      "image": "/img/characters/quantum-realm.webp",
       "phases": {
         "phase-3": "Doctor Strange: the Ancient One pushes Strange out of his body and throws him through a run of dimensions, and the Quantum Realm is one of the places he passes through.\nAnt-Man: Hank Pym describes it as where you end up if you shrink too far, and says nobody comes back. Scott Lang goes subatomic to get through Darren Cross's suit and does come back, which is what makes Hank think Janet might still be alive down there.\nAnt-Man and the Wasp: the whole film is an attempt to open a stable tunnel and get Janet van Dyne out after thirty years. It works. The post-credits scene then strands Scott in it when the Snap takes everyone standing at the controls.\nAvengers: Endgame: five years for everyone else turn out to have been five hours for Scott, and that gap is what tells him the Quantum Realm can be used to move through time. The entire heist runs on it.",
         "phase-4": "Ant-Man and the Wasp: Quantumania: the whole film happens down there, and the place turns out to be inhabited. There are cities, a ruling power and a resistance fighting it. Janet van Dyne spent decades in the middle of all of it and told nobody, including the part where she helped Kang the Conqueror repair his ship and then stranded him."
@@ -1969,6 +2008,7 @@
       "type": "org",
       "description": "A federal agency set up to clear away what the fighting leaves behind, and steadily more interested in the people doing the fighting.",
       "titles": ["spiderman-1", "spiderman-3", "she-hulk", "ms-marvel", "spiderman-4"],
+      "image": "/img/characters/damage-control.webp",
       "phases": {
         "phase-3": "Spider-Man: Homecoming: a joint federal and Stark Industries operation formed to clean up after the Battle of New York, and the reason Adrian Toomes loses the salvage contract that was keeping his crew in work. Anne Marie Hoag runs it. Peter Parker also spends thirty-seven minutes locked in one of their storage vaults, which is where he works out what his suit can actually do.",
         "phase-4": "Spider-Man: No Way Home: they arrest Peter, MJ, Ned and May in the first few minutes and hold them for questioning over Mysterio's broadcast, with Agent Cleary running the interviews.",
@@ -1982,6 +2022,7 @@
       "type": "place",
       "description": "A mining colony built inside the severed head of a dead Celestial, floating at the edge of everything and run with no law worth the name.",
       "titles": ["thor-2", "guardians-1", "avengers-3", "guardians-holiday-special", "guardians-3"],
+      "image": "/img/characters/knowhere.webp",
       "phases": {
         "phase-2": "Thor: The Dark World: the mid-credits scene is Sif and Volstagg handing the Aether to the Collector, who keeps his collection here.\nGuardians of the Galaxy: the Guardians bring the Orb to the Collector to sell it. He explains what the Infinity Stones are and where they came from, and then one of his slaves grabs the thing and takes out most of the museum with it.",
         "phase-3": "Avengers: Infinity War: Thanos gets there first. The museum is already burning by the time the Guardians arrive, he has the Reality Stone before any of them work out what they are looking at, and he takes Gamora with him when he goes.",
@@ -1994,6 +2035,7 @@
       "type": "org",
       "description": "The Time Variance Authority. An organisation sitting outside time that arrests people for departing from the one approved version of history, and does not take questions about who approved it.",
       "titles": ["loki", "ant-man-3", "loki-s2", "deadpool-wolverine"],
+      "image": "/img/characters/tva.png",
       "phases": {
         "phase-4": "Loki: Season 1: an agency outside time, staffed by people who believe three Time-Keepers created them, and empowered to delete anyone whose life departs from the Sacred Timeline. Loki is taken the moment he picks up the Tesseract in 2012, and Mobius recruits him rather than prune him. The Time-Keepers turn out to be animatronic props, every analyst and hunter turns out to be an abducted variant with their memory wiped, and the person actually running it has been sitting alone at the end of time the whole while.\nAnt-Man and the Wasp: Quantumania: the post-credits scene is Loki and Mobius in a theatre, watching Victor Timely give a lecture.\nLoki: Season 2: the Temporal Loom is failing, because the branching it was built to stop is now happening faster than it can be pruned. Miss Minutes turns out to have intentions of her own, Ravonna Renslayer throws in with Timely, and Loki spends the season learning to control his time-slipping well enough to do something about it. He ends up holding the branches open himself, in place of the Loom.\nDeadpool & Wolverine: Mr. Paradox runs a TVA branch with an unauthorised Time Ripper installed, and his answer to a universe whose Anchor Being has died is to speed its collapse up rather than wait. He prunes Wade Wilson into the Void when Wade will not go along with it."
       }
@@ -2004,6 +2046,7 @@
       "type": "place",
       "description": "The place at the end of time where the TVA dumps everything it prunes, with something living there that makes sure none of it comes back.",
       "titles": ["loki", "deadpool-wolverine"],
+      "image": "/img/characters/void.webp",
       "phases": {
         "phase-4": "Loki: Season 1: where Loki wakes up after being pruned, in the ruins of a New York that stops at a wall of nothing. What the TVA deletes is not destroyed, it is dropped here, and Alioth is the thing that keeps it here. Loki finds four other versions of himself surviving in it, and the way out runs past Alioth to the Citadel at the End of Time.\nDeadpool & Wolverine: Mr. Paradox prunes Wade Wilson and Logan into it. By now it has a society, run by Cassandra Nova out of the remains of the people and places that other timelines lost, and Alioth is still outside the walls."
       }
@@ -2014,6 +2057,7 @@
       "type": "place",
       "description": "An underwater kingdom off the Yucatán coast, hidden for four and a half centuries, and the only place on Earth besides Wakanda with vibranium.",
       "titles": ["black-panther-2"],
+      "image": "/img/characters/talokan.webp",
       "phases": {
         "phase-5": "Black Panther: Wakanda Forever: founded in 1571, when a Yucatán Mayan village dying of smallpox took a herb grown from a vibranium meteor on the sea floor and became something that could breathe water. Namor was born during that change, aged differently from everyone else, and has ruled since. When an American vibranium detector starts working the Atlantic, Talokan reads it as the beginning of the same thing the Spanish did to them, and Namor comes to Wakanda to say the two nations can either take the surface world on together or fight each other first. They fight each other first."
       }
@@ -2024,6 +2068,7 @@
       "type": "place",
       "description": "A dead planet at the far edge of space, with a mountain at its centre and a single very old inhabitant.",
       "titles": ["avengers-3", "avengers-4", "hawkeye"],
+      "image": "/img/characters/vormir.webp",
       "phases": {
         "phase-3": "Avengers: Infinity War: Thanos brings Gamora here for the Soul Stone. The keeper waiting at the top is the Red Skull, moved here by the Tesseract at the end of Captain America: The First Avenger and left to guard a stone he is not permitted to touch. The stone will only be given up in exchange for someone the taker loves, so Thanos throws Gamora off the cliff.\nAvengers: Endgame: Natasha Romanoff and Clint Barton arrive for the same stone under the same terms, and spend the scene fighting each other over which of them goes over the edge. Natasha is the one who does.",
         "phase-4": "Hawkeye: Vormir turns up in Clint Barton's flashbacks, in what he keeps going back to about how Natasha died."
@@ -2035,6 +2080,7 @@
       "type": "org",
       "description": "The manufacturer Howard Stark founded and his son inherited, which walked out of the weapons business overnight and spent the following decade building something else.",
       "titles": ["cap-1", "iron-man-1", "iron-man-2", "avengers-1", "iron-man-3", "avengers-2", "cap-3", "spiderman-1", "spiderman-2"],
+      "image": "/img/characters/stark-industries.webp",
       "phases": {
         "phase-1": "Captain America: The First Avenger: Howard Stark runs it through the war, and he is the one who builds the vibranium shield and the machinery that turns Steve Rogers into a super-soldier.\nIron Man: the largest weapons manufacturer in the country, with Obadiah Stane on the board selling to both sides of the war Tony is demonstrating missiles in. Tony shuts the weapons division down at a press conference the week he gets home, and the share price falls through the floor.\nIron Man 2: Tony signs the company over to Pepper Potts and puts on the Stark Expo, while Justin Hammer chases the military contracts Stark walked away from and cannot build anything that works.\nThe Avengers: Stark Tower goes up in Manhattan running on its own arc reactor, and it is the roof Loki opens the portal from.",
         "phase-2": "Iron Man 3: barely a company in this one. Aldrich Killian pitches Advanced Idea Mechanics as the thing Stark Industries used to be, and Tony spends the middle of the film with no resources beyond what he can build in a shed in Tennessee.\nAvengers: Age of Ultron: Stark Tower becomes Avengers Tower, and the company's upstate facility becomes the team's base by the end of it.",
@@ -2048,6 +2094,7 @@
       "type": "org",
       "description": "The Sentient Weapon Observation and Response Division, founded by Maria Rambeau to keep watch on whatever comes at Earth from space.",
       "titles": ["wandavision"],
+      "image": "/img/characters/sword.webp",
       "phases": {
         "phase-4": "WandaVision: Maria Rambeau built it after 1995 for manned missions and extraterrestrial contact, and Tyler Hayward has since turned it toward robotics, artificial intelligence and weapons instead. S.W.O.R.D. is the operation that sets up outside Westview, establishes that Wanda Maximoff is generating the anomaly, and sends Monica Rambeau in through it. Hayward has also been quietly rebuilding Vision's body out of the remains he took, a programme he calls Cataract, and he launches it at Wanda while telling everyone the operation is a rescue."
       }
@@ -2058,6 +2105,7 @@
       "type": "org",
       "description": "A species that can take the shape of anyone they have seen, scattered across the galaxy after losing a war, and looking for somewhere to live.",
       "titles": ["captain-marvel", "wandavision", "spiderman-2", "secret-invasion", "the-marvels"],
+      "image": "/img/characters/skrulls.webp",
       "phases": {
         "phase-3": "Captain Marvel: introduced as the enemy, shapeshifting infiltrators the Kree have been hunting for decades. Carol Danvers works out partway through that she has been fighting for the wrong side, and that Talos and the group on Earth are refugees trying to find Mar-Vell's engine so they can leave. Fury promises to help them find a home, and Carol goes off to look for one.",
         "phase-4": "WandaVision: the mid-credits scene is a Skrull inside the FBI approaching Monica Rambeau to say an old friend of her mother's wants to see her.\nSpider-Man: Far From Home: Talos and his wife Soren spend the entire film standing in for Nick Fury and Maria Hill, running Peter Parker around Europe, while the real Fury is on a station in orbit.",
@@ -2070,6 +2118,7 @@
       "type": "org",
       "description": "A galactic empire ruled from Hala by an artificial intelligence, and a very long way into a war with the Skrulls.",
       "titles": ["guardians-1", "captain-marvel", "the-marvels"],
+      "image": "/img/characters/kree-empire.webp",
       "phases": {
         "phase-2": "Guardians of the Galaxy: the empire has signed a peace treaty with Xandar and Ronan the Accuser refuses to honour it. He takes the Orb meaning to use it on Xandar himself, and Korath works for him until the Guardians get in the way.",
         "phase-3": "Captain Marvel: most of the film happens inside it. Hala is the capital, the Supreme Intelligence is the artificial intelligence running the empire and it appears to every Kree as the person they most admire, and Starforce is its elite unit. Carol Danvers has been serving in it for six years believing she is Kree. The war against the Skrulls turns out to be an extermination campaign, and Carol burns the Accusers' fleet on her way out.",
@@ -2082,6 +2131,7 @@
       "type": "org",
       "description": "Enormous beings that predate almost everything else, and have been seeding and harvesting inhabited worlds for longer than any civilisation in the story has existed.",
       "titles": ["guardians-1", "guardians-2", "eternals", "cap-4"],
+      "image": "/img/characters/celestials.webp",
       "phases": {
         "phase-2": "Guardians of the Galaxy: the Collector's account of where the Infinity Stones came from includes a Celestial called Eson using the Power Stone to strip a populated planet down to bare rock. Knowhere is a Celestial too, or what is left of one, mined for whatever is still inside the skull.\nGuardians of the Galaxy Vol. 2: Ego describes himself as one. A consciousness that woke up alone and grew a planet around itself, and the seedlings he has planted on thousands of worlds are meant to convert all of them into more of him.",
         "phase-5": "Eternals: the film that explains what they are for. Arishem the Judge seeds inhabited worlds with a Celestial waiting to hatch, and sends Eternals ahead to protect the population until there are enough of them to power the birth, which destroys the planet. Earth is carrying Tiamut. The Eternals stop the Emergence between them, and Arishem takes several of them away to decide whether humanity gets to continue.",
@@ -2094,6 +2144,7 @@
       "type": "org",
       "description": "An interstellar syndicate of thieves, smugglers and pirates, split into roughly a hundred clans, each with its own captain and its own opinion of the others.",
       "titles": ["guardians-1", "guardians-2", "guardians-3"],
+      "image": "/img/characters/ravagers.webp",
       "phases": {
         "phase-2": "Guardians of the Galaxy: Yondu Udonta's clan collected Peter Quill off Earth as a child and kept him. Quill then steals the Orb out from under a job the clan was hired for, and they hunt him for most of the film until he trades it back in exchange for their help against Ronan over Xandar.\nGuardians of the Galaxy Vol. 2: the code and the politics behind it. Stakar Ogord freed Yondu from Kree slavery and gave him a clan, then exiled him for trafficking children, which is what Yondu was doing the day he picked up Quill. Taserface leads a mutiny and most of the clan dies in it. Yondu dies getting Quill out of Ego, and Stakar gives him the Ravager funeral he had been denied, with all the old captains turning up for it.",
         "phase-5": "Guardians of the Galaxy Vol. 3: Stakar's United Ravagers, a coalition of clans put together after the Blip, help the Guardians get into the Orgoscope. The Gamora in this film is one of them, having been taken in by Stakar's clan after Endgame left her stranded outside her own timeline."
@@ -2117,6 +2168,7 @@
       "type": "place",
       "description": "A rubbish planet at the far end of a cluster of wormholes, where anything lost in the universe eventually washes up, run as an arena by the Grandmaster.",
       "titles": ["thor-3", "she-hulk"],
+      "image": "/img/characters/sakaar.webp",
       "phases": {
         "phase-3": "Thor: Ragnarok: Thor lands here after Hela throws him off the Bifrost, and is collected as scrap. The Grandmaster runs the planet and the Contest of Champions in it, and his reigning champion is the Hulk, who flew off in the Quinjet at the end of Age of Ultron and has not turned back into Bruce Banner in the two years since. Valkyrie is here as well, drinking, working as a scrapper since Hela wiped out the Valkyries. Thor gets all three of them off the planet, and Korg's revolution takes over what is left.",
         "phase-5": "She-Hulk: Attorney at Law: Bruce Banner leaves Earth on a Sakaaran ship partway through the series and comes back with a son. Skaar was born on Sakaar, and time runs differently enough there that he is a teenager by the time Bruce brings him to a family barbecue in Los Angeles."
@@ -2140,6 +2192,7 @@
       "type": "place",
       "description": "The universe the whole story takes place in, and the designation it acquires once other universes start arriving in it.",
       "titles": ["spiderman-2", "spiderman-3", "deadpool-wolverine", "doctor-strange-2"],
+      "image": "/img/characters/earth-616.webp",
       "phases": {
         "phase-4": "Spider-Man: Far From Home: Quentin Beck introduces the number. He claims to be from Earth-833 and calls this one Earth-616, as part of a multiverse story he has invented from nothing to sell a threat that does not exist.\nSpider-Man: No Way Home: the first real crossing. Strange's spell pulls in everyone from other universes who knew Peter Parker's identity, and it ends with Peter erased from the memory of every person in his own.\nDeadpool & Wolverine: the universe the Deadpool and X-Men films take place in is designated Earth-10005, and the TVA's working rule is that a universe begins to die when its Anchor Being does.\nDoctor Strange in the Multiverse of Madness: Earth-838 is named and visited, the Christine Palmer there uses both numbers out loud, and an incursion is defined as what happens when two universes are pushed into each other."
       }
@@ -2150,6 +2203,7 @@
       "type": "place",
       "description": "A city-state in Southeast Asia divided between Hightown and Lowtown, with a smuggling port and no extradition treaty with anyone.",
       "titles": ["falcon-winter-soldier"],
+      "image": "/img/characters/madripoor.webp",
       "phases": {
         "phase-4": "The Falcon and the Winter Soldier: Sam Wilson, Bucky Barnes and Helmut Zemo go there to find whoever recreated the super soldier serum. Getting through Lowtown means Bucky playing the Winter Soldier again in front of people who remember him as one. Sharon Carter has been living there since going on the run after Civil War, and the Power Broker everyone in the city is frightened of turns out to be her."
       }
@@ -2160,6 +2214,7 @@
       "type": "org",
       "description": "Strategic Aerospace Biophysics and Exolinguistic Response. The aerospace defence operation Nick Fury was sent to build after the Blip, run off a station in orbit and staffed by humans and Skrulls together.",
       "titles": ["wandavision", "secret-invasion", "the-marvels"],
+      "image": "/img/characters/saber.webp",
       "phases": {
         "phase-4": "WandaVision: the mid-credits scene is a Skrull inside the FBI approaching Monica Rambeau on Fury's behalf, recruiting her for S.A.B.E.R. and for an assignment that is not on this planet.",
         "phase-5": "Secret Invasion: Fury comes down from the station at the start of the series and goes back up at the end of it with Varra, having agreed to try opening talks between the Skrulls and the Kree.\nThe Marvels: the station is where most of the film is coordinated from. Fury runs it, Kamala Khan's family end up aboard, and when Dar-Benn's damage reaches it the evacuation is carried out by Goose and a very large number of flerken kittens swallowing everyone on board."
@@ -2171,6 +2226,7 @@
       "type": "org",
       "description": "A team announced as Avengers some years after Endgame, by a government that wanted one of its own.",
       "titles": ["thunderbolts"],
+      "image": "/img/characters/new-avengers.webp",
       "phases": {
         "phase-6": "Thunderbolts*: Valentina Allegra de Fontaine already had a press conference booked by the time the fighting in New York stopped, and she used it to present the group as a team she had been assembling all along. Yelena Belova, Bucky Barnes, Alexei Shostakov, Ava Starr and John Walker walk out on stage and go along with it, and Yelena tells Val to her face that they own her now. They take the Watchtower as a headquarters and get matching uniforms and a place on a cereal box, and Bob Reynolds stays with them without going out on the work.\nFourteen months later Sam Wilson is assembling an Avengers team of his own and has filed for the copyright on the name, which leaves this one arguing about which of them counts as the real thing while a ship nobody recognises comes down over the city."
       }
@@ -2181,6 +2237,7 @@
       "type": "org",
       "description": "The all-female special forces of Wakanda, who guard the throne and act as the Black Panther's personal bodyguards. Their name means the Adored Ones.",
       "titles": ["cap-3", "black-panther", "avengers-3", "avengers-4", "falcon-winter-soldier", "black-panther-2"],
+      "image": "/img/characters/dora-milaje.webp",
       "phases": {
         "phase-3": "Captain America: Civil War: Ayo escorts T'Challa through Vienna after King T'Chaka is killed, and when Natasha Romanoff steps into their path she is told to move or be moved.\nBlack Panther: Okoye is their general. They stand guard at the coronation, and at Killmonger's challenge they are bound to serve whoever wins, so they stand behind him once he takes the throne. Okoye turns on him at the Battle of Mount Bashenga when he refuses to yield.\nAvengers: Infinity War: they ride out in hover tanks to the edge of the Wakandan force field and hold the line against the Outriders, and they are still standing on that field when half the army turns to dust.\nAvengers: Endgame: the Masters of the Mystic Arts open a portal and bring them to the Battle of Earth, where Okoye leads them in alongside Shuri and T'Challa.",
         "phase-4": "The Falcon and the Winter Soldier: Ayo, Yama and Nomble travel to Riga to take Helmut Zemo back into custody after he escapes prison. Ayo gives Bucky Barnes eight hours to find him first, and when the time runs out they fight John Walker and Lemar Hoskins over him. They catch up with Zemo in Sokovia in the end and deliver him to the Raft.",

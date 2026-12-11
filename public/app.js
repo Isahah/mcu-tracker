@@ -94,6 +94,8 @@ async function init() {
   bindSaveData();
   bindSearch();
   bindTitleArrows();
+  bindReport();
+  document.documentElement.dataset.importance = importanceMode();
 
   // The close button lives inside #modal-content, which is re-rendered on every
   // open — so listen on the backdrop instead of binding the button directly
@@ -107,6 +109,57 @@ async function init() {
 
   window.addEventListener('hashchange', route);
   route();
+  // after the first route(), so the landing page is counted once, on load
+  startAnalytics();
+}
+
+// --- Visit counting (GoatCounter) ---
+// Anonymous counts with no cookies: which pages people open, which site sent
+// them (a Reddit post, say), country and device, and a handful of named clicks.
+// Nothing about the reader or their watch history is sent. Off until
+// GOATCOUNTER_CODE holds the code picked when signing up at goatcounter.com
+// (the "isahah" in isahah.goatcounter.com), and never on the dev server, so
+// testing does not pollute the numbers.
+const GOATCOUNTER_CODE = 'isahah';
+
+// Clicks worth counting, matched before the click's own handler runs so the
+// :not(.is-on) tests read the state the reader saw. Only switching something
+// on counts, so unticking a title is not a second "watched".
+const COUNTED_CLICKS = [
+  ['mark-watched', '#watch-toggle-btn:not(.is-active), .row-act--check:not(.is-on), .ep-check[aria-checked="false"]'],
+  ['flag-watching', '#flag-toggle-btn:not(.is-active), .row-act--flag:not(.is-on)'],
+  ['open-plot', '.deepdive-toggle--head[aria-expanded="false"]'],
+  ['open-spoilers', '.spoiler-toggle--head[aria-expanded="false"]'],
+  ['search', '.search-result']
+];
+
+function startAnalytics() {
+  if (!GOATCOUNTER_CODE) return;
+  if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
+  window.goatcounter = { no_onload: true };
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://gc.zgo.at/count.js';
+  script.dataset.goatcounter = `https://${GOATCOUNTER_CODE}.goatcounter.com/count`;
+  script.addEventListener('load', countPage);
+  document.head.appendChild(script);
+  document.addEventListener('click', (e) => {
+    const hit = COUNTED_CLICKS.find(([, sel]) => e.target.closest(sel));
+    if (hit) countEvent(hit[0]);
+  }, true);
+}
+
+function goatcounterReady() {
+  return window.goatcounter && typeof window.goatcounter.count === 'function';
+}
+
+// Each hash route counts as its own page, so #/watch/eternals is /watch/eternals
+function countPage() {
+  if (goatcounterReady()) window.goatcounter.count({ path: '/' + location.hash.replace(/^#\/?/, '') });
+}
+
+function countEvent(name) {
+  if (goatcounterReady()) window.goatcounter.count({ path: name, title: name, event: true });
 }
 
 // --- "Currently watching" flags ---
@@ -238,6 +291,7 @@ function route() {
   const modalWasOpen = el('modal-backdrop').classList.contains('open') ? modalSeriesId : null;
   closeModal(); // e.g. following a watchFor character link from inside the series modal
   resetSearch();
+  countPage();
   const hash = location.hash.replace(/^#\/?/, '');
   const parts = hash.split('/').filter(Boolean);
   const prev = lastRouteParts;
@@ -512,7 +566,9 @@ function cardWashHtml(entry) {
 // pop-up leave them off, because "When this happens" in Before you watch says
 // the same thing two inches lower. Episode pages keep them, because an episode
 // has no setting of its own and its Before you watch never mentions the series'.
-function titleHeroHtml(artEntry, titleText, kickerText, titleSize, withFacts) {
+// rated: the entry whose importance shows under the title (a movie, special or
+// series; an episode page passes nothing)
+function titleHeroHtml(artEntry, titleText, kickerText, titleSize, withFacts, rated) {
   const chips = [];
   if (withFacts && artEntry.inUniverseSetting) chips.push(`<span class="chip chip--fact">Set: ${artEntry.inUniverseSetting}</span>`);
   // long time-skip notes read badly as a chip
@@ -525,7 +581,10 @@ function titleHeroHtml(artEntry, titleText, kickerText, titleSize, withFacts) {
         ${posterHtml(artEntry, 'w342', 150, 225, 'title-hero__poster')}
         <div class="title-hero__text">
           <h2 class="page-title" style="font-size:${titleSize}px">${titleText}</h2>
-          <p class="kicker">${kickerText}</p>
+          <div class="title-hero__kicker-row">
+            <p class="kicker">${kickerText}</p>
+            ${rated && rated.importance ? `<span class="title-hero__importance">${importanceHtml(rated.importance)}</span>` : ''}
+          </div>
           ${chips.length ? `<div class="chip-row">${chips.join('')}</div>` : ''}
         </div>
       </div>
@@ -547,6 +606,7 @@ function setArtEnabled(on) {
 function footerHtml() {
   return `
     <footer class="site-footer">
+      <p><button type="button" class="footer-link" data-report>Report a mistake</button></p>
       <p class="tmdb-credit">
         <img class="tmdb-logo" src="assets/tmdb.svg" alt="TMDB" width="273" height="36">
         This product uses the TMDB API but is not endorsed or certified by TMDB.
@@ -560,6 +620,79 @@ function footerHtml() {
 function mountFooters() {
   document.querySelectorAll('.screen-inner').forEach(inner => {
     if (!inner.querySelector('.site-footer')) inner.insertAdjacentHTML('beforeend', footerHtml());
+  });
+}
+
+// --- Report a mistake ---
+// The link sits in every footer and opens the form in index.html, which is
+// where Netlify Forms looks for it. The form records which page the reader was
+// on, so a report of "wrong year" arrives saying which title. It sends with
+// fetch so the reader stays put. The dev server has no Netlify behind it, so
+// there the form logs what it would have sent and says so.
+
+function reportPageLabel() {
+  const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  if (parts[0] === 'watch' && parts[1]) {
+    const found = findItem(parts[1]);
+    if (found) return found.series ? `${found.series.title}, ${found.item.title}` : found.item.title;
+  }
+  if (parts[0] === 'character' && parts[1]) {
+    const c = charactersData.find(ch => ch.id === parts[1]);
+    if (c) return c.name;
+  }
+  if (parts[0] === 'characters') return 'Database';
+  const phase = parts[0] && phasesData.find(p => p.id === parts[0]);
+  return phase ? phase.name : 'Home';
+}
+
+function openReport() {
+  const dialog = el('report-dialog');
+  const label = reportPageLabel();
+  el('report-form').reset();
+  el('report-page').value = `${label} (${location.hash || '#/'})`;
+  el('report-where').textContent = `On: ${label}`;
+  el('report-status').textContent = '';
+  el('report-status').classList.remove('is-error');
+  el('report-send').disabled = false;
+  dialog.showModal();
+  el('report-message').focus();
+}
+
+function bindReport() {
+  const dialog = el('report-dialog');
+  const form = el('report-form');
+  const status = el('report-status');
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('[data-report]')) openReport();
+  });
+  el('report-cancel').addEventListener('click', () => dialog.close());
+  // a click on the dimmed area outside the box lands on the dialog itself
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const body = new URLSearchParams(new FormData(form)).toString();
+    const say = (text, isError) => { status.textContent = text; status.classList.toggle('is-error', !!isError); };
+    if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+      console.info('Report (dev server, not sent):', Object.fromEntries(new URLSearchParams(body)));
+      say('This is the dev server, so nothing was sent. On the live site this goes to Netlify.');
+      return;
+    }
+    el('report-send').disabled = true;
+    say('Sending...');
+    try {
+      const res = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      say('Thanks, that has been sent.');
+      countEvent('report-sent');
+      setTimeout(() => { if (dialog.open) dialog.close(); }, 1600);
+    } catch {
+      el('report-send').disabled = false;
+      say("That didn't send. Please try again in a minute.", true);
+    }
   });
 }
 
@@ -939,6 +1072,7 @@ function bindSearch() {
     } else if (e.key === 'Enter' && searchActive >= 0) {
       e.preventDefault();
       const id = searchHits[searchActive].it.entry.id;
+      countEvent('search');
       resetSearch();
       input.blur();
       location.hash = `#/watch/${id}`;
@@ -1205,6 +1339,14 @@ function renderDbControls() {
 // Filtered live by the search box (name match, case-insensitive).
 function renderCharacters() {
   el('char-db-kicker').textContent = `${charactersData.length} files on record`;
+
+  // The menu card's backdrop, behind this screen's header, the way a phase
+  // list carries its phase card's backdrop
+  const head = el('db-head');
+  if (!head.querySelector('.phase-wash')) {
+    head.insertAdjacentHTML('afterbegin', washHtml(DATABASE_BACKDROP, 'w1280'));
+    head.classList.add('has-wash');
+  }
   renderDbControls();
 
   const grid = el('character-grid');
@@ -1334,13 +1476,55 @@ function entryCounts(entry) {
   return unitCounts(entry);
 }
 
-// The line under a title in the phase list. Only a series has one, "3 of 9
-// episodes"; the kind already shows as the SERIES / SPECIAL badge beside the
-// title, and the release year was taken off on 8 December 2026.
+// --- Importance rating ---
+// How much a title matters to the wider story, so a reader can tell at a
+// glance whether they need it. White and grey only, because brass and crimson
+// already mean watched and watching. Added 9 December 2026.
+// IMPORTANCE_DISPLAY is the one switch between three looks: 'bars' (phone-style
+// signal bars), 'meter' (four dashes) or 'words' (the label alone, no legend).
+// The markup is the same for all three; CSS keys off data-importance on <html>.
+// Adding ?importance=meter to the address previews another look without
+// editing this, and the hash router keeps it while you browse.
+const IMPORTANCE_DISPLAY = 'meter';
+const IMPORTANCE_LOOKS = ['bars', 'meter', 'words'];
+function importanceMode() {
+  const asked = new URLSearchParams(location.search).get('importance');
+  return IMPORTANCE_LOOKS.includes(asked) ? asked : IMPORTANCE_DISPLAY;
+}
+const IMPORTANCE = {
+  essential:  { label: 'Essential',         bars: 4 },
+  connected:  { label: 'Connected',         bars: 3 },
+  loose:      { label: 'Loosely connected', bars: 2 },
+  standalone: { label: 'Standalone',        bars: 1 }
+};
+
+// The marks, with the label beside them (title page, pop-up, legend) or only
+// as a tooltip (phase list). In words mode CSS hides the marks and shows the label.
+function importanceHtml(level, { word = true } = {}) {
+  const imp = IMPORTANCE[level];
+  if (!imp) return '';
+  const bars = [1, 2, 3, 4].map(n => `<i${n <= imp.bars ? ' class="on"' : ''}></i>`).join('');
+  return `<span class="importance importance--${level}${word ? '' : ' importance--no-word'}" title="${imp.label}">`
+    + `<span class="importance__marks" role="img" aria-label="Importance: ${imp.label}">${bars}</span>`
+    + `<span class="importance__word">${imp.label}</span></span>`;
+}
+
+function importanceLegendHtml() {
+  return Object.keys(IMPORTANCE).map(level => importanceHtml(level)).join('');
+}
+
+// The line under a title in the phase list: the importance marks (label as a
+// tooltip), then "3 of 9 episodes" on a series. The kind already shows as the
+// SERIES / SPECIAL badge beside the title, and the release year was taken off
+// on 8 December 2026.
 function caseMetaHtml(entry) {
-  if (entry.type !== 'series' || isWip(entry)) return '';
-  const { watched, total } = unitCounts(entry);
-  return `<span class="case-meta">${watched} of ${total} episode${total === 1 ? '' : 's'}</span>`;
+  const imp = importanceHtml(entry.importance, { word: false });
+  let eps = '';
+  if (entry.type === 'series' && !isWip(entry)) {
+    const { watched, total } = unitCounts(entry);
+    eps = `<span class="case-eps">${watched} of ${total} episode${total === 1 ? '' : 's'}</span>`;
+  }
+  return imp || eps ? `<span class="case-meta">${imp}${eps}</span>` : '';
 }
 
 // Inline icons for the two round buttons on each phase-list row. currentColor,
@@ -1380,6 +1564,11 @@ function phaseNavHtml(phase) {
 }
 
 function renderFilterStrip(entries) {
+  // The importance legend sits under the filter row once any title is rated
+  const legend = el('importance-legend');
+  legend.hidden = !entries.some(e => IMPORTANCE[e.importance]);
+  legend.innerHTML = legend.hidden ? '' : importanceLegendHtml();
+
   el('filter-strip').innerHTML = PHASE_FILTERS.map(f => {
     const n = entries.filter(f.test).length;
     return `<a class="filter-chip${f.id === phaseFilter ? ' is-active' : ''}" href="#" data-filter="${f.id}">${f.label}<span class="filter-count">${n}</span></a>`;
@@ -1846,7 +2035,7 @@ function openEpisodeModal(series, openSeasons) {
     ${cardWashHtml(series)}
     <button id="modal-close" type="button" aria-label="Close">&#10005;</button>
 
-    ${titleHeroHtml(series, series.title, seasonLabel, 30, false)}
+    ${titleHeroHtml(series, series.title, seasonLabel, 30, false, series)}
 
     <div class="progress progress--sm">
       <span class="progress-track"><span class="progress-fill" style="width:${pct(watchedCount, eps.length)}%"></span></span>
@@ -2066,7 +2255,7 @@ function renderDetail(found) {
   card.insertAdjacentHTML('afterbegin', cardWashHtml(artEntry));
 
   el('detail-content').innerHTML = `
-    ${titleHeroHtml(artEntry, item.title, kindLabel, series ? 30 : 34, !!series)}
+    ${titleHeroHtml(artEntry, item.title, kindLabel, series ? 30 : 34, !!series, series ? null : item)}
 
     ${summaryBlockHtml(item)}
     ${beforeWatchHtml(item)}

@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MCU Field Log</title>
 <meta name="description" content="Every Marvel film and series in the order the story happens, with spoilers kept behind a toggle until you ask for them.">
+<meta name="theme-color" content="#101425">
+<!-- Link previews (Reddit, Discord, iMessage, X). Crawlers need absolute URLs,
+     so these name the live address; update them if the site moves domain.
+     The image is rendered from scripts/og-image.html. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCU Field Log">
+<meta property="og:title" content="MCU Field Log">
+<meta property="og:description" content="Every Marvel film and series in the order the story happens, with spoilers kept behind a toggle until you ask for them. Free, with no account needed.">
+<meta property="og:url" content="https://mcufieldlog.netlify.app/">
+<meta property="og:image" content="https://mcufieldlog.netlify.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The MCU Field Log wordmark on a navy background">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,6 +106,7 @@
         </div>
 
         <div class="filter-strip" id="filter-strip"></div>
+        <div class="importance-legend" id="importance-legend" aria-label="Importance levels" hidden></div>
 
         <div id="case-files"></div>
 
@@ -105,7 +120,7 @@
       <div class="screen-inner">
         <button id="characters-back-btn" type="button">&larr; Main menu</button>
 
-        <div class="dossier wide">
+        <div class="dossier wide db-head" id="db-head">
           <p class="kicker" id="char-db-kicker"></p>
           <h2 class="section-head" style="margin-top:8px">Database</h2>
           <p class="lede" style="margin-top:6px">Files on the people, places and groups of the MCU. What they are, not what happens to them.</p>
@@ -118,7 +133,7 @@
         <section class="title-browse">
           <button class="title-browse__head" id="title-browse-head" type="button" aria-expanded="false">
             <span class="tb-title">&#9654; Browse by film or series</span>
-            <span class="tb-warn">&#9888; Warning: may spoil who appears in it</span>
+            <span class="tb-warn">&#9888; Warning: may spoil who appears in something</span>
           </button>
           <div class="title-browse__body" id="title-browse-body" hidden>
             <div class="title-picker">
@@ -169,6 +184,28 @@
 <div class="modal-backdrop" id="modal-backdrop">
   <div id="modal-content"></div>
 </div>
+
+<!-- Report a mistake. The form has to be in this file, not built by app.js,
+     because Netlify Forms finds forms by reading the HTML at deploy time.
+     Submissions appear in the Netlify dashboard under Forms. -->
+<dialog class="report-dialog" id="report-dialog" aria-labelledby="report-title">
+  <form name="report" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="report-form">
+    <input type="hidden" name="form-name" value="report">
+    <input type="hidden" name="page" id="report-page">
+    <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <h2 class="report-title" id="report-title">Report a mistake</h2>
+    <p class="report-where" id="report-where"></p>
+    <label class="report-label" for="report-message">What's wrong?</label>
+    <textarea class="report-field" name="message" id="report-message" rows="5" maxlength="2000" required></textarea>
+    <label class="report-label" for="report-contact">Reddit username or email, if you'd like a reply <span class="report-optional">(optional)</span></label>
+    <input class="report-field" name="contact" id="report-contact" type="text" maxlength="200" autocomplete="off">
+    <p class="report-status" id="report-status" role="status"></p>
+    <div class="report-actions">
+      <button type="button" class="btn btn--outline" id="report-cancel">Cancel</button>
+      <button type="submit" class="btn btn--send" id="report-send">Send</button>
+    </div>
+  </form>
+</dialog>
 
 <script src="app.js"></script>
 </body>
